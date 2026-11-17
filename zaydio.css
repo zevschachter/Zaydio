@@ -2755,7 +2755,7 @@ video:hover {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.15rem;
 }
 
 #welcome .welcome-lockup__eyebrow {
@@ -2764,6 +2764,7 @@ video:hover {
   font-weight: 700;
   font-size: 1.25rem;
   letter-spacing: 0.04em;
+  line-height: 1.1;
   color: #fff;
   text-shadow: 0 2px 6px rgba(150, 60, 10, 0.35);
 }
@@ -2771,7 +2772,11 @@ video:hover {
 #welcome .welcome-lockup__logo {
   display: block;
   width: min(70vw, 420px);
+  /* ZAYDIOLOGO.webp has ~20% transparent pad above/below the wordmark — crop to content */
+  aspect-ratio: 856 / 394;
   height: auto;
+  object-fit: cover;
+  object-position: center center;
   filter: drop-shadow(0 6px 12px rgba(150, 60, 10, 0.35));
   animation: welcomeLogoFloat 4s ease-in-out infinite;
 }
