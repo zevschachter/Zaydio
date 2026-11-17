@@ -46,7 +46,7 @@
 
         <link href="bootstrap-icons.css?v=5.1" rel="stylesheet">
 
-        <link href="zaydio.css?v=11.5" rel="stylesheet">
+        <link href="zaydio.css?v=11.6" rel="stylesheet">
 
         <!-- Open on welcome (under splash); honor hash / reload / back-forward -->
         <script>
@@ -382,25 +382,29 @@
 
                                 <a href="#streaming-links" class="btn custom-btn custom-border-btn smoothscroll">&#127911; Listen Now</a>
                             </div>
-                            <p class="hero-trust-strip text-white">&#9834; 100% original songs · Ages 2–8 · Family-made</p>
+                            <ul class="hero-trust-chips" aria-label="Zaydio at a glance">
+                                <li class="hero-trust-chip">&#9834; 100% original songs</li>
+                                <li class="hero-trust-chip">Ages 2–8</li>
+                                <li class="hero-trust-chip">Family-made</li>
+                            </ul>
                         </div>
 
                         <div class="col-lg-6 col-12">
-                            <p class="text-white mb-2" style="font-size: 0.85rem; text-transform: uppercase; letter-spacing: 2px; opacity: 0.85; font-weight: 600;">&#9654; Now Playing</p>
-                            <div class="ratio ratio-16x9 mb-3">
-                                <iframe
-                                    src="https://www.youtube-nocookie.com/embed/LOoweIO_NhA"
-                                    title="Zaydio — Red, Yellow, and Blue (Official Music Video)"
-                                    frameborder="0"
-                                    loading="lazy"
-                                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                    allowfullscreen
-                                    style="border-radius: 20px;">
-                                </iframe>
+                            <p class="text-white mb-2 hero-now-playing-label">&#9654; Now Playing</p>
+                            <div class="hero-video-frame mb-3">
+                                <div class="ratio ratio-16x9">
+                                    <iframe
+                                        src="https://www.youtube-nocookie.com/embed/LOoweIO_NhA"
+                                        title="Zaydio — Red, Yellow, and Blue (Official Music Video)"
+                                        frameborder="0"
+                                        loading="lazy"
+                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                                        allowfullscreen>
+                                    </iframe>
+                                </div>
                             </div>
                             <div class="text-center">
-                                <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer"
-                                   class="btn" style="background: rgba(255,255,255,0.15); color: #fff; border: 2px solid rgba(255,255,255,0.3); padding: 10px 24px; border-radius: 50px; font-weight: 600; font-size: 0.9rem; transition: all 0.3s ease;">
+                                <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="hero-more-yt">
                                     See More <span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> on YouTube &rarr;
                                 </a>
                             </div>
@@ -827,7 +831,7 @@
         <script src="bootstrap.bundle.min.js?v=5.1"></script>
         <script src="jquery.sticky.js?v=5.1"></script>
         <script src="click-scroll.js?v=5.1"></script>
-        <script src="animated-headline.js?v=5.1"></script>
+        <script src="animated-headline.js?v=5.2"></script>
         <script src="modernizr.js?v=5.1"></script>
         <script src="custom.js?v=5.1"></script>
 

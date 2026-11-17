@@ -12,7 +12,11 @@ jQuery(document).ready(function($){
 		typeAnimationDelay = selectionDuration + 800,
 		//clip effect 
 		revealDuration = 600,
-		revealAnimationDelay = 1500;
+		revealAnimationDelay = 1500,
+		// rotate-1 sequential exit then enter (no overlap)
+		rotateOutDuration = 250,
+		rotateInDuration = 350,
+		prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 	
 	initHeadline();
 	
@@ -95,6 +99,19 @@ jQuery(document).ready(function($){
 			setTimeout(function(){ hideWord(nextWord) }, barAnimationDelay);
 			setTimeout(function(){ $word.parents('.cd-words-wrapper').addClass('is-loading') }, barWaiting);
 
+		} else if ($word.parents('.cd-headline').hasClass('rotate-1')) {
+			if (prefersReducedMotion) {
+				switchWord($word, nextWord);
+				setTimeout(function(){ hideWord(nextWord) }, animationDelay);
+				return;
+			}
+			// Exit completely, then enter — never overlap frames
+			$word.removeClass('is-visible').addClass('is-leaving');
+			setTimeout(function(){
+				$word.removeClass('is-leaving').addClass('is-hidden');
+				nextWord.removeClass('is-hidden').addClass('is-visible');
+				setTimeout(function(){ hideWord(nextWord) }, animationDelay);
+			}, rotateOutDuration);
 		} else {
 			switchWord($word, nextWord);
 			setTimeout(function(){ hideWord(nextWord) }, animationDelay);
