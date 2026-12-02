@@ -26,7 +26,7 @@
     <link rel="preconnect" href="https://i.ytimg.com">
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link href="bootstrap.min.css?v=5.1" rel="stylesheet">
-    <link href="zaydio.css?v=11.9" rel="stylesheet">
+    <link href="zaydio.css?v=12.0" rel="stylesheet">
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
@@ -120,7 +120,7 @@
     }
     </script>
     <script defer src="latest-video.js?v=2"></script>
-    <script defer src="latest-video-player.js?v=3"></script>
+    <script defer src="latest-video-player.js?v=4"></script>
     <script defer src="consent.js?v=7.9"></script>
 </head>
 <body>
@@ -976,10 +976,18 @@
                     var item = document.createElement("li");
                     item.className = "video-card";
                     item.innerHTML =
-                        '<iframe src="https://www.youtube.com/embed/' + escapeHtml(video.id) + '" ' +
-                        'title="' + escapeHtml(video.title) + '" ' +
-                        'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
-                        'allowfullscreen loading="lazy"></iframe>' +
+                        '<div class="lv-player lv-player--no-preview" data-lv-player data-lv-no-preview ' +
+                        'data-lv-id="' + escapeHtml(video.id) + '" data-lv-title="' + escapeHtml(video.title) + '">' +
+                        '<div class="lv-player__stage">' +
+                        '<button type="button" class="lv-player__thumb" aria-label="Play ' + escapeHtml(video.title) + ' video">' +
+                        '<img class="lv-player__img" src="https://i.ytimg.com/vi/' + escapeHtml(video.id) + '/maxresdefault.jpg" ' +
+                        'alt="' + escapeHtml(video.title) + ' — Zaydio music video" width="1280" height="720" loading="lazy" decoding="async" ' +
+                        'onerror="this.onerror=null;this.src=\'https://i.ytimg.com/vi/' + escapeHtml(video.id) + '/hqdefault.jpg\';">' +
+                        '<span class="lv-player__play" aria-hidden="true">&#9654;</span>' +
+                        "</button>" +
+                        '<div class="lv-player__preview" hidden aria-hidden="true"></div>' +
+                        '<div class="lv-player__full" hidden></div>' +
+                        "</div></div>" +
                         '<p class="video-card-title"><a href="https://www.youtube.com/watch?v=' + escapeHtml(video.id) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.title) + "</a></p>" +
                         (video.description ? "<p>" + escapeHtml(video.description) + "</p>" : "");
                     list.appendChild(item);
@@ -987,6 +995,9 @@
                 var cta = document.createElement("li");
                 cta.className = "video-card video-card--subscribe";
                 cta.innerHTML = '<a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="btn-video-white">Subscribe on YouTube</a>';
+                if (window.ZaydioLatestVideoPlayer && typeof window.ZaydioLatestVideoPlayer.init === "function") {
+                    window.ZaydioLatestVideoPlayer.init();
+                }
             }
 
             var featuredId = (window.ZAYDIO_LATEST_VIDEO && window.ZAYDIO_LATEST_VIDEO.id) || "yJslZC8NPuw";

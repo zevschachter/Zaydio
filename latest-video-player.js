@@ -60,6 +60,32 @@
       .replace(/</g, "&lt;");
   }
 
+  function dataFromRoot(root, fallback) {
+    var id = root.getAttribute("data-lv-id") || (fallback && fallback.id);
+    if (!id) return null;
+    var title =
+      root.getAttribute("data-lv-title") ||
+      (fallback && fallback.title) ||
+      "video";
+    return {
+      id: id,
+      title: title,
+      previewStart:
+        root.hasAttribute("data-lv-preview-start")
+          ? Number(root.getAttribute("data-lv-preview-start"))
+          : fallback && fallback.previewStart,
+      previewEnd:
+        root.hasAttribute("data-lv-preview-end")
+          ? Number(root.getAttribute("data-lv-preview-end"))
+          : fallback && fallback.previewEnd,
+      thumbnailUrl: "https://i.ytimg.com/vi/" + id + "/maxresdefault.jpg",
+      thumbnailFallbackUrl: "https://i.ytimg.com/vi/" + id + "/hqdefault.jpg",
+      noPreview:
+        root.hasAttribute("data-lv-no-preview") ||
+        root.classList.contains("lv-player--no-preview"),
+    };
+  }
+
   function initPlayer(root, data) {
     if (!root || !data || !data.id || root.getAttribute("data-lv-ready") === "1") {
       return;
@@ -84,7 +110,14 @@
     var img = root.querySelector(".lv-player__img");
     var previewHost = root.querySelector(".lv-player__preview");
     var fullHost = root.querySelector(".lv-player__full");
-    if (!stage || !button || !img || !previewHost || !fullHost) return;
+    if (!stage || !button || !img || !fullHost) return;
+    if (!previewHost) {
+      previewHost = document.createElement("div");
+      previewHost.className = "lv-player__preview";
+      previewHost.hidden = true;
+      previewHost.setAttribute("aria-hidden", "true");
+      stage.appendChild(previewHost);
+    }
 
     button.setAttribute("aria-label", "Play " + title + " video");
     img.alt = title + " — Zaydio music video";
@@ -99,13 +132,14 @@
     };
 
     var reduceMotion = prefersReducedMotion();
-    var hoverOk = canHoverPreview() && !reduceMotion;
+    var hoverOk = !data.noPreview && canHoverPreview() && !reduceMotion;
     var previewPlayer = null;
     var previewReady = false;
     var previewDesired = false;
     var playingFull = false;
     var leaveTimer = null;
     var loopTimer = null;
+    var fadeInTimer = null;
 
     function stopLoopWatch() {
       if (loopTimer) {
@@ -127,6 +161,13 @@
       }, 250);
     }
 
+    function cancelFadeIn() {
+      if (fadeInTimer) {
+        window.clearTimeout(fadeInTimer);
+        fadeInTimer = null;
+      }
+    }
+
     function showPreview() {
       previewHost.hidden = false;
       previewHost.setAttribute("aria-hidden", "false");
@@ -134,7 +175,18 @@
       root.classList.add("is-previewing");
     }
 
+    function scheduleShowPreview() {
+      // Wait past YouTube's initial title/logo overlay before fading in
+      cancelFadeIn();
+      previewHost.hidden = false;
+      fadeInTimer = window.setTimeout(function () {
+        fadeInTimer = null;
+        if (previewDesired && !playingFull) showPreview();
+      }, 600);
+    }
+
     function hidePreviewVisual() {
+      cancelFadeIn();
       previewHost.classList.remove("is-visible");
       root.classList.remove("is-previewing");
       window.setTimeout(function () {
@@ -148,6 +200,7 @@
     function pausePreview() {
       previewDesired = false;
       stopLoopWatch();
+      cancelFadeIn();
       if (previewPlayer && previewReady) {
         try {
           previewPlayer.pauseVideo();
@@ -207,9 +260,9 @@
             },
             onStateChange: function (event) {
               if (playingFull || !previewDesired) return;
-              // 1 = playing
+              // 1 = playing — delay fade so title chrome never flashes
               if (event.data === 1) {
-                showPreview();
+                scheduleShowPreview();
                 startLoopWatch();
               }
               // 0 = ended (hit end=previewEnd) — loop segment
@@ -330,12 +383,12 @@
   }
 
   function boot() {
-    var data = window.ZAYDIO_LATEST_VIDEO;
-    hydrateMeta(data);
-    if (!data || !data.id) return;
+    var latest = window.ZAYDIO_LATEST_VIDEO;
+    hydrateMeta(latest);
     var roots = document.querySelectorAll("[data-lv-player]");
     for (var i = 0; i < roots.length; i++) {
-      initPlayer(roots[i], data);
+      var data = dataFromRoot(roots[i], latest);
+      if (data) initPlayer(roots[i], data);
     }
   }
 

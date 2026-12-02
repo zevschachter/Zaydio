@@ -14,7 +14,7 @@
 import { BLOG_POSTS, type BlogPost } from "./blog_posts.ts";
 
 /** Bumped whenever blog.css changes, so cached CSS can't hide a restyle. */
-export const BLOG_CSS_VERSION = "13";
+export const BLOG_CSS_VERSION = "14";
 /** Bumped whenever blog/helpful.js changes. */
 export const HELPFUL_JS_VERSION = "5";
 

@@ -21,7 +21,9 @@ https://zaydio.com
   --color-coral:      #FF6B6B;
   --color-coral-dark: #D63B3B; /* WCAG AA with white text */
   --color-purple:     #C084FC;
+  --color-purple-dark:#7C3AED; /* WCAG AA with white text on album heroes */
   --color-green:      #6BCB77;
+  --color-green-dark: #2E8B57; /* WCAG AA with white text (Island Vibes) */
   --color-orange:     #FF8C42;
   --color-orange-dark:#C2571A; /* WCAG AA with white text */
   --color-orange-light:#FFF4EC;
@@ -463,7 +465,9 @@ strong {
   font-weight: var(--font-weight-bold);
   display: block;
   color: var(--dark-color);
-  max-width: 48px;
+  width: auto;
+  max-width: none;
+  overflow: visible;
 }
 
 .navbar .navbar-brand,
@@ -527,9 +531,17 @@ strong {
   padding-bottom: 15px;
 }
 
-.navbar-nav .nav-link.active, 
 .navbar-nav .nav-link:hover {
   color: var(--link-hover-color);
+}
+
+/* Active nav: white + underline (yellow on purple was 3.5:1) */
+.navbar-nav .nav-link.active {
+  color: #ffffff;
+  font-weight: var(--font-weight-bold);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 .music-nav-item {
@@ -1163,15 +1175,26 @@ strong {
   display: none !important;
 }
 
-.lv-player__preview iframe,
 .lv-player__full iframe,
-.lv-player__preview > div,
 .lv-player__full > div {
   position: absolute;
   inset: 0;
   width: 100%;
   height: 100%;
   border: 0;
+}
+
+/* Crop YouTube title/logo chrome out of the muted hover preview */
+.lv-player__preview iframe,
+.lv-player__preview > div {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 100%;
+  border: 0;
+  transform: translate(-50%, -50%) scale(1.35);
+  transform-origin: center center;
 }
 
 /* Legacy class kept for older markup; play control now lives on .lv-player__play */
@@ -1872,22 +1895,53 @@ strong {
     font-size: 28px;
   }
 
-  .navbar-brand-image {
-    transform: scale(3);
-    transform-origin: left center;
-    margin-left: -10px !important;
-  }
-
-  .navbar-brand {
+  /* Full ZAYDIO wordmark at mobile — no scale/clip that cut it to ZA/ZAYD */
+  .navbar-brand,
+  .seo-navbar .navbar-brand {
     justify-content: flex-start !important;
     padding-left: 0 !important;
     margin-left: 0 !important;
-    overflow: hidden;
-    max-width: min(42vw, 160px);
+    overflow: visible;
+    width: auto;
+    max-width: none;
+    flex-shrink: 0;
   }
 
-  .navbar > .container {
-    overflow-x: clip;
+  .navbar-brand-image,
+  .seo-navbar .navbar-brand-image {
+    height: 48px;
+    width: auto;
+    max-width: none;
+    transform: none !important;
+    margin-left: 0 !important;
+    padding: 0;
+  }
+
+  .navbar-brand-image:hover,
+  .seo-navbar .navbar-brand-image:hover {
+    transform: none !important;
+  }
+
+  .seo-navbar {
+    overflow: visible;
+  }
+
+  .navbar > .container,
+  .seo-navbar > .container {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .navbar .d-lg-none.ms-auto.me-3 {
+    margin-left: auto !important;
+    margin-right: 8px !important;
+    flex-shrink: 0;
+  }
+
+  .navbar-toggler {
+    flex-shrink: 0;
   }
 
   h3 {
@@ -4001,9 +4055,16 @@ video.album-cover-img {
   font-weight: 600;
 }
 
-.seo-navbar .nav-link:hover,
+.seo-navbar .nav-link:hover {
+  color: #FFE66D;
+}
+
 .seo-navbar .nav-link.active {
-  color: #FFD93D;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 .seo-page .seo-hero {
@@ -4607,9 +4668,16 @@ video.album-cover-img {
   font-weight: 700;
 }
 
-.seo-navbar .nav-link:hover,
+.seo-navbar .nav-link:hover {
+  color: var(--teal-dark);
+}
+
 .seo-navbar .nav-link.active {
   color: var(--teal-dark);
+  font-weight: 800;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 
 /* Light header: dark hamburger (seo-navbar is white) */
@@ -4671,10 +4739,10 @@ video.album-cover-img {
 .seo-hero--album.page-header--coral { background: var(--color-coral-dark); }
 
 .page-header--purple,
-.seo-hero--lullaby.page-header--purple { background: var(--color-purple); }
+.seo-hero--lullaby.page-header--purple { background: var(--color-purple-dark); }
 
 .page-header--green,
-.seo-hero--lullaby.page-header--green { background: var(--color-green); }
+.seo-hero--lullaby.page-header--green { background: var(--color-green-dark); }
 
 .seo-hero--album.page-header--teal { background: var(--teal-dark); }
 
@@ -5099,7 +5167,7 @@ video.album-cover-img {
 .videos-page .zaydio-teal-bounce span {
   display: inline-block;
   font-weight: 900;
-  color: var(--color-teal);
+  color: #FFE66D; /* was #4ECDC4 on orange-dark — 2.3:1 */
   animation: zaydioLetterWave 2.5s ease-in-out infinite;
 }
 
@@ -5273,12 +5341,23 @@ video.album-cover-img {
 }
 
 .videos-page .video-card iframe,
-.videos-page .video-card-thumb {
+.videos-page .video-card-thumb,
+.videos-page .video-card .lv-player {
   width: 100%;
   aspect-ratio: 16 / 9;
   display: block;
   border: none;
   object-fit: cover;
+}
+
+.videos-page .video-card .lv-player__stage {
+  border-radius: 0;
+}
+
+.videos-page .video-card .lv-player__thumb,
+.videos-page .video-card .lv-player__img,
+.videos-page .video-card .lv-player__full {
+  border-radius: 0;
 }
 
 .videos-page .video-card-thumb-link {

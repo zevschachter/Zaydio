@@ -549,7 +549,7 @@ body:has(#consent-banner) .blog-main {
 .blog-signup-btn {
   appearance: none;
   border: none;
-  background: var(--color-teal);
+  background: var(--teal-dark, #1A7F78);
   color: #fff;
   font-family: var(--heading-font-family);
   font-weight: 700;
@@ -560,7 +560,7 @@ body:has(#consent-banner) .blog-main {
 }
 
 .blog-signup-btn:hover {
-  background: var(--color-teal-dark, #3db8b0);
+  background: #156960;
 }
 
 .blog-signup-success {
