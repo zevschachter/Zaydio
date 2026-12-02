@@ -23,7 +23,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
     <link href="bootstrap.min.css?v=5.1" rel="stylesheet">
-    <link href="zaydio.css?v=12.0" rel="stylesheet">
+    <link href="zaydio.css?v=12.2" rel="stylesheet">
     <script type="application/ld+json">
     [
         {
@@ -62,7 +62,7 @@
             <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-lg-auto">
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="/#browse-albums">Music</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/music.html">Music</a></li>
                     <li class="nav-item"><a class="nav-link" href="/videos.html">Videos</a></li>
                     <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
                     <li class="nav-item"><a class="nav-link active" href="/parents.html" aria-current="page">For Families</a></li>
@@ -157,8 +157,8 @@
                 <p class="parents-signup__lead">Join Zaydio families and be the first to hear new songs, videos, and adventures.</p>
                 <p class="parents-signup__privacy">We only use your email to share Zaydio updates. See our <a href="/privacy.html">Privacy Policy</a>.</p>
                 <div id="parents-signup-success" class="parents-signup__success" hidden>Thanks for signing up! You&rsquo;re on the list.</div>
-                <!-- TODO: replace FORMSUBMIT_ALIAS with FormSubmit random-string alias -->
-                <form class="signup-form parents-signup__form" id="parents-signup-form" action="https://formsubmit.co/FORMSUBMIT_ALIAS" method="POST">
+                <!-- TODO: swap to FormSubmit alias -->
+                <form class="signup-form parents-signup__form" id="parents-signup-form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
                     <input type="hidden" name="_subject" value="New Zaydio email signup">
                     <input type="hidden" name="_captcha" value="false">
                     <input type="hidden" name="_next" value="https://www.zaydio.com/parents.html?signedup=1">
@@ -179,6 +179,7 @@
         <div class="container">
             <nav class="footer-nav text-center mb-3" aria-label="Site pages">
                 <a href="/">Home</a>
+                <a href="/music.html">Music</a>
                 <a href="/videos.html">Videos</a>
                 <a href="/blog/">Blog</a>
                 <a href="/parents.html">For Families</a>

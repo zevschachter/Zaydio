@@ -23,6 +23,7 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   { loc: "https://www.zaydio.com/parents.html", changefreq: "monthly", priority: "0.8" },
   { loc: "https://www.zaydio.com/privacy.html", changefreq: "monthly", priority: "0.7" },
   { loc: "https://www.zaydio.com/videos.html", changefreq: "weekly", priority: "0.8" },
+  { loc: "https://www.zaydio.com/music.html", changefreq: "weekly", priority: "0.9" },
   { loc: "https://www.zaydio.com/blog/", changefreq: "weekly", priority: "0.8" },
   ...blogEntries("en"),
   { loc: "https://www.zaydio.com/es/blog/", changefreq: "weekly", priority: "0.7" },

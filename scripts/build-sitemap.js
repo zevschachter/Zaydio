@@ -17,6 +17,7 @@ const STATIC_PAGES = [
   { loc: "https://www.zaydio.com/parents.html", file: "parents.html", changefreq: "monthly", priority: "0.8" },
   { loc: "https://www.zaydio.com/privacy.html", file: "privacy.html", changefreq: "monthly", priority: "0.7" },
   { loc: "https://www.zaydio.com/videos.html", file: "videos.html", changefreq: "weekly", priority: "0.8" },
+  { loc: "https://www.zaydio.com/music.html", file: "music.html", changefreq: "weekly", priority: "0.9" },
   { loc: "https://www.zaydio.com/blog/", file: "blog/index.html", changefreq: "weekly", priority: "0.8" },
   { loc: "https://www.zaydio.com/es/blog/", file: "es/blog/index.html", changefreq: "weekly", priority: "0.7" },
   { loc: "https://www.zaydio.com/albums/everybody-sing.html", file: "albums/everybody-sing.html", changefreq: "monthly", priority: "0.9" },
