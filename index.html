@@ -89,128 +89,47 @@
 
         <!-- Structured Data for Google Rich Results -->
         <script type="application/ld+json">
-        [
-            {
-                "@context": "https://schema.org",
-                "@type": "Organization",
-                "@id": "https://www.zaydio.com/#organization",
-                "name": "Zaydio",
-                "url": "https://www.zaydio.com/",
-                "logo": "https://www.zaydio.com/ZAYDIOLOGO.webp",
-                "description": "Original children's music and honest, research-backed answers for parents of little kids.",
-                "founder": { "@id": "https://www.zaydio.com/#bradley" },
-                "sameAs": [
-                    "https://open.spotify.com/artist/4fTjSdSh2hpjOECARv9qyF",
-                    "https://music.apple.com/us/artist/zaydio/1868898316",
-                    "https://music.amazon.com/artists/B0GGN6CHBL/zaydio",
-                    "https://www.youtube.com/@zaydioandpals",
-                    "https://www.youtube.com/@zaydioespanol",
-                    "https://www.instagram.com/zaydioandpals",
-                    "https://www.tiktok.com/@zaydiofun",
-                    "https://www.facebook.com/people/Zaydio/61576408836638/"
-                ]
-            },
-            {
-                "@context": "https://schema.org",
-                "@type": "Person",
-                "@id": "https://www.zaydio.com/#bradley",
-                "name": "Bradley Schachter",
-                "jobTitle": "Composer and Performer",
-                "description": "Composer and performer with over 45 years of musicianship; writes and performs all Zaydio songs.",
-                "worksFor": { "@id": "https://www.zaydio.com/#organization" },
-                "sameAs": [
-                    "https://bradleysongs.com/about/"
-                ]
-            },
-            {
-                "@context": "https://schema.org",
-                "@type": "WebSite",
-                "name": "Zaydio",
-                "url": "https://www.zaydio.com/",
-                "description": "Original kids' music written by a grandfather with 45+ years of musicianship — plus honest, research-backed answers to the questions every parent of little kids is googling."
-            },
-            {
-                "@context": "https://schema.org",
-                "@type": "MusicGroup",
-                "name": "Zaydio",
-                "url": "https://www.zaydio.com/",
-                "image": "https://www.zaydio.com/og-image.jpg",
-                "description": "Original kids' music written by a grandfather with 45+ years of musicianship — plus honest, research-backed answers to the questions every parent of little kids is googling.",
-                "genre": ["Children's Music", "Family", "Educational"],
-                "sameAs": [
-                    "https://open.spotify.com/artist/4fTjSdSh2hpjOECARv9qyF",
-                    "https://music.apple.com/us/artist/zaydio/1868898316",
-                    "https://music.amazon.com/artists/B0GGN6CHBL/zaydio",
-                    "https://www.youtube.com/@zaydioandpals",
-                    "https://www.youtube.com/@zaydioespanol",
-                    "https://www.instagram.com/zaydioandpals",
-                    "https://www.tiktok.com/@zaydiofun",
-                    "https://www.facebook.com/people/Zaydio/61576408836638/"
-                ],
-                "album": [
-                    {
-                        "@type": "MusicAlbum",
-                        "name": "The New Abc's",
-                        "datePublished": "2026",
-                        "numTracks": 14,
-                        "url": "https://www.zaydio.com/albums/the-new-abcs.html",
-                        "image": "https://www.zaydio.com/album-the-new-abcs.webp",
-                        "description": "Educational ABC songs for kids — fun alphabet learning through music.",
-                        "byArtist": { "@type": "MusicGroup", "name": "Zaydio" }
-                    },
-                    {
-                        "@type": "MusicAlbum",
-                        "name": "Everybody Sing",
-                        "datePublished": "2026",
-                        "numTracks": 12,
-                        "url": "https://www.zaydio.com/albums/everybody-sing.html",
-                        "image": "https://www.zaydio.com/album-everybody-sing.webp",
-                        "description": "Family sing-along album with catchy kids songs everyone can enjoy together.",
-                        "byArtist": { "@type": "MusicGroup", "name": "Zaydio" }
-                    },
-                    {
-                        "@type": "MusicAlbum",
-                        "name": "Sing Along Lullabies",
-                        "datePublished": "2026",
-                        "numTracks": 14,
-                        "url": "https://www.zaydio.com/albums/sing-along-lullabies.html",
-                        "image": "https://www.zaydio.com/album-sing-along-lullabies.webp",
-                        "description": "Gentle bedtime lullabies and calming sing-along songs for kids.",
-                        "byArtist": { "@type": "MusicGroup", "name": "Zaydio" }
-                    },
-                    {
-                        "@type": "MusicAlbum",
-                        "name": "Island Vibes Lullabies",
-                        "datePublished": "2026",
-                        "numTracks": 12,
-                        "url": "https://www.zaydio.com/albums/island-vibes-lullabies.html",
-                        "image": "https://www.zaydio.com/album-island-vibes-lullabies.webp",
-                        "description": "Relaxing island-inspired lullabies for winding down at bedtime.",
-                        "byArtist": { "@type": "MusicGroup", "name": "Zaydio" }
-                    }
-                ]
-            },
-            {
-                "@context": "https://schema.org",
-                "@type": "VideoObject",
-                "name": "The New ABCs - Zaydio Music Video",
-                "description": "Educational kids music video teaching the alphabet through fun sing-along songs.",
-                "thumbnailUrl": "https://img.youtube.com/vi/9THE3AafK7w/maxresdefault.jpg",
-                "uploadDate": "2026-01-01",
-                "contentUrl": "https://www.youtube.com/watch?v=9THE3AafK7w",
-                "embedUrl": "https://www.youtube.com/embed/9THE3AafK7w"
-            }
-        ]
+        {
+            "@context": "https://schema.org",
+            "@graph": [
+                {
+                    "@type": "Organization",
+                    "@id": "https://www.zaydio.com/#organization",
+                    "name": "Zaydio",
+                    "url": "https://www.zaydio.com/",
+                    "logo": "https://www.zaydio.com/ZAYDIOLOGO.webp",
+                    "sameAs": [
+                        "https://www.youtube.com/@zaydioandpals",
+                        "https://www.youtube.com/@zaydioespanol",
+                        "https://www.instagram.com/zaydioandpals",
+                        "https://www.tiktok.com/@zaydiofun",
+                        "https://www.facebook.com/people/Zaydio/61576408836638/",
+                        "https://open.spotify.com/artist/4fTjSdSh2hpjOECARv9qyF",
+                        "https://music.apple.com/us/artist/zaydio/1868898316",
+                        "https://music.amazon.com/artists/B0GGN6CHBL/zaydio"
+                    ]
+                },
+                {
+                    "@type": "WebSite",
+                    "@id": "https://www.zaydio.com/#website",
+                    "name": "Zaydio",
+                    "url": "https://www.zaydio.com/",
+                    "publisher": { "@id": "https://www.zaydio.com/#organization" }
+                }
+            ]
+        }
         </script>
+        <script defer src="latest-video.js"></script>
 
         <script defer src="consent.js?v=7.3"></script>
         
     </head>
     
-    <body>
+    <body class="home-page">
 
         <div class="music-popup-overlay" id="music-popup-overlay"></div>
         <div class="music-popup" id="music-popup" role="dialog" aria-modal="true" aria-labelledby="music-popup-title">
+            <button type="button" class="music-popup-close" id="music-popup-close" aria-label="Close">&times;</button>
             <div id="music-popup-albums" class="music-popup-view">
                 <h2 id="music-popup-title" class="music-popup-heading music-popup-mobile-albums">Browse All Albums</h2>
                 <h2 class="music-popup-heading music-popup-desktop-heading">Stream Zaydio</h2>
@@ -390,7 +309,7 @@
                         </div>
 
                         <div class="col-lg-6 col-12">
-                            <p class="text-white mb-2 hero-now-playing-label">&#9654; Now Playing</p>
+                            <p class="text-white mb-2 hero-now-playing-label" id="hero-now-playing-label" hidden>&#9654; Now Playing <span id="hero-now-playing-title"></span></p>
                             <div class="hero-video-frame mb-3">
                                 <div class="ratio ratio-16x9">
                                     <iframe
@@ -405,7 +324,7 @@
                             </div>
                             <div class="text-center">
                                 <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="hero-more-yt">
-                                    See More <span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> on YouTube &rarr;
+                                    See More on YouTube &rarr;
                                 </a>
                             </div>
                         </div>
@@ -467,10 +386,9 @@
                         </div>
                         <div class="col-lg-7 col-md-6 col-12 text-center welcome-open__copy">
                             <h2 class="mb-3 welcome-open__title">
-                                <span class="visually-hidden">Welcome to Zaydio</span>
-                                <span class="welcome-lockup" aria-hidden="true">
+                                <span class="welcome-lockup">
                                     <span class="welcome-lockup__eyebrow">Welcome to</span>
-                                    <img class="welcome-lockup__logo" src="ZAYDIOLOGO.webp?v=3" width="420" height="193" alt="" aria-hidden="true" decoding="async" onerror="this.src='ZAYDIOLOGO.png?v=3'">
+                                    <img class="welcome-lockup__logo" src="ZAYDIOLOGO.webp?v=3" width="420" height="193" alt="Zaydio" decoding="async" onerror="this.src='ZAYDIOLOGO.png?v=3'">
                                 </span>
                             </h2>
                             <p class="mb-4 mx-auto welcome-open__lede">
@@ -514,7 +432,6 @@
                     <div id="album-embeds"></div>
 
                     <div id="browse-albums" class="browse-albums browse-albums--desktop mt-5">
-                        <h3 class="text-white text-center mb-4">Browse All Albums</h3>
                         <div id="browse-albums-grid" class="row g-3 justify-content-center">
                             <div class="col-md-6 col-lg-3"><a href="/albums/everybody-sing.html" class="album-card text-decoration-none"><img src="album-everybody-sing.webp" alt="Everybody Sing — Zaydio family sing-along album" width="120" height="120" loading="lazy"></a></div>
                             <div class="col-md-6 col-lg-3"><a href="/albums/the-new-abcs.html" class="album-card text-decoration-none"><img src="album-the-new-abcs.webp" alt="The New ABCs — Zaydio educational alphabet album" width="120" height="120" loading="lazy"></a></div>
@@ -585,7 +502,7 @@
                     <div class="row">
 
                         <div class="col-lg-12 col-12 text-center mb-4 mb-lg-5">
-                            <h2 class="about-title">About <span class="visually-hidden">Zaydio</span><span class="about-title-dance" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">A</span><span style="animation-delay:0.2s">Y</span><span style="animation-delay:0.3s">D</span><span style="animation-delay:0.4s">I</span><span style="animation-delay:0.5s">O</span></span></h2>
+                            <h2 class="about-title" aria-label="About Zaydio">About <span class="about-title-dance" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">A</span><span style="animation-delay:0.2s">Y</span><span style="animation-delay:0.3s">D</span><span style="animation-delay:0.4s">I</span><span style="animation-delay:0.5s">O</span></span></h2>
                         </div>
 
                         <div class="col-lg-12 col-12 mb-5">
@@ -609,7 +526,7 @@
                                 </div>
                                 <h3 class="mb-3" style="font-weight: 700;">Our Story</h3>
 
-                                <p class="mb-0"><span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">A</span><span style="animation-delay:0.2s">Y</span><span style="animation-delay:0.3s">D</span><span style="animation-delay:0.4s">I</span><span style="animation-delay:0.5s">O</span></span> creates joyful music, colorful characters, and playful adventures that help children sing, learn, and explore. Every song is written by composer <a href="https://bradleysongs.com/about/" target="_blank" rel="noopener noreferrer">Bradley Schachter</a> — a musician with over 45 years of playing experience, now making music for the newest generation of his own family, and yours.</p>
+                                <p class="mb-0"><span class="zaydio-rainbow-sm" aria-label="Zaydio"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">A</span><span style="animation-delay:0.2s">Y</span><span style="animation-delay:0.3s">D</span><span style="animation-delay:0.4s">I</span><span style="animation-delay:0.5s">O</span></span> creates joyful music, colorful characters, and playful adventures that help children sing, learn, and explore. Every song is written by composer <a href="https://bradleysongs.com/about/" target="_blank" rel="noopener noreferrer">Bradley Schachter</a> — a musician with over 45 years of playing experience, now making music for the newest generation of his own family, and yours.</p>
                             </div>
 
                         </div>
@@ -618,7 +535,7 @@
                 </div>
             </section>
 
-                <!-- Wavy transition: teal into off-white for Upcoming Content -->
+                <!-- Wavy transition: teal into off-white for Latest Video -->
                 <div class="wave-teal-cream">
                     <svg class="wave-animated wave-divider wave-teal-cream" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 80" preserveAspectRatio="none">
                         <g class="wave-shift">
@@ -634,6 +551,11 @@
                     <h2 id="home-blog-heading" class="mb-4" style="font-family:var(--heading-font-family);">From the Blog</h2>
                     <ul class="list-unstyled mb-4" style="display:grid;gap:1.25rem;">
                         <li>
+                            <a href="/blog/first-work-then-zaydio-premack-principle/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">First Work, Then Zaydio: The 60-Year-Old Science Behind “Grandma’s Rule”</a>
+                            <p class="mb-1" style="color:var(--p-color);">Why “first this, then your favorite song” works on even the most stubborn kids — the Premack principle explained for parents, with a printable First/Then idea.</p>
+                            <time datetime="2026-12-02" style="font-size:0.9rem;opacity:0.75;">December 2, 2026</time>
+                        </li>
+                        <li>
                             <a href="/blog/you-dont-have-to-sing-well/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">You Don't Have to Sing Well: Why Your Toddler Prefers Your Voice Anyway</a>
                             <p class="mb-1" style="color:var(--p-color);">Babies don't grade on pitch. The research on why your imperfect, off-key singing is exactly what your toddler wants to hear — and what recordings can't replace.</p>
                             <time datetime="2026-08-10" style="font-size:0.9rem;opacity:0.75;">August 10, 2026</time>
@@ -642,11 +564,6 @@
                             <a href="/blog/toddler-screen-time-honest-take/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">Screen Time for Toddlers: An Honest Take From People Who Make Toddler Content</a>
                             <p class="mb-1" style="color:var(--p-color);">We make toddler music videos for a living. Here's our honest read of the screen time research — including when not to use our videos.</p>
                             <time datetime="2026-08-04" style="font-size:0.9rem;opacity:0.75;">August 4, 2026</time>
-                        </li>
-                        <li>
-                            <a href="/blog/why-toddlers-want-the-same-song-on-repeat/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">Why Toddlers Want the Same Song on Repeat (It's Not Torture, It's Learning)</a>
-                            <p class="mb-1" style="color:var(--p-color);">The 40th play-through is doing more for your toddler's brain than the 1st. The science of why kids demand repetition and why you should (usually) give in.</p>
-                            <time datetime="2026-07-29" style="font-size:0.9rem;opacity:0.75;">July 29, 2026</time>
                         </li>
                     </ul>
                     <p class="mb-0"><a href="https://www.zaydio.com/blog/" style="font-weight:700;">Read all posts &rarr;</a></p>
@@ -666,69 +583,32 @@
                 </div>
             </section>
 
-            <section class="events-section section-bg section-padding reveal" id="section_4">
+            <section class="events-section section-bg section-padding reveal" id="section_4" aria-labelledby="latest-video-heading">
                 <div class="container">
                     <div class="row">
-
                         <div class="col-lg-12 col-12">
-                            <h2 class="mb-lg-3">Upcoming Content</h2>
+                            <h2 class="mb-lg-3" id="latest-video-heading">Latest Video</h2>
                         </div>
 
-                        <div class="row custom-block mb-3">
-                            <div class="col-lg-2 col-md-4 col-12 order-2 order-md-0 order-lg-0">
-                                <div class="custom-block-date-wrap d-flex d-lg-block d-md-block align-items-center mt-3 mt-lg-0 mt-md-0">
-                                    <span class="custom-block-date mb-lg-1 mb-0 me-3 me-lg-0 me-md-0">16</span>
-                                    
-                                    <strong class="text-white">August 2026</strong>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-8 col-12 order-1 order-lg-0">
-                                <div class="custom-block-image-wrap">
-                                    <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="parallax-wrap custom-block-media-link" aria-label="Birds Eat Worms — Zaydio kids music video coming August 16, 2026">
-                                        <video class="custom-block-image img-fluid lazy-video" loop muted playsinline preload="none" aria-label="Birds Eat Worms — Zaydio kids music video coming August 16, 2026" style="border-radius: 12px; width: 100%; height: auto;">
-                                            <source data-src="birdseatwormslooiingimsge.mp4" type="video/mp4">
-                                        </video>
+                        <div class="row custom-block mb-3 align-items-center">
+                            <div class="col-lg-5 col-12">
+                                <div class="custom-block-image-wrap latest-video-embed-wrap">
+                                    <a id="latest-video-thumb-link" href="https://www.youtube.com/watch?v=yJslZC8NPuw" target="_blank" rel="noopener noreferrer" class="latest-video-thumb" aria-label="Watch Bubbles on YouTube">
+                                        <img id="latest-video-thumb" src="https://i.ytimg.com/vi/yJslZC8NPuw/hqdefault.jpg" alt="Bubbles — Zaydio music video" width="480" height="360" loading="lazy" class="img-fluid" style="border-radius: 12px; width: 100%; height: auto;">
+                                        <span class="latest-video-play" aria-hidden="true">&#9654;</span>
                                     </a>
+                                    <div id="latest-video-embed" class="ratio ratio-16x9" hidden></div>
                                 </div>
                             </div>
 
-                            <div class="col-lg-6 col-12 order-3 order-lg-0">
-                                <div class="custom-block-info mt-2 mt-lg-0">
-                                    <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="events-title mb-3">Birds Eat Worms Music Video</a>
-
-                                    <p class="mb-0" style="font-size: 0.9rem; padding-right: 10px;">Get ready for <span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span>'s latest music video featuring birds eating worms! Coming August 16th, 2026. A fun, family-friendly adventure you won't want to miss.</p>
-
-                                    <div class="d-flex flex-wrap border-top mt-4 pt-3">
-
-                                        <div class="mb-4 mb-lg-0">
-                                            <div class="d-flex flex-wrap align-items-center mb-1">
-                                                <span class="custom-block-span">Release Date:</span>
-
-                                                <p class="mb-0">August 16, 2026</p>
-                                            </div>
-
-                                            <div class="d-flex flex-wrap align-items-center">
-                                                <span class="custom-block-span">Type:</span>
-
-                                                <p class="mb-0">Music Video</p>
-                                            </div>
-                                        </div>
-
-                                        <div class="d-flex align-items-center ms-lg-auto">
-                                            <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="btn custom-btn">Get Notified on YouTube</a>
-                                        </div>
-                                    </div>
+                            <div class="col-lg-7 col-12">
+                                <div class="custom-block-info mt-3 mt-lg-0">
+                                    <h3 class="events-title mb-3" id="latest-video-title">Bubbles</h3>
+                                    <p class="mb-3" id="latest-video-description" style="font-size: 0.95rem; padding-right: 10px;">A bubbly sing-along with Zaydio's animal friends — yaks, dinos, bears, rams, a fox and parrots!</p>
+                                    <a id="latest-video-watch" href="https://www.youtube.com/watch?v=yJslZC8NPuw" target="_blank" rel="noopener noreferrer" class="btn custom-btn">Watch on YouTube</a>
                                 </div>
                             </div>
                         </div>
-
-                        <div class="col-12 mt-4">
-                            <div class="text-center" style="background: linear-gradient(135deg, rgba(108,92,231,0.15), rgba(78,205,196,0.15)); border-radius: 20px; padding: 30px 20px;">
-                                <p class="mb-0" style="font-size: 1.25rem; font-weight: 700;">Coming August 16, 2026</p>
-                            </div>
-                        </div>
-
                     </div>
                 </div>
             </section>
@@ -752,9 +632,9 @@
                 <div class="row align-items-center mb-4">
                     <div class="col-lg-6 col-12 mb-4 mb-lg-0 text-center text-lg-start">
                         <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">
-                            <img src="ZAYDIOLOGO.webp?v=3" alt="Zaydio kids music logo" loading="lazy" class="footer-logo" width="140" height="140" onerror="this.src='ZAYDIOLOGO.png?v=3'">
+                            <img src="ZAYDIOLOGO.webp?v=3" alt="" loading="lazy" class="footer-logo" width="140" height="140" onerror="this.src='ZAYDIOLOGO.png?v=3'">
                         </a>
-                        <p class="text-white mt-3 mb-3" style="font-size: 1.1rem; opacity: 0.9;">Follow <span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> on all your favorite platforms</p>
+                        <p class="text-white mt-3 mb-3" style="font-size: 1.1rem; opacity: 0.9;">Follow <span class="zaydio-rainbow-sm" aria-label="Zaydio"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> on all your favorite platforms</p>
                         <a href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer"
                            class="btn" style="background: rgba(255,255,255,0.2); color: #fff; border: 2px solid rgba(255,255,255,0.4); padding: 12px 30px; border-radius: 50px; font-family: var(--heading-font-family); font-weight: 600; font-size: 1rem; transition: all 0.3s ease; backdrop-filter: blur(4px);">
                             Visit Our Linktree &rarr;
@@ -788,21 +668,21 @@
                 <hr style="border-color: rgba(255,255,255,0.25); margin: 20px 0;">
 
                 <nav class="footer-nav text-center mb-3" aria-label="Site pages">
-                    <a href="/">Home</a>
-                    <a href="videos.html">Videos</a>
-                    <a href="/blog/">Blog</a>
-                    <a href="/parents.html">For Families</a>
-                    <a href="/privacy.html">Privacy</a>
-                    <a href="/es/blog/" hreflang="es" lang="es">Zaydio en Espa&ntilde;ol</a>
-                    <a href="albums/everybody-sing.html">Everybody Sing</a>
-                    <a href="albums/the-new-abcs.html">The New ABCs</a>
-                    <a href="albums/sing-along-lullabies.html">Sing Along Lullabies</a>
-                    <a href="albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
-                </nav>
+                <a href="/">Home</a>
+                <a href="/videos.html">Videos</a>
+                <a href="/blog/">Blog</a>
+                <a href="/parents.html">For Families</a>
+                <a href="/privacy.html">Privacy</a>
+                <a href="/es/blog/" hreflang="es" lang="es">Zaydio en Espa&ntilde;ol</a>
+                <a href="/albums/everybody-sing.html">Everybody Sing</a>
+                <a href="/albums/the-new-abcs.html">The New ABCs</a>
+                <a href="/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
+                <a href="/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
+            </nav>
 
                 <div class="row align-items-center">
                     <div class="col-lg-6 col-12 mb-3 mb-lg-0 text-center text-lg-start">
-                        <p class="copyright-text mb-0" style="white-space: nowrap; color: #ffffff;">Copyright &copy; 2026 <span class="visually-hidden">Zaydio</span><span class="zaydio-rainbow-sm" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span></p>
+                        <p class="copyright-text mb-0" style="white-space: nowrap; color: #ffffff;">Copyright &copy; 2026 <span class="zaydio-rainbow-sm" aria-label="Zaydio"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span></p>
                     </div>
                     <div class="col-lg-6 col-12 text-lg-end text-center d-lg-none">
                         <div class="footer-social">
@@ -830,7 +710,7 @@
         <script src="jquery.min.js?v=5.1"></script>
         <script src="bootstrap.bundle.min.js?v=5.1"></script>
         <script src="jquery.sticky.js?v=5.1"></script>
-        <script src="click-scroll.js?v=5.1"></script>
+        <script src="click-scroll.js?v=5.2"></script>
         <script src="animated-headline.js?v=5.2"></script>
         <script src="modernizr.js?v=5.1"></script>
         <script src="custom.js?v=5.1"></script>
@@ -962,7 +842,7 @@
                                 card.setAttribute('aria-label', album.name);
                                 card.addEventListener('click', function() {
                                     if (typeof window.openZaydioAlbumPicker === 'function') {
-                                        window.openZaydioAlbumPicker(album);
+                                        window.openZaydioAlbumPicker(album, card);
                                     }
                                 });
 
@@ -1086,41 +966,76 @@
                         });
                 }
 
-                function openMusicPopup(album) {
+                var musicPopupTrigger = null;
+                var musicPopupClose = document.getElementById('music-popup-close');
+
+                function getMusicPopupFocusable() {
+                    if (!musicPopup) return [];
+                    return Array.prototype.slice.call(
+                        musicPopup.querySelectorAll(
+                            'a[href], button:not([disabled]), input:not([disabled]), [tabindex]:not([tabindex="-1"])'
+                        )
+                    ).filter(function (el) {
+                        return el.offsetParent !== null || el === document.activeElement;
+                    });
+                }
+
+                function trapMusicPopupFocus(e) {
+                    if (!musicPopup || !musicPopup.classList.contains('active') || e.key !== 'Tab') return;
+                    var focusable = getMusicPopupFocusable();
+                    if (!focusable.length) return;
+                    var first = focusable[0];
+                    var last = focusable[focusable.length - 1];
+                    if (e.shiftKey && document.activeElement === first) {
+                        e.preventDefault();
+                        last.focus();
+                    } else if (!e.shiftKey && document.activeElement === last) {
+                        e.preventDefault();
+                        first.focus();
+                    }
+                }
+
+                function openMusicPopup(album, triggerEl) {
+                    musicPopupTrigger = triggerEl || document.activeElement;
                     musicPopup.classList.add('active');
                     musicOverlay.classList.add('active');
+                    document.addEventListener('keydown', trapMusicPopupFocus);
 
                     if (album) {
                         showMusicAlbumDetail(album);
-                        return;
-                    }
-
-                    if (isDesktopAlbumBrowse()) {
+                    } else {
                         showMusicAlbumList();
-                        return;
+                        if (musicAlbumGrid && !musicAlbumsCache && !window.zaydioAlbumsCache) {
+                            musicAlbumGrid.innerHTML = '<p class="music-popup-loading">Loading albums&hellip;</p>';
+                        }
+                        loadMusicAlbums()
+                            .then(renderMusicAlbumGrid)
+                            .catch(function() {
+                                if (musicAlbumGrid) {
+                                    musicAlbumGrid.innerHTML = '<p class="music-popup-loading">Could not load albums.</p>';
+                                }
+                            });
                     }
 
-                    showMusicAlbumList();
-                    if (musicAlbumGrid && !musicAlbumsCache && !window.zaydioAlbumsCache) {
-                        musicAlbumGrid.innerHTML = '<p class="music-popup-loading">Loading albums&hellip;</p>';
-                    }
-                    loadMusicAlbums()
-                        .then(renderMusicAlbumGrid)
-                        .catch(function() {
-                            if (musicAlbumGrid) {
-                                musicAlbumGrid.innerHTML = '<p class="music-popup-loading">Could not load albums.</p>';
-                            }
-                        });
+                    setTimeout(function () {
+                        var focusTarget = musicPopupBack || musicPopupClose || getMusicPopupFocusable()[0];
+                        if (focusTarget) focusTarget.focus();
+                    }, 0);
                 }
 
-                window.openZaydioAlbumPicker = function(album) {
-                    openMusicPopup(album);
+                window.openZaydioAlbumPicker = function(album, triggerEl) {
+                    openMusicPopup(album, triggerEl);
                 };
 
                 function closeMusicPopup() {
                     musicPopup.classList.remove('active');
                     musicOverlay.classList.remove('active');
+                    document.removeEventListener('keydown', trapMusicPopupFocus);
                     showMusicAlbumList();
+                    if (musicPopupTrigger && typeof musicPopupTrigger.focus === 'function') {
+                        musicPopupTrigger.focus();
+                    }
+                    musicPopupTrigger = null;
                 }
                 if (musicToggle) {
                     musicToggle.addEventListener('click', function(e) {
@@ -1134,12 +1049,26 @@
                 if (musicOverlay) {
                     musicOverlay.addEventListener('click', closeMusicPopup);
                 }
+                if (musicPopupClose) {
+                    musicPopupClose.addEventListener('click', closeMusicPopup);
+                }
+                document.addEventListener('keydown', function (e) {
+                    if (e.key === 'Escape' && musicPopup && musicPopup.classList.contains('active')) {
+                        e.preventDefault();
+                        closeMusicPopup();
+                    }
+                });
                 if (musicPopupBack) {
                     musicPopupBack.addEventListener('click', function() {
                         if (isDesktopAlbumBrowse()) {
                             closeMusicPopup();
                         } else {
                             showMusicAlbumList();
+                            setTimeout(function () {
+                                var firstCard = musicAlbumGrid && musicAlbumGrid.querySelector('button, a');
+                                if (firstCard) firstCard.focus();
+                                else if (musicPopupClose) musicPopupClose.focus();
+                            }, 0);
                         }
                     });
                 }
@@ -1169,33 +1098,44 @@
                     }, { passive: true });
                 }
 
-                // Lazy-load videos: only load src and play when scrolled into view
-                var lazyVideos = document.querySelectorAll('.lazy-video');
-                if ('IntersectionObserver' in window && lazyVideos.length) {
-                    var videoObserver = new IntersectionObserver(function(entries) {
-                        entries.forEach(function(entry) {
-                            if (entry.isIntersecting) {
-                                var video = entry.target;
-                                var sources = video.querySelectorAll('source[data-src]');
-                                sources.forEach(function(source) {
-                                    source.src = source.getAttribute('data-src');
-                                    source.removeAttribute('data-src');
-                                });
-                                video.load();
-                                video.play().catch(function() {});
-                                videoObserver.unobserve(video);
-                            }
+                // Hydrate Latest Video from /latest-video.js
+                (function hydrateLatestVideo() {
+                    var data = window.ZAYDIO_LATEST_VIDEO;
+                    if (!data || !data.id) return;
+                    var titleEl = document.getElementById('latest-video-title');
+                    var descEl = document.getElementById('latest-video-description');
+                    var watchEl = document.getElementById('latest-video-watch');
+                    var thumbLink = document.getElementById('latest-video-thumb-link');
+                    var thumbImg = document.getElementById('latest-video-thumb');
+                    var embedHost = document.getElementById('latest-video-embed');
+                    var watchUrl = data.url || ('https://www.youtube.com/watch?v=' + data.id);
+                    var thumbUrl = data.thumbnailUrl || ('https://i.ytimg.com/vi/' + data.id + '/hqdefault.jpg');
+                    if (titleEl) titleEl.textContent = data.title;
+                    if (descEl) descEl.textContent = data.description;
+                    if (watchEl) {
+                        watchEl.href = watchUrl;
+                        watchEl.setAttribute('aria-label', 'Watch ' + data.title + ' on YouTube');
+                    }
+                    if (thumbImg) {
+                        thumbImg.src = thumbUrl;
+                        thumbImg.alt = data.title + ' — Zaydio music video';
+                    }
+                    if (thumbLink) {
+                        thumbLink.href = watchUrl;
+                        thumbLink.setAttribute('aria-label', 'Watch ' + data.title + ' on YouTube');
+                        thumbLink.addEventListener('click', function (e) {
+                            if (!embedHost) return;
+                            e.preventDefault();
+                            thumbLink.hidden = true;
+                            embedHost.hidden = false;
+                            embedHost.innerHTML =
+                                '<iframe src="https://www.youtube.com/embed/' + encodeURIComponent(data.id) + '?autoplay=1" ' +
+                                'title="' + String(data.title).replace(/"/g, '&quot;') + ' — Zaydio music video" ' +
+                                'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
+                                'allowfullscreen loading="lazy"></iframe>';
                         });
-                    }, { rootMargin: '200px' });
-                    lazyVideos.forEach(function(v) { videoObserver.observe(v); });
-                } else {
-                    lazyVideos.forEach(function(v) {
-                        var sources = v.querySelectorAll('source[data-src]');
-                        sources.forEach(function(s) { s.src = s.getAttribute('data-src'); });
-                        v.load();
-                        v.play().catch(function() {});
-                    });
-                }
+                    }
+                })();
 
                 // Farm animals (#farm-scrub):
                 // - Desktop (hover): ONE scroll-scrubbed ping-pong cycle

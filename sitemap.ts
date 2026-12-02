@@ -4,6 +4,8 @@ export interface SitemapEntry {
   loc: string;
   changefreq: "weekly" | "monthly";
   priority: string;
+  /** Optional per-URL lastmod (YYYY-MM-DD). */
+  lastmod?: string;
 }
 
 function blogEntries(lang: "en" | "es"): SitemapEntry[] {
@@ -11,6 +13,7 @@ function blogEntries(lang: "en" | "es"): SitemapEntry[] {
     loc: absolutePostUrl(p.path),
     changefreq: "monthly" as const,
     priority: "0.8",
+    lastmod: p.datePublished,
   }));
 }
 
@@ -30,13 +33,27 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   { loc: "https://www.zaydio.com/albums/island-vibes-lullabies.html", changefreq: "monthly", priority: "0.9" },
 ];
 
-export function buildSitemapXml(lastmod: string): string {
-  const urls = SITEMAP_ENTRIES.map((entry) => `  <url>
+/**
+ * Build sitemap XML.
+ * - If `lastmod` is a string, use it as the default for entries without their own lastmod.
+ * - Prefer each entry's `lastmod` when present (blog publish dates, generated dates).
+ */
+export function buildSitemapXml(lastmod: string | Record<string, string> = ""): string {
+  const fallback = typeof lastmod === "string"
+    ? lastmod
+    : new Date().toISOString().slice(0, 10);
+  const byLoc = typeof lastmod === "object" && lastmod ? lastmod : {};
+
+  const urls = SITEMAP_ENTRIES.map((entry) => {
+    const date = byLoc[entry.loc] || entry.lastmod || fallback ||
+      new Date().toISOString().slice(0, 10);
+    return `  <url>
     <loc>${entry.loc}</loc>
-    <lastmod>${lastmod}</lastmod>
+    <lastmod>${date}</lastmod>
     <changefreq>${entry.changefreq}</changefreq>
     <priority>${entry.priority}</priority>
-  </url>`).join("\n");
+  </url>`;
+  }).join("\n");
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

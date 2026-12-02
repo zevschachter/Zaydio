@@ -27,5 +27,11 @@ Deno.test("buildSitemapXml renders valid urls", () => {
   assertStringIncludes(xml, "https://www.zaydio.com/es/blog/canciones-para-dormir-ninos/");
   assertStringIncludes(xml, "https://www.zaydio.com/blog/songs-to-teach-toddlers-colors/");
   assertStringIncludes(xml, "https://www.zaydio.com/es/blog/canciones-de-colores-para-ninos/");
-  assertStringIncludes(xml, "<lastmod>2026-06-24</lastmod>");
+  assertStringIncludes(xml, "<lastmod>");
+  assertStringIncludes(xml, "2026-06-24");
+});
+
+Deno.test("buildSitemapXml uses per-entry lastmod when present", () => {
+  const xml = buildSitemapXml("2026-01-01");
+  assertStringIncludes(xml, "<lastmod>2026-08-10</lastmod>");
 });

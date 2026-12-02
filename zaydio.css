@@ -13,16 +13,17 @@ https://zaydio.com
 :root {
   /* Zaydio Design System */
   --color-teal:       #4ECDC4;
-  --color-teal-dark:  #38B2AC;
+  --teal-dark:        #1A7F78;
+  --color-teal-dark:  #1A7F78; /* WCAG AA on white; was #38B2AC */
   --color-teal-light: #E8FAF9;
   --color-yellow:     #FFD93D;
   --color-yellow-dark:#F5C400;
   --color-coral:      #FF6B6B;
-  --color-coral-dark: #E85555;
+  --color-coral-dark: #D63B3B; /* WCAG AA with white text */
   --color-purple:     #C084FC;
   --color-green:      #6BCB77;
   --color-orange:     #FF8C42;
-  --color-orange-dark:#E5732A;
+  --color-orange-dark:#C2571A; /* WCAG AA with white text */
   --color-orange-light:#FFF4EC;
   --color-orange-glow:rgba(255, 140, 66, 0.35);
   --color-navy:       #1A1A2E;
@@ -33,7 +34,7 @@ https://zaydio.com
   --primary-color:                var(--color-teal);
   --secondary-color:              #6C5CE7;
   --section-bg-color:             #FFF9E6;
-  --custom-btn-bg-color:          #FF6B6B;
+  --custom-btn-bg-color:          #D63B3B;
   --custom-btn-bg-hover-color:    #FFD93D;
   --dark-color:                   #2D3436;
   --p-color:                      #636E72;
@@ -529,12 +530,38 @@ strong {
   border-radius: 20px;
   box-shadow: 0 12px 40px rgba(0,0,0,0.25);
   padding: 24px 20px;
+  padding-top: 48px;
   z-index: 1100;
   width: min(92vw, 520px);
   max-height: min(88vh, 720px);
   overflow-y: auto;
   flex-direction: column;
   gap: 12px;
+}
+
+.music-popup-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  width: 44px;
+  height: 44px;
+  border: 0;
+  border-radius: 50%;
+  background: #f1f3f4;
+  color: #2D3436;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.music-popup-close:hover,
+.music-popup-close:focus-visible {
+  background: #e1e5e8;
+  outline: 2px solid var(--teal-dark);
+  outline-offset: 2px;
 }
 
 .music-popup-heading {
@@ -819,9 +846,14 @@ strong {
   padding: 0;
   cursor: pointer;
   margin: 0;
-  width: 30px;
-  height: 35px;
+  width: 44px;
+  height: 44px;
+  min-width: 44px;
+  min-height: 44px;
   outline: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .navbar-toggler:focus {
@@ -1000,6 +1032,38 @@ strong {
   letter-spacing: 2px;
   opacity: 0.85;
   font-weight: 600;
+}
+
+.hero-now-playing-label[hidden] {
+  display: none !important;
+}
+
+.latest-video-thumb {
+  position: relative;
+  display: block;
+}
+
+.latest-video-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 107, 107, 0.92);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  pointer-events: none;
+}
+
+.latest-video-embed-wrap .ratio {
+  border-radius: 12px;
+  overflow: hidden;
 }
 
 .hero-video-frame {
@@ -1508,6 +1572,7 @@ strong {
 .site-footer {
   position: relative;
   overflow: visible;
+  background-color: var(--teal-dark) !important; /* override inline #4ECDC4 */
 }
 
 .site-footer .container {
@@ -1691,8 +1756,9 @@ strong {
     background-color: var(--secondary-color);
     margin-bottom: 0;
   }
-  
-  body {
+
+  /* Homepage only — album/blog/parents keep white body at all widths */
+  body.home-page {
     background-color: var(--secondary-color);
   }
 
@@ -2418,7 +2484,7 @@ video:hover {
 }
 
 .share-label {
-  color: rgba(255,255,255,0.75);
+  color: #2D3436;
   font-size: 0.85rem;
   font-weight: 500;
   margin-right: 4px;
@@ -2430,6 +2496,8 @@ video:hover {
   justify-content: center;
   width: 36px;
   height: 36px;
+  min-width: 36px;
+  min-height: 36px;
   border-radius: 50%;
   border: none;
   cursor: pointer;
@@ -2466,6 +2534,20 @@ video:hover {
     width: 100%;
     text-align: center;
     margin-bottom: 4px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .footer-nav a {
+    display: inline-block;
+    padding: 11px 8px;
+  }
+
+  .share-btn {
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
   }
 }
 
@@ -3781,7 +3863,7 @@ video.album-cover-img {
 }
 
 .seo-hero--parents {
-  background: var(--color-teal);
+  background: var(--teal-dark);
 }
 
 .seo-hero--videos {
@@ -4057,7 +4139,7 @@ video.album-cover-img {
 }
 
 .site-footer--compact {
-  background-color: #4ECDC4;
+  background-color: var(--teal-dark);
   padding: 40px 0 30px;
 }
 
@@ -4236,6 +4318,21 @@ video.album-cover-img {
   color: var(--color-white);
 }
 
+/* Album hero secondary streaming buttons: solid white for contrast on colored heroes */
+.seo-hero--album .custom-border-btn,
+.seo-page .seo-hero .custom-border-btn {
+  background-color: #ffffff;
+  color: #2D3436;
+  border-color: #ffffff;
+}
+
+.seo-hero--album .custom-border-btn:hover,
+.seo-page .seo-hero .custom-border-btn:hover {
+  background-color: #f1f3f4;
+  color: #2D3436;
+  border-color: #f1f3f4;
+}
+
 .seo-page .btn-white {
   background-color: var(--color-white);
   color: var(--color-navy);
@@ -4284,7 +4381,7 @@ video.album-cover-img {
   margin-bottom: 16px;
 }
 
-.trust-icon-ages { background-color: var(--color-teal); color: var(--color-white); }
+.trust-icon-ages { background-color: var(--teal-dark); color: var(--color-white); }
 .trust-icon-learn { background-color: var(--color-yellow); color: var(--color-navy); }
 .trust-icon-noads { background-color: var(--color-green); color: var(--color-white); }
 
@@ -4297,13 +4394,13 @@ video.album-cover-img {
 
 /* Subpage footer */
 .site-footer--compact {
-  background-color: var(--color-navy) !important;
+  background-color: var(--teal-dark) !important;
   color: var(--color-white);
   padding: 48px 32px;
 }
 
 .site-footer--compact a:not(.btn) {
-  color: var(--color-teal);
+  color: #ffffff;
 }
 
 .site-footer--compact a:not(.btn):hover {
@@ -4311,12 +4408,20 @@ video.album-cover-img {
 }
 
 .site-footer--compact .footer-nav a {
-  color: var(--color-teal);
+  color: #ffffff;
 }
 
 .site-footer--compact .footer-nav a:hover {
   color: var(--color-yellow);
   opacity: 1;
+}
+
+@media screen and (max-width: 768px) {
+  .site-footer--compact .footer-nav a,
+  .footer-nav a {
+    display: inline-block;
+    padding: 11px 8px;
+  }
 }
 
 /* Subpage nav + headers */
@@ -4345,7 +4450,14 @@ video.album-cover-img {
 
 .seo-navbar .nav-link:hover,
 .seo-navbar .nav-link.active {
-  color: var(--color-teal-dark);
+  color: var(--teal-dark);
+}
+
+/* Light header: dark hamburger (seo-navbar is white) */
+.seo-navbar .navbar-toggler .navbar-toggler-icon,
+.seo-navbar .navbar-toggler .navbar-toggler-icon:before,
+.seo-navbar .navbar-toggler .navbar-toggler-icon:after {
+  background: #2D3436;
 }
 
 .page-header,
@@ -4393,7 +4505,7 @@ video.album-cover-img {
 }
 
 .page-header--teal,
-.seo-hero--parents { background: var(--color-teal); }
+.seo-hero--parents { background: var(--teal-dark); }
 
 .page-header--coral,
 .seo-hero--videos,
@@ -4591,7 +4703,7 @@ video.album-cover-img {
 }
 
 .parents-page .section-safety {
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-dark);
   color: #ffffff;
   padding: 72px 32px;
 }
@@ -4735,7 +4847,7 @@ video.album-cover-img {
 }
 
 .parents-page .signup-btn {
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-dark);
   color: #ffffff;
   font-family: 'Fredoka', sans-serif;
   font-size: 1.1rem;
@@ -4749,7 +4861,7 @@ video.album-cover-img {
 }
 
 .parents-page .signup-btn:hover {
-  background-color: var(--color-orange-dark);
+  background-color: #a34816;
   transform: scale(1.04);
 }
 
@@ -4790,7 +4902,7 @@ video.album-cover-img {
    ============================================ */
 
 .wave-seo-orange-white {
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-dark);
 }
 
 .wave-seo-white-teal {
@@ -4806,7 +4918,7 @@ video.album-cover-img {
 }
 
 .videos-page .page-header-videos {
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-dark);
   color: #ffffff;
   padding: 72px 32px 60px;
   text-align: center;
@@ -4854,7 +4966,7 @@ video.album-cover-img {
 
 .videos-page .btn-subscribe {
   background-color: #ffffff;
-  color: var(--color-orange);
+  color: var(--color-orange-dark);
   font-family: 'Fredoka', sans-serif;
   font-weight: 700;
   font-size: 1.1rem;

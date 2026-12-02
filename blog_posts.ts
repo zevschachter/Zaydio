@@ -13,6 +13,24 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/first-work-then-zaydio-premack-principle/",
+    title:
+      "First Work, Then Zaydio: The 60-Year-Old Science Behind “Grandma’s Rule”",
+    description:
+      "Why “first this, then your favorite song” works on even the most stubborn kids — the Premack principle explained for parents, with a printable First/Then idea.",
+    datePublished: "2026-12-02",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/primero-la-tarea-luego-zaydio/",
+    title:
+      "Primero la tarea, luego Zaydio: la ciencia detrás de la “regla de la abuela”",
+    description:
+      "Por qué “primero esto, luego tu canción favorita” funciona hasta con los niños más tercos: el principio de Premack explicado para familias, con una idea de tarjeta Primero/Luego.",
+    datePublished: "2026-12-02",
+  },
+  {
+    lang: "en",
     path: "/blog/you-dont-have-to-sing-well/",
     title: "You Don't Have to Sing Well: Why Your Toddler Prefers Your Voice Anyway",
     description:

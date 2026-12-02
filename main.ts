@@ -157,13 +157,25 @@ Deno.serve(async (req) => {
   }
 
   if (url.pathname === "/sitemap.xml") {
-    const lastmod = new Date().toISOString().slice(0, 10);
-    return withSecurityHeaders(new Response(buildSitemapXml(lastmod), {
-      headers: {
-        "Content-Type": "application/xml",
-        "Cache-Control": "public, max-age=3600",
-      },
-    }));
+    // Prefer checked-in sitemap.xml (per-URL lastmods from scripts/build-sitemap.js).
+    // Fall back to generated XML using blog publish dates + today for static pages.
+    try {
+      const file = await Deno.readTextFile(new URL("./sitemap.xml", import.meta.url));
+      return withSecurityHeaders(new Response(file, {
+        headers: {
+          "Content-Type": "application/xml",
+          "Cache-Control": "public, max-age=3600",
+        },
+      }));
+    } catch {
+      const lastmod = new Date().toISOString().slice(0, 10);
+      return withSecurityHeaders(new Response(buildSitemapXml(lastmod), {
+        headers: {
+          "Content-Type": "application/xml",
+          "Cache-Control": "public, max-age=3600",
+        },
+      }));
+    }
   }
 
   if (url.pathname === "/blog/feed.xml") {

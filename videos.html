@@ -30,13 +30,96 @@
     <script type="application/ld+json">
     {
         "@context": "https://schema.org",
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-            { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zaydio.com/" },
-            { "@type": "ListItem", "position": 2, "name": "Videos", "item": "https://www.zaydio.com/videos.html" }
+        "@graph": [
+            {
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.zaydio.com/" },
+                    { "@type": "ListItem", "position": 2, "name": "Videos", "item": "https://www.zaydio.com/videos.html" }
+                ]
+            },
+            {
+                "@type": "ItemList",
+                "name": "Zaydio Full-Length Videos",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "Bubbles",
+                            "description": "A bubbly sing-along with Zaydio's animal friends — yaks, dinos, bears, rams, a fox and parrots!",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/yJslZC8NPuw/hqdefault.jpg",
+                            "uploadDate": "2026-12-02",
+                            "embedUrl": "https://www.youtube.com/embed/yJslZC8NPuw"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "Birds Eat Worms",
+                            "description": "What do birds eat? Worms! A silly sing-along adventure with Zaydio and pals.",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/9CjGB2etbTQ/hqdefault.jpg",
+                            "uploadDate": "2026-08-17",
+                            "embedUrl": "https://www.youtube.com/embed/9CjGB2etbTQ"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "Red, Yellow, and Blue",
+                            "description": "Learn the primary colors and color mixing with a colorful Zaydio sing-along.",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/LOoweIO_NhA/hqdefault.jpg",
+                            "uploadDate": "2026-07-05",
+                            "embedUrl": "https://www.youtube.com/embed/LOoweIO_NhA"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "The Nursery Rhyme Medley",
+                            "description": "Classic nursery rhymes your little one already loves — all in one Zaydio medley.",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/mrQrvtM9SZ0/hqdefault.jpg",
+                            "uploadDate": "2026-04-22",
+                            "embedUrl": "https://www.youtube.com/embed/mrQrvtM9SZ0"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 5,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "We Count",
+                            "description": "Counting fun for toddlers with a catchy Zaydio sing-along.",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/XdQSkly2NGc/hqdefault.jpg",
+                            "uploadDate": "2026-04-14",
+                            "embedUrl": "https://www.youtube.com/embed/XdQSkly2NGc"
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 6,
+                        "item": {
+                            "@type": "VideoObject",
+                            "name": "Farm Animals Sounds",
+                            "description": "Moo, baa, woof — farm animal sounds for toddlers from Zaydio.",
+                            "thumbnailUrl": "https://i.ytimg.com/vi/dNK0g_pzFN8/hqdefault.jpg",
+                            "uploadDate": "2026-03-31",
+                            "embedUrl": "https://www.youtube.com/embed/dNK0g_pzFN8"
+                        }
+                    }
+                ]
+            }
         ]
     }
     </script>
+    <script defer src="latest-video.js"></script>
     <script defer src="consent.js?v=7.9"></script>
 </head>
 <body>
@@ -46,12 +129,15 @@
             <a class="navbar-brand" href="/">
                 <img src="ZAYDIOLOGO.webp?v=3" class="navbar-brand-image" alt="Zaydio" width="120" height="96" onerror="this.src='ZAYDIOLOGO.png?v=3'">
             </a>
-            <div class="collapse navbar-collapse show">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
                 <ul class="navbar-nav ms-lg-auto">
                     <li class="nav-item"><a class="nav-link" href="/">Home</a></li>
-                    <li class="nav-item"><a class="nav-link" href="https://www.zaydio.com/#browse-albums">Music</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/#browse-albums">Music</a></li>
                     <li class="nav-item"><a class="nav-link active" href="/videos.html" aria-current="page">Videos</a></li>
-                    <li class="nav-item"><a class="nav-link" href="https://www.zaydio.com/blog/">Blog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/blog/">Blog</a></li>
                     <li class="nav-item"><a class="nav-link" href="/parents.html">For Families</a></li>
                 </ul>
             </div>
@@ -60,7 +146,7 @@
 
     <main id="main" class="seo-page videos-page">
         <section class="page-header-videos">
-            <h1>Watch <span class="visually-hidden">Zaydio</span><span class="zaydio-teal-bounce" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> Videos</h1>
+            <h1 aria-label="Watch Zaydio Videos">Watch <span class="zaydio-teal-bounce" aria-hidden="true"><span style="animation-delay:0s">Z</span><span style="animation-delay:0.1s">a</span><span style="animation-delay:0.2s">y</span><span style="animation-delay:0.3s">d</span><span style="animation-delay:0.4s">i</span><span style="animation-delay:0.5s">o</span></span> Videos</h1>
             <p class="header-subtitle">Sing along, dance, and learn — new videos added all the time. Find your favorite or discover something new!</p>
             <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="btn-subscribe">Subscribe on YouTube</a>
         </section>
@@ -156,7 +242,7 @@
     }
     .zshorts__card.is-active.is-playing .zshorts__thumb{ opacity:0; }
     .zshorts__card.is-active.is-playing .zshorts__embed{ opacity:1; }
-    .zshorts__card.is-active .zshorts__play{ opacity:0; }
+    .zshorts__card.is-playing .zshorts__play{ opacity:0; pointer-events:none; }
     .zshorts__scrim{
       position:absolute; left:0; right:0; bottom:0; height:55%;
       background:linear-gradient(180deg,rgba(15,37,54,0) 0%,rgba(15,37,54,.85) 100%);
@@ -169,11 +255,11 @@
       text-shadow:0 1px 6px rgba(0,0,0,.4);
     }
     .zshorts__play{
-      position:absolute; top:12px; right:12px; width:38px; height:38px; border-radius:50%;
+      position:absolute; top:12px; right:12px; width:44px; height:44px; border-radius:50%; border:0; cursor:pointer;
       background:rgba(255,255,255,.92); color:var(--z-coral);
       display:-webkit-box; display:-ms-flexbox; display:flex;
       -ms-flex-align:center; align-items:center; -ms-flex-pack:center; justify-content:center;
-      font-size:15px; box-shadow:0 3px 10px rgba(0,0,0,.25); pointer-events:none;
+      font-size:15px; box-shadow:0 3px 10px rgba(0,0,0,.25); pointer-events:auto; z-index:3;
       -webkit-transition:opacity .25s ease; transition:opacity .25s ease;
     }
     .zshorts__play svg{ display:block; margin-left:2px; }
@@ -222,7 +308,15 @@
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
     </button>
     <div class="zshorts__track" tabindex="0" aria-label="Zaydio Shorts carousel — scroll for more">
-      <p class="zshorts__status">Loading shorts&hellip; &#127925;</p>
+      <ul class="zshorts__static-fallback" id="zshorts-static-fallback">
+        <li><a href="https://www.youtube.com/shorts/Wm1Y6nARn68">Where Does Rain Come From?</a></li>
+        <li><a href="https://www.youtube.com/shorts/MMKuqS7pXcQ">Humpty Dumpty, Twinkle Twinkle + 13 More</a></li>
+        <li><a href="https://www.youtube.com/shorts/3p6lZV-THvY">Cloudy With a Chance of Zaydio</a></li>
+        <li><a href="https://www.youtube.com/shorts/MN8Oa6baxIE">Colors Make Colours!</a></li>
+        <li><a href="https://www.youtube.com/shorts/XvPTSOPO52c">Burbles</a></li>
+        <li><a href="https://www.youtube.com/shorts/m5PDUSBkiPQ">Farm Animal Sounds</a></li>
+        <li><a href="https://www.youtube.com/shorts/r-OMWIJDBPA">Grow Flower Grow!</a></li>
+      </ul>
     </div>
     <button class="zshorts__paddle zshorts__paddle--next" type="button" aria-label="Scroll to next shorts">
       <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
@@ -279,10 +373,10 @@
       return track.querySelectorAll('.zshorts__card');
     }
 
-    function embedUrl(id){
+    function embedUrl(id, autoplay){
       return 'https://www.youtube.com/embed/' + id
-        + '?autoplay=1&mute=1&controls=0&modestbranding=1&rel=0&playsinline=1'
-        + '&loop=1&playlist=' + id;
+        + '?autoplay=' + (autoplay ? '1' : '0')
+        + '&mute=0&controls=1&modestbranding=1&rel=0&playsinline=1';
     }
 
     function thumbUrls(id){
@@ -319,17 +413,25 @@
       if (!card) return;
       deactivateAll();
       card.classList.add('is-active');
+      var cards = getCards();
+      for (var j = 0; j < cards.length; j++) {
+        if (cards[j] === card) { activeIndex = j; break; }
+      }
+    }
+
+    function playCard(card){
+      if (!card || reducedMotion) return;
+      activateCard(card);
       var embed = card.querySelector('.zshorts__embed');
       var id = card.getAttribute('data-video-id');
       if (!embed || !id) return;
       if (!embed.querySelector('iframe')) {
         var iframe = document.createElement('iframe');
-        iframe.src = embedUrl(id);
+        iframe.src = embedUrl(id, true);
         iframe.title = card.getAttribute('aria-label') || 'Zaydio short preview';
         iframe.setAttribute('allow', 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share');
         iframe.setAttribute('allowfullscreen', '');
         iframe.setAttribute('loading', 'lazy');
-        iframe.setAttribute('tabindex', '-1');
         iframe.addEventListener('load', function onLoad(){
           iframe.removeEventListener('load', onLoad);
           setTimeout(function(){
@@ -337,10 +439,6 @@
           }, 700);
         });
         embed.appendChild(iframe);
-      }
-      var cards = getCards();
-      for (var j = 0; j < cards.length; j++) {
-        if (cards[j] === card) { activeIndex = j; break; }
       }
     }
 
@@ -590,10 +688,24 @@
 
         var scrim = document.createElement('div'); scrim.className='zshorts__scrim';
         var t = document.createElement('div'); t.className='zshorts__cardtitle'; t.textContent = v.title;
-        var play = document.createElement('div'); play.className='zshorts__play';
+        var play = document.createElement('button');
+        play.type = 'button';
+        play.className = 'zshorts__play';
+        play.setAttribute('aria-label', 'Play ' + v.title);
         play.innerHTML = '<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>';
+        play.addEventListener('click', function(e){
+          e.preventDefault();
+          e.stopPropagation();
+          playCard(a);
+        });
 
         a.appendChild(poster); a.appendChild(scrim); a.appendChild(t); a.appendChild(play);
+        a.addEventListener('click', function(e){
+          /* Keep poster+play in-page; open YouTube only if already playing or modifier click */
+          if (a.classList.contains('is-playing') || e.metaKey || e.ctrlKey) return;
+          e.preventDefault();
+          playCard(a);
+        });
         frag.appendChild(a);
       });
       track.appendChild(frag);
@@ -679,18 +791,20 @@
             <g class="wave-shift"><path fill="#FFFFFF" d="M0,20 C480,60 960,0 1440,40 L1440,60 L0,60 Z"></path></g>
         </svg>
 
-        <section class="section-featured">
+        <section class="section-featured" aria-labelledby="featured-video-title">
             <p class="featured-label">Latest Video</p>
-            <h2 id="featured-video-title">Red, Yellow, and Blue — Out Now!</h2>
+            <h2 id="featured-video-title">Bubbles — Out Now!</h2>
+            <p id="featured-video-description" class="section-subtitle" style="max-width:640px;margin:0 auto 1rem;">A bubbly sing-along with Zaydio's animal friends — yaks, dinos, bears, rams, a fox and parrots!</p>
             <div class="featured-video-wrapper">
                 <iframe
                     id="featured-video-iframe"
-                    src="https://www.youtube.com/embed/LOoweIO_NhA"
-                    title="Red, Yellow, and Blue — Zaydio music video"
+                    src="https://www.youtube.com/embed/yJslZC8NPuw"
+                    title="Bubbles — Zaydio music video"
                     allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                     allowfullscreen
                     loading="lazy"></iframe>
             </div>
+            <p class="mt-3"><a id="featured-video-watch" href="https://www.youtube.com/watch?v=yJslZC8NPuw" target="_blank" rel="noopener noreferrer">Watch Bubbles on YouTube</a></p>
             <a href="#all-videos" class="featured-scroll-link">See all videos ↓</a>
         </section>
 
@@ -702,7 +816,30 @@
             <h2>All Zaydio Videos</h2>
             <p class="section-subtitle">Full-length music videos and sing-along adventures — scroll the Shorts reel above for quick hits.</p>
             <ol id="youtube-videos" class="video-grid" aria-live="polite">
-                <li class="video-grid-loading"><a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">Watch all Zaydio videos on YouTube</a></li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=yJslZC8NPuw">Bubbles</a></p>
+                    <p>A bubbly sing-along with Zaydio's animal friends — yaks, dinos, bears, rams, a fox and parrots!</p>
+                </li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=9CjGB2etbTQ">Birds Eat Worms</a></p>
+                    <p>What do birds eat? Worms! A silly sing-along adventure with Zaydio and pals.</p>
+                </li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=LOoweIO_NhA">Red, Yellow, and Blue</a></p>
+                    <p>Learn the primary colors and color mixing with a colorful Zaydio sing-along.</p>
+                </li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=mrQrvtM9SZ0">The Nursery Rhyme Medley</a></p>
+                    <p>Classic nursery rhymes your little one already loves — all in one Zaydio medley.</p>
+                </li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=XdQSkly2NGc">We Count</a></p>
+                    <p>Counting fun for toddlers with a catchy Zaydio sing-along.</p>
+                </li>
+                <li class="video-card video-card--static">
+                    <p class="video-card-title"><a href="https://www.youtube.com/watch?v=dNK0g_pzFN8">Farm Animals Sounds</a></p>
+                    <p>Moo, baa, woof — farm animal sounds for toddlers from Zaydio.</p>
+                </li>
             </ol>
             <div class="video-grid-cta">
                 <p>New videos drop regularly. Subscribe so you never miss one.</p>
@@ -796,6 +933,7 @@
                 <a href="/blog/">Blog</a>
                 <a href="/parents.html">For Families</a>
                 <a href="/privacy.html">Privacy</a>
+                <a href="/es/blog/" hreflang="es" lang="es">Zaydio en Espa&ntilde;ol</a>
                 <a href="/albums/everybody-sing.html">Everybody Sing</a>
                 <a href="/albums/the-new-abcs.html">The New ABCs</a>
                 <a href="/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
@@ -804,15 +942,24 @@
             <p class="text-white text-center mb-0" style="opacity: 0.9;">Copyright &copy; 2026 Zaydio</p>
         </div>
     </footer>
+    <script src="bootstrap.bundle.min.js?v=5.1"></script>
     <script>
         (function () {
             var list = document.getElementById("youtube-videos");
             var featuredIframe = document.getElementById("featured-video-iframe");
             var featuredTitle = document.getElementById("featured-video-title");
+            var featuredDesc = document.getElementById("featured-video-description");
+            var featuredWatch = document.getElementById("featured-video-watch");
             if (!list) return;
 
-            var FEATURED_TITLE = "Red, Yellow, and Blue — Out Now!";
-            var FEATURED_ID = "LOoweIO_NhA";
+            var STATIC_ALL = [
+                { id: "yJslZC8NPuw", title: "Bubbles", description: "A bubbly sing-along with Zaydio's animal friends — yaks, dinos, bears, rams, a fox and parrots!" },
+                { id: "9CjGB2etbTQ", title: "Birds Eat Worms", description: "What do birds eat? Worms! A silly sing-along adventure with Zaydio and pals." },
+                { id: "LOoweIO_NhA", title: "Red, Yellow, and Blue", description: "Learn the primary colors and color mixing with a colorful Zaydio sing-along." },
+                { id: "mrQrvtM9SZ0", title: "The Nursery Rhyme Medley", description: "Classic nursery rhymes your little one already loves — all in one Zaydio medley." },
+                { id: "XdQSkly2NGc", title: "We Count", description: "Counting fun for toddlers with a catchy Zaydio sing-along." },
+                { id: "dNK0g_pzFN8", title: "Farm Animals Sounds", description: "Moo, baa, woof — farm animal sounds for toddlers from Zaydio." }
+            ];
 
             function escapeHtml(text) {
                 return String(text)
@@ -822,31 +969,24 @@
                     .replace(/"/g, "&quot;");
             }
 
-            function longFormVideos(videos) {
-                return videos.filter(function (v) { return !v.isShort; });
-            }
-
-            function findFeaturedVideo(videos) {
-                var longs = longFormVideos(videos);
-                if (longs.length) return longs[longs.length - 1];
-                return videos.length ? videos[videos.length - 1] : null;
-            }
-
-            function renderFeatured(video) {
-                if (!featuredIframe || !video) return;
-                featuredIframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(video.id);
-                featuredIframe.title = escapeHtml(video.title) + " — Zaydio music video";
-                if (featuredTitle) {
-                    featuredTitle.textContent = video.id === FEATURED_ID
-                        ? FEATURED_TITLE
-                        : (video.title + " — Out Now!");
+            function applyLatest(video) {
+                if (!video || !video.id) return;
+                var watchUrl = video.url || ("https://www.youtube.com/watch?v=" + video.id);
+                if (featuredIframe) {
+                    featuredIframe.src = "https://www.youtube.com/embed/" + encodeURIComponent(video.id);
+                    featuredIframe.title = escapeHtml(video.title) + " — Zaydio music video";
+                }
+                if (featuredTitle) featuredTitle.textContent = video.title + " — Out Now!";
+                if (featuredDesc && video.description) featuredDesc.textContent = video.description;
+                if (featuredWatch) {
+                    featuredWatch.href = watchUrl;
+                    featuredWatch.textContent = "Watch " + video.title + " on YouTube";
                 }
             }
 
             function renderGrid(videos, featuredId) {
                 list.innerHTML = "";
-                var sorted = videos.slice().reverse();
-                sorted.forEach(function (video) {
+                videos.forEach(function (video) {
                     if (video.id === featuredId) return;
                     var item = document.createElement("li");
                     item.className = "video-card";
@@ -855,10 +995,19 @@
                         'title="' + escapeHtml(video.title) + '" ' +
                         'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
                         'allowfullscreen loading="lazy"></iframe>' +
-                        '<p class="video-card-title">' + escapeHtml(video.title) + "</p>";
+                        '<p class="video-card-title"><a href="https://www.youtube.com/watch?v=' + escapeHtml(video.id) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(video.title) + "</a></p>" +
+                        (video.description ? "<p>" + escapeHtml(video.description) + "</p>" : "");
                     list.appendChild(item);
                 });
+                var cta = document.createElement("li");
+                cta.className = "video-card video-card--subscribe";
+                cta.innerHTML = '<a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer" class="btn-video-white">Subscribe on YouTube</a>';
             }
+
+            applyLatest(window.ZAYDIO_LATEST_VIDEO);
+
+            var featuredId = (window.ZAYDIO_LATEST_VIDEO && window.ZAYDIO_LATEST_VIDEO.id) || "yJslZC8NPuw";
+            renderGrid(STATIC_ALL, featuredId);
 
             fetch("/api/youtube-videos")
                 .then(function (response) {
@@ -866,21 +1015,30 @@
                     return response.json();
                 })
                 .then(function (videos) {
-                    if (!videos.length) throw new Error("No videos");
-                    var featured = findFeaturedVideo(videos);
-                    renderFeatured(featured);
-                    var gridVideos = longFormVideos(videos);
-                    if (!gridVideos.length) {
-                        list.innerHTML =
-                            '<li class="video-grid-error"><a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">Couldn\'t load the video list — watch everything on our YouTube channel →</a></li>';
-                        return;
-                    }
-                    renderGrid(gridVideos, featured.id);
+                    var longs = (videos || []).filter(function (v) { return !v.isShort; });
+                    if (!longs.length) return;
+                    var byId = {};
+                    STATIC_ALL.forEach(function (v) { byId[v.id] = v; });
+                    longs.forEach(function (v) {
+                        if (!byId[v.id]) {
+                            byId[v.id] = { id: v.id, title: v.title, description: "" };
+                        } else if (v.title) {
+                            byId[v.id].title = v.title;
+                        }
+                    });
+                    var merged = Object.keys(byId).map(function (id) { return byId[id]; });
+                    // Keep Bubbles / latest first when present, then Birds, then remaining by STATIC order + extras
+                    var order = STATIC_ALL.map(function (v) { return v.id; });
+                    merged.sort(function (a, b) {
+                        var ai = order.indexOf(a.id);
+                        var bi = order.indexOf(b.id);
+                        if (ai === -1) ai = 999;
+                        if (bi === -1) bi = 999;
+                        return ai - bi;
+                    });
+                    renderGrid(merged, featuredId);
                 })
-                .catch(function () {
-                    list.innerHTML =
-                        '<li class="video-grid-error"><a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">Couldn\'t load the video list — watch everything on our YouTube channel →</a></li>';
-                });
+                .catch(function () { /* keep static HTML */ });
         })();
     </script>
 </body>

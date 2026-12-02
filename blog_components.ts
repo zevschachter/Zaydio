@@ -55,6 +55,26 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/first-work-then-zaydio-premack-principle/": {
+    altPath: "/es/blog/primero-la-tarea-luego-zaydio/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Primero la tarea, luego Zaydio",
+    },
+    keywords:
+      "Premack principle, Grandma's Rule, first then board, ABA for parents, toddler motivation, music as reward, behavior reinforcement",
+    about: ["Premack principle", "Positive reinforcement"],
+  },
+  "/es/blog/primero-la-tarea-luego-zaydio/": {
+    altPath: "/blog/first-work-then-zaydio-premack-principle/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "First Work, Then Zaydio",
+    },
+    keywords:
+      "principio de Premack, regla de la abuela, tarjeta primero luego, ABA para familias, motivación infantil, música como premio, refuerzo positivo",
+    about: ["Premack principle", "Positive reinforcement"],
+  },
   "/blog/you-dont-have-to-sing-well/": {
     altPath: "/es/blog/cantarle-a-mi-bebe-si-canto-mal/",
     switchCopy: {
