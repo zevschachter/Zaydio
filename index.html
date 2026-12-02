@@ -46,7 +46,7 @@
 
         <link href="bootstrap-icons.css?v=5.1" rel="stylesheet">
 
-        <link href="zaydio.css?v=11.7" rel="stylesheet">
+        <link href="zaydio.css?v=11.9" rel="stylesheet">
 
         <!-- Open on welcome (under splash); honor hash / reload / back-forward -->
         <script>
@@ -119,7 +119,8 @@
             ]
         }
         </script>
-        <script defer src="latest-video.js"></script>
+        <script defer src="latest-video.js?v=2"></script>
+        <script defer src="latest-video-player.js?v=3"></script>
 
         <script defer src="consent.js?v=7.3"></script>
         
@@ -309,17 +310,17 @@
                         </div>
 
                         <div class="col-lg-6 col-12">
-                            <p class="text-white mb-2 hero-now-playing-label" id="hero-now-playing-label" hidden>&#9654; Now Playing <span id="hero-now-playing-title"></span></p>
+                            <p class="text-white mb-2 hero-now-playing-label" id="hero-now-playing-label">&#9654; Now Playing <span id="hero-now-playing-title">Bubbles</span></p>
                             <div class="hero-video-frame mb-3">
-                                <div class="ratio ratio-16x9">
-                                    <iframe
-                                        src="https://www.youtube-nocookie.com/embed/LOoweIO_NhA"
-                                        title="Zaydio — Red, Yellow, and Blue (Official Music Video)"
-                                        frameborder="0"
-                                        loading="lazy"
-                                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                                        allowfullscreen>
-                                    </iframe>
+                                <div class="lv-player" data-lv-player>
+                                    <div class="lv-player__stage">
+                                        <button type="button" class="lv-player__thumb" aria-label="Play Bubbles video">
+                                            <img class="lv-player__img" src="https://i.ytimg.com/vi/yJslZC8NPuw/maxresdefault.jpg" alt="Bubbles — Zaydio music video" width="1280" height="720" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/yJslZC8NPuw/hqdefault.jpg';">
+                                            <span class="lv-player__play" aria-hidden="true">&#9654;</span>
+                                        </button>
+                                        <div class="lv-player__preview" hidden aria-hidden="true"></div>
+                                        <div class="lv-player__full" hidden></div>
+                                    </div>
                                 </div>
                             </div>
                             <div class="text-center">
@@ -593,11 +594,16 @@
                         <div class="row custom-block mb-3 align-items-center">
                             <div class="col-lg-5 col-12">
                                 <div class="custom-block-image-wrap latest-video-embed-wrap">
-                                    <a id="latest-video-thumb-link" href="https://www.youtube.com/watch?v=yJslZC8NPuw" target="_blank" rel="noopener noreferrer" class="latest-video-thumb" aria-label="Watch Bubbles on YouTube">
-                                        <img id="latest-video-thumb" src="https://i.ytimg.com/vi/yJslZC8NPuw/hqdefault.jpg" alt="Bubbles — Zaydio music video" width="480" height="360" loading="lazy" class="img-fluid" style="border-radius: 12px; width: 100%; height: auto;">
-                                        <span class="latest-video-play" aria-hidden="true">&#9654;</span>
-                                    </a>
-                                    <div id="latest-video-embed" class="ratio ratio-16x9" hidden></div>
+                                    <div class="lv-player" data-lv-player>
+                                        <div class="lv-player__stage">
+                                            <button type="button" class="lv-player__thumb" aria-label="Play Bubbles video">
+                                                <img class="lv-player__img" src="https://i.ytimg.com/vi/yJslZC8NPuw/maxresdefault.jpg" alt="Bubbles — Zaydio music video" width="1280" height="720" loading="lazy" decoding="async" onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/yJslZC8NPuw/hqdefault.jpg';">
+                                                <span class="lv-player__play" aria-hidden="true">&#9654;</span>
+                                            </button>
+                                            <div class="lv-player__preview" hidden aria-hidden="true"></div>
+                                            <div class="lv-player__full" hidden></div>
+                                        </div>
+                                    </div>
                                 </div>
                             </div>
 
@@ -1098,44 +1104,7 @@
                     }, { passive: true });
                 }
 
-                // Hydrate Latest Video from /latest-video.js
-                (function hydrateLatestVideo() {
-                    var data = window.ZAYDIO_LATEST_VIDEO;
-                    if (!data || !data.id) return;
-                    var titleEl = document.getElementById('latest-video-title');
-                    var descEl = document.getElementById('latest-video-description');
-                    var watchEl = document.getElementById('latest-video-watch');
-                    var thumbLink = document.getElementById('latest-video-thumb-link');
-                    var thumbImg = document.getElementById('latest-video-thumb');
-                    var embedHost = document.getElementById('latest-video-embed');
-                    var watchUrl = data.url || ('https://www.youtube.com/watch?v=' + data.id);
-                    var thumbUrl = data.thumbnailUrl || ('https://i.ytimg.com/vi/' + data.id + '/hqdefault.jpg');
-                    if (titleEl) titleEl.textContent = data.title;
-                    if (descEl) descEl.textContent = data.description;
-                    if (watchEl) {
-                        watchEl.href = watchUrl;
-                        watchEl.setAttribute('aria-label', 'Watch ' + data.title + ' on YouTube');
-                    }
-                    if (thumbImg) {
-                        thumbImg.src = thumbUrl;
-                        thumbImg.alt = data.title + ' — Zaydio music video';
-                    }
-                    if (thumbLink) {
-                        thumbLink.href = watchUrl;
-                        thumbLink.setAttribute('aria-label', 'Watch ' + data.title + ' on YouTube');
-                        thumbLink.addEventListener('click', function (e) {
-                            if (!embedHost) return;
-                            e.preventDefault();
-                            thumbLink.hidden = true;
-                            embedHost.hidden = false;
-                            embedHost.innerHTML =
-                                '<iframe src="https://www.youtube.com/embed/' + encodeURIComponent(data.id) + '?autoplay=1" ' +
-                                'title="' + String(data.title).replace(/"/g, '&quot;') + ' — Zaydio music video" ' +
-                                'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
-                                'allowfullscreen loading="lazy"></iframe>';
-                        });
-                    }
-                })();
+                // Latest Video player: latest-video.js + latest-video-player.js
 
                 // Farm animals (#farm-scrub):
                 // - Desktop (hover): ONE scroll-scrubbed ping-pong cycle

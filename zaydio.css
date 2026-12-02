@@ -381,6 +381,22 @@ strong {
   transform: none;
 }
 
+/* Nav "Watch Now": solid white pill + coral text — readable on teal/purple headers */
+.navbar .custom-border-btn,
+.seo-navbar .custom-border-btn {
+  background: var(--white-color);
+  border: 2px solid var(--white-color);
+  color: var(--color-coral-dark);
+  border-radius: 50px;
+}
+
+.navbar .custom-border-btn:hover,
+.seo-navbar .custom-border-btn:hover {
+  background: var(--color-coral-dark);
+  border-color: var(--color-coral-dark);
+  color: var(--white-color);
+}
+
 .custom-btn-bg-white {
   border-color: var(--white-color);
   color: var(--white-color);
@@ -1038,6 +1054,127 @@ strong {
   display: none !important;
 }
 
+.latest-video-embed-wrap {
+  width: 100%;
+}
+
+.lv-player {
+  width: 100%;
+}
+
+.lv-player__stage {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #111;
+}
+
+.lv-player__thumb {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  border-radius: 12px;
+}
+
+.lv-player__thumb:focus {
+  outline: none;
+}
+
+.lv-player__thumb:focus-visible {
+  outline: 3px solid var(--teal-dark, #1A7F78);
+  outline-offset: 3px;
+}
+
+.lv-player__img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.lv-player__play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  line-height: 1;
+  padding-left: 4px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
+  pointer-events: none;
+  transition: opacity 0.25s ease;
+}
+
+.lv-player.is-previewing .lv-player__play {
+  opacity: 0;
+}
+
+.lv-player__preview,
+.lv-player__full {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  border-radius: 12px;
+  overflow: hidden;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+  pointer-events: none;
+}
+
+.lv-player__preview.is-visible {
+  z-index: 3;
+  opacity: 1;
+}
+
+/* Keep hover events on the stage/button — don't let the preview iframe steal them */
+.lv-player__preview,
+.lv-player__preview iframe,
+.lv-player__preview > div {
+  pointer-events: none !important;
+}
+
+.lv-player.is-playing-full .lv-player__full {
+  z-index: 4;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.lv-player.is-playing-full .lv-player__thumb,
+.lv-player.is-playing-full .lv-player__preview {
+  display: none !important;
+}
+
+.lv-player__preview iframe,
+.lv-player__full iframe,
+.lv-player__preview > div,
+.lv-player__full > div {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* Legacy class kept for older markup; play control now lives on .lv-player__play */
 .latest-video-thumb {
   position: relative;
   display: block;
@@ -1051,7 +1188,7 @@ strong {
   width: 64px;
   height: 64px;
   border-radius: 50%;
-  background: rgba(255, 107, 107, 0.92);
+  background: rgba(0, 0, 0, 0.55);
   color: #fff;
   display: flex;
   align-items: center;
@@ -1083,10 +1220,18 @@ strong {
   overflow: hidden;
 }
 
-.hero-video-frame .ratio {
+.hero-video-frame .ratio,
+.hero-video-frame .lv-player__stage {
   border-radius: 20px;
   overflow: hidden;
   background: #000;
+}
+
+.hero-video-frame .lv-player__thumb,
+.hero-video-frame .lv-player__img,
+.hero-video-frame .lv-player__preview,
+.hero-video-frame .lv-player__full {
+  border-radius: 20px;
 }
 
 .hero-video-frame iframe {
@@ -1614,6 +1759,14 @@ strong {
   margin-right: auto;
 }
 
+/* Footer "Follow Zaydio…" — rainbow letters are unreadable on teal-dark */
+.site-footer .zaydio-rainbow-sm span,
+.site-footer .zaydio-rainbow span {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff;
+  animation: none;
+}
+
 
 /*---------------------------------------
   CUSTOM FORM               
@@ -1729,6 +1882,12 @@ strong {
     justify-content: flex-start !important;
     padding-left: 0 !important;
     margin-left: 0 !important;
+    overflow: hidden;
+    max-width: min(42vw, 160px);
+  }
+
+  .navbar > .container {
+    overflow-x: clip;
   }
 
   h3 {
@@ -2558,7 +2717,7 @@ video:hover {
 .orange-music-zone {
   position: relative;
   z-index: 2;
-  overflow: visible;
+  overflow: hidden; /* contain glow blobs so they don't cause horizontal scroll */
   background: linear-gradient(
     -45deg,
     #ff6b35,
@@ -3867,7 +4026,7 @@ video.album-cover-img {
 }
 
 .seo-hero--videos {
-  background: #4ECDC4;
+  background: var(--teal-dark);
 }
 
 .seo-section-alt {
@@ -3937,11 +4096,11 @@ video.album-cover-img {
 }
 
 .seo-hero--album {
-  background: linear-gradient(135deg, #FF8C42 0%, #FF6B6B 100%);
+  background: linear-gradient(135deg, var(--color-orange-dark) 0%, var(--color-coral-dark) 100%);
 }
 
 .seo-hero--lullaby {
-  background: linear-gradient(135deg, #4ECDC4 0%, #6C5CE7 100%);
+  background: linear-gradient(135deg, var(--teal-dark) 0%, #6C5CE7 100%);
 }
 
 .seo-page h1 {
@@ -4304,8 +4463,8 @@ video.album-cover-img {
 .seo-page .btn-secondary,
 .seo-page .custom-border-btn {
   background-color: transparent;
-  color: var(--color-teal);
-  border: 2px solid var(--color-teal);
+  color: var(--teal-dark);
+  border: 2px solid var(--teal-dark);
   border-radius: 50px;
   font-family: var(--body-font-family);
   font-weight: 700;
@@ -4314,7 +4473,7 @@ video.album-cover-img {
 
 .seo-page .btn-secondary:hover,
 .seo-page .custom-border-btn:hover {
-  background-color: var(--color-teal);
+  background-color: var(--teal-dark);
   color: var(--color-white);
 }
 
@@ -4509,7 +4668,7 @@ video.album-cover-img {
 
 .page-header--coral,
 .seo-hero--videos,
-.seo-hero--album.page-header--coral { background: var(--color-coral); }
+.seo-hero--album.page-header--coral { background: var(--color-coral-dark); }
 
 .page-header--purple,
 .seo-hero--lullaby.page-header--purple { background: var(--color-purple); }
@@ -4517,7 +4676,7 @@ video.album-cover-img {
 .page-header--green,
 .seo-hero--lullaby.page-header--green { background: var(--color-green); }
 
-.seo-hero--album.page-header--teal { background: var(--color-teal); }
+.seo-hero--album.page-header--teal { background: var(--teal-dark); }
 
 .seo-section-alt {
   background-color: var(--color-teal-light);
@@ -5038,6 +5197,17 @@ video.album-cover-img {
   box-shadow: 0 8px 40px rgba(0, 0, 0, 0.12);
 }
 
+.videos-page .featured-video-wrapper .lv-player__stage {
+  border-radius: 20px;
+}
+
+.videos-page .featured-video-wrapper .lv-player__thumb,
+.videos-page .featured-video-wrapper .lv-player__img,
+.videos-page .featured-video-wrapper .lv-player__preview,
+.videos-page .featured-video-wrapper .lv-player__full {
+  border-radius: 20px;
+}
+
 .videos-page .featured-video-wrapper iframe {
   width: 100%;
   aspect-ratio: 16 / 9;
@@ -5059,7 +5229,7 @@ video.album-cover-img {
 }
 
 .videos-page .section-all-videos {
-  background-color: var(--color-teal);
+  background-color: var(--teal-dark);
   padding: 72px 32px;
 }
 
@@ -5151,7 +5321,7 @@ video.album-cover-img {
 }
 
 .videos-page .section-platforms {
-  background-color: var(--color-orange);
+  background-color: var(--color-orange-dark);
   padding: 72px 32px;
   text-align: center;
 }
@@ -5228,15 +5398,15 @@ video.album-cover-img {
 }
 
 .videos-page .btn-espanol--youtube {
-  background: var(--color-coral);
+  background: var(--color-coral-dark);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(255, 107, 107, 0.35);
+  box-shadow: 0 4px 14px rgba(214, 59, 59, 0.35);
 }
 
 .videos-page .btn-espanol--blog {
-  background: var(--color-teal);
+  background: var(--teal-dark);
   color: #ffffff;
-  box-shadow: 0 4px 14px rgba(78, 205, 196, 0.35);
+  box-shadow: 0 4px 14px rgba(26, 127, 120, 0.35);
 }
 
 .videos-page .section-albums {
@@ -5415,13 +5585,13 @@ video.album-cover-img {
 }
 
 .home-espanol-btn--blog {
-  background: var(--color-teal);
-  box-shadow: 0 4px 14px rgba(78, 205, 196, 0.35);
+  background: var(--teal-dark);
+  box-shadow: 0 4px 14px rgba(26, 127, 120, 0.35);
 }
 
 .home-espanol-btn--youtube {
-  background: var(--color-coral);
-  box-shadow: 0 4px 14px rgba(255, 107, 107, 0.35);
+  background: var(--color-coral-dark);
+  box-shadow: 0 4px 14px rgba(214, 59, 59, 0.35);
 }
 
 @media screen and (max-width: 575px) {
