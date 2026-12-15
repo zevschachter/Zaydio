@@ -18,6 +18,126 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/singing-with-grandparents/",
+    title:
+      "Singing with Grandparents: Why Music Across Generations Matters",
+    description:
+      "Babies treat songs from people they know as social signals. Why singing with grandparents matters, and how Zaydio began with a grandfather's songs.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T00:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/cantar-con-los-abuelos/",
+    title:
+      "Cantar con los abuelos: por qué la música entre generaciones importa",
+    description:
+      "Los bebés toman las canciones de personas conocidas como señales sociales. Por qué cantar con los abuelos importa, y cómo nació Zaydio con un abuelo.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T00:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/screen-free-holiday-music-games/",
+    title:
+      "Screen-Free Holiday Music Games for the Whole Family",
+    description:
+      "Freeze dance, name-that-tune with grandparents and a kitchen-pot parade: easy music games for holiday gatherings, from toddlers to grandparents.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T16:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/juegos-musicales-sin-pantallas-para-las-fiestas/",
+    title:
+      "Juegos musicales sin pantallas para las fiestas en familia",
+    description:
+      "Baile congelado, adivina la canción con los abuelos y un desfile de ollas: juegos musicales fáciles para las reuniones de fin de año.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T16:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/toddler-holiday-meltdowns-music-transitions/",
+    title:
+      "Overstimulated Toddler? Using Music to Head Off Holiday Meltdowns",
+    description:
+      "Noise, crowds and no nap: songs that ease arrivals, goodbyes and waiting, and what research says about singing and calming little kids.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/",
+    title:
+      "¿Niño sobreestimulado? Música para evitar berrinches en las fiestas",
+    description:
+      "Ruido, gente y nada de siesta: canciones para llegar, despedirse y esperar, y lo que dice la investigación sobre cantar para calmar a los niños.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/holiday-bedtime-routine-toddlers/",
+    title:
+      "Keeping Bedtime Calm When the Holidays Scramble Routines",
+    description:
+      "Late nights and borrowed beds scramble bedtime. What bedtime routine research found, and how a song keeps the routine going wherever you sleep.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T00:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/rutina-de-dormir-en-las-fiestas/",
+    title:
+      "La hora de dormir en las fiestas: cómo mantener la calma cuando se desordena la rutina",
+    description:
+      "Cenas tarde y camas prestadas desordenan la hora de dormir. Qué dice la investigación sobre las rutinas y cómo una canción la mantiene donde estén.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T00:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/holiday-road-trip-songs-for-toddlers/",
+    title:
+      "Holiday Road-Trip and Flight Sing-Alongs: Songs and Games for Car Seats and Airplanes",
+    description:
+      "Singing kept babies calm about twice as long as talking in one study. Songs and games for car seats and airplanes on your holiday trip.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T16:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/",
+    title:
+      "Canciones para viajes en auto y avión: juegos musicales para las fiestas con niños",
+    description:
+      "En un estudio, el canto mantuvo tranquilos a los bebés casi el doble que el habla. Canciones y juegos para la sillita del auto y el avión.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T16:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/holiday-survival-guide-songs-for-little-kids/",
+    title:
+      "The Holiday Survival Guide for Parents of Little Kids: A Song for Every Moment",
+    description:
+      "Road trips, late nights, crowded parties: a song for every tricky holiday moment with toddlers and preschoolers, backed by research on singing.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/guia-de-fiestas-con-ninos-pequenos-canciones/",
+    title:
+      "Guía para sobrevivir las fiestas con niños pequeños: una canción para cada momento",
+    description:
+      "Viajes largos, cenas tarde, fiestas llenas de gente: una canción para cada momento difícil de las fiestas con niños pequeños, con base en la investigación.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T08:00:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/from-reward-to-routine-songs-for-hard-things/",
     title:
       "From Reward to Routine: How Songs Can Help Kids Do Hard Things on Their Own",

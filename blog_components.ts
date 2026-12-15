@@ -55,6 +55,126 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/singing-with-grandparents/": {
+    altPath: "/es/blog/cantar-con-los-abuelos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Cantar con los abuelos",
+    },
+    keywords:
+      "singing with grandparents, grandparents and grandchildren activities, intergenerational music, family songs, music and bonding, grandparent songs",
+    about: ["Intergenerational relationships", "Music and social bonding"],
+  },
+  "/es/blog/cantar-con-los-abuelos/": {
+    altPath: "/blog/singing-with-grandparents/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing with Grandparents",
+    },
+    keywords:
+      "cantar con los abuelos, actividades con abuelos y nietos, música entre generaciones, canciones de familia, música y vínculo, canciones de los abuelos",
+    about: ["Intergenerational relationships", "Music and social bonding"],
+  },
+  "/blog/screen-free-holiday-music-games/": {
+    altPath: "/es/blog/juegos-musicales-sin-pantallas-para-las-fiestas/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Juegos musicales sin pantallas",
+    },
+    keywords:
+      "screen-free activities for toddlers, music games for kids, freeze dance, family holiday games, name that tune, homemade instruments",
+    about: ["Music games", "Family activities"],
+  },
+  "/es/blog/juegos-musicales-sin-pantallas-para-las-fiestas/": {
+    altPath: "/blog/screen-free-holiday-music-games/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Screen-Free Holiday Music Games",
+    },
+    keywords:
+      "actividades sin pantallas para niños, juegos musicales para niños, baile congelado, juegos en familia, adivina la canción, instrumentos caseros",
+    about: ["Music games", "Family activities"],
+  },
+  "/blog/toddler-holiday-meltdowns-music-transitions/": {
+    altPath: "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Música para evitar berrinches",
+    },
+    keywords:
+      "toddler meltdowns, overstimulated toddler, holiday tantrums, transition songs, calming songs for toddlers, toddler transitions",
+    about: ["Toddler transitions", "Music and emotion regulation"],
+  },
+  "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/": {
+    altPath: "/blog/toddler-holiday-meltdowns-music-transitions/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Music for Holiday Meltdowns",
+    },
+    keywords:
+      "berrinches en niños pequeños, niño sobreestimulado, berrinches en las fiestas, canciones para transiciones, canciones para calmar niños, transiciones infantiles",
+    about: ["Toddler transitions", "Music and emotion regulation"],
+  },
+  "/blog/holiday-bedtime-routine-toddlers/": {
+    altPath: "/es/blog/rutina-de-dormir-en-las-fiestas/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "La hora de dormir en las fiestas",
+    },
+    keywords:
+      "holiday bedtime routine, toddler sleep while traveling, bedtime songs, lullabies for toddlers, toddler bedtime routine, sleep away from home",
+    about: ["Bedtime routines", "Lullabies"],
+  },
+  "/es/blog/rutina-de-dormir-en-las-fiestas/": {
+    altPath: "/blog/holiday-bedtime-routine-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Calm Holiday Bedtimes",
+    },
+    keywords:
+      "rutina para dormir en las fiestas, sueño infantil en viajes, canciones de cuna, rutina de sueño para niños, dormir fuera de casa, canciones para dormir",
+    about: ["Bedtime routines", "Lullabies"],
+  },
+  "/blog/holiday-road-trip-songs-for-toddlers/": {
+    altPath: "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para viajes en auto y avión",
+    },
+    keywords:
+      "road trip songs for toddlers, flying with a toddler, car seat songs, travel games for kids, holiday travel with kids, sing-along songs",
+    about: ["Travel with children", "Music and emotion regulation"],
+  },
+  "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/": {
+    altPath: "/blog/holiday-road-trip-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Road-Trip and Flight Sing-Alongs",
+    },
+    keywords:
+      "canciones para viajar con niños, viajar en avión con un niño pequeño, juegos para el auto, canciones para la sillita, viajes en familia, canciones para cantar juntos",
+    about: ["Travel with children", "Music and emotion regulation"],
+  },
+  "/blog/holiday-survival-guide-songs-for-little-kids/": {
+    altPath: "/es/blog/guia-de-fiestas-con-ninos-pequenos-canciones/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Guía de fiestas con niños pequeños",
+    },
+    keywords:
+      "holiday tips for toddlers, holidays with little kids, songs for toddlers, toddler routines, family music, holiday survival guide",
+    about: ["Music and child development", "Family holidays"],
+  },
+  "/es/blog/guia-de-fiestas-con-ninos-pequenos-canciones/": {
+    altPath: "/blog/holiday-survival-guide-songs-for-little-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Holiday Survival Guide",
+    },
+    keywords:
+      "fiestas con niños pequeños, consejos para las fiestas, canciones para niños, rutinas infantiles, música en familia, Navidad con niños",
+    about: ["Music and child development", "Family holidays"],
+  },
   "/blog/from-reward-to-routine-songs-for-hard-things/": {
     altPath: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
     switchCopy: {

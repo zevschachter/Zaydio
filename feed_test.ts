@@ -7,8 +7,8 @@ Deno.test("blog_posts drive EN and ES feeds", () => {
   const en = postsForLang("en");
   const es = postsForLang("es");
   assertEquals(en.length + es.length, BLOG_POSTS.length);
-  assertEquals(en[0].path, "/blog/from-reward-to-routine-songs-for-hard-things/");
-  assertEquals(es[0].path, "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/");
+  assertEquals(en[0].path, "/blog/singing-with-grandparents/");
+  assertEquals(es[0].path, "/es/blog/cantar-con-los-abuelos/");
 });
 
 Deno.test("sitemap blog URLs match blog_posts registry", () => {
@@ -17,7 +17,7 @@ Deno.test("sitemap blog URLs match blog_posts registry", () => {
     .filter((loc) => loc.includes("/blog/") && !loc.endsWith("/blog/"));
   const registry = BLOG_POSTS.map((p) => `https://www.zaydio.com${p.path}`);
   assertEquals(new Set(sitemapBlog), new Set(registry));
-  assertEquals(SITEMAP_ENTRIES.length, 33);
+  assertEquals(SITEMAP_ENTRIES.length, 45);
 });
 
 Deno.test("buildBlogFeedXml EN is valid RSS 2.0", () => {
