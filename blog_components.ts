@@ -55,6 +55,26 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/from-reward-to-routine-songs-for-hard-things/": {
+    altPath: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "De premio a rutina",
+    },
+    keywords:
+      "songs for routines, task songs, Kern Wolery Aldridge, morning routine songs, independence, fading prompts, ABA for parents",
+    about: ["Music therapy", "Daily routines"],
+  },
+  "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/": {
+    altPath: "/blog/from-reward-to-routine-songs-for-hard-things/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "From Reward to Routine",
+    },
+    keywords:
+      "canciones para rutinas, canciones para tareas, Kern Wolery Aldridge, rutina de la mañana, independencia infantil, desvanecer la ayuda, ABA para familias",
+    about: ["Music therapy", "Daily routines"],
+  },
   "/blog/why-a-song-can-beat-a-sticker/": {
     altPath: "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/",
     switchCopy: {

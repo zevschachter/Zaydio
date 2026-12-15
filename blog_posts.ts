@@ -13,6 +13,24 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/from-reward-to-routine-songs-for-hard-things/",
+    title:
+      "From Reward to Routine: How Songs Can Help Kids Do Hard Things on Their Own",
+    description:
+      "A song after the task is step one. Research shows songs can also become part of the task, helping kids do routines more independently. How to make the shift at home.",
+    datePublished: "2026-12-15",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
+    title:
+      "De premio a rutina: cómo las canciones ayudan a los niños a hacer cosas difíciles por sí mismos",
+    description:
+      "Una canción después de la tarea es el primer paso. La investigación muestra que las canciones también pueden ser parte de la tarea y ayudar a los niños a hacer sus rutinas con más independencia.",
+    datePublished: "2026-12-15",
+  },
+  {
+    lang: "en",
     path: "/blog/why-a-song-can-beat-a-sticker/",
     title:
       "Why a Song Can Beat a Sticker: What Brain Science Says About Music as a Reward",
