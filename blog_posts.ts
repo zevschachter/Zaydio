@@ -13,6 +13,24 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/why-a-song-can-beat-a-sticker/",
+    title:
+      "Why a Song Can Beat a Sticker: What Brain Science Says About Music as a Reward",
+    description:
+      "Music lights up the brain’s reward system — even before the best part starts. What the research says, how therapists find a child’s true favorite, and a “song taste test” game to try at home.",
+    datePublished: "2026-12-13",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/",
+    title:
+      "Por qué una canción puede motivar más que una calcomanía: lo que dice la ciencia del cerebro",
+    description:
+      "La música activa el sistema de recompensa del cerebro, incluso antes de que llegue la mejor parte. Qué dice la investigación, cómo los terapeutas descubren el verdadero favorito de un niño y un juego de “cata de canciones” para casa.",
+    datePublished: "2026-12-13",
+  },
+  {
+    lang: "en",
     path: "/blog/first-work-then-zaydio-premack-principle/",
     title:
       "First Work, Then Zaydio: The 60-Year-Old Science Behind “Grandma’s Rule”",

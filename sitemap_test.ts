@@ -2,14 +2,17 @@ import { assertEquals, assertStringIncludes } from "https://deno.land/std@0.208.
 import { buildSitemapXml, SITEMAP_ENTRIES } from "./sitemap.ts";
 
 Deno.test("sitemap includes all SEO pages", () => {
-  assertEquals(SITEMAP_ENTRIES.length, 26);
+  assertEquals(SITEMAP_ENTRIES.length, 31);
 });
 
 Deno.test("buildSitemapXml renders valid urls", () => {
   const xml = buildSitemapXml("2026-06-24");
   assertStringIncludes(xml, "https://www.zaydio.com/parents.html");
+  assertStringIncludes(xml, "https://www.zaydio.com/music.html");
   assertStringIncludes(xml, "https://www.zaydio.com/albums/everybody-sing.html");
   assertStringIncludes(xml, "https://www.zaydio.com/blog/");
+  assertStringIncludes(xml, "https://www.zaydio.com/blog/why-a-song-can-beat-a-sticker/");
+  assertStringIncludes(xml, "https://www.zaydio.com/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/");
   assertStringIncludes(xml, "https://www.zaydio.com/blog/you-dont-have-to-sing-well/");
   assertStringIncludes(xml, "https://www.zaydio.com/blog/toddler-screen-time-honest-take/");
   assertStringIncludes(xml, "https://www.zaydio.com/es/blog/cantarle-a-mi-bebe-si-canto-mal/");

@@ -2,6 +2,8 @@ zaydiologogdontgo.mp4
 
 # Local editor/agent tooling, not shared with the site
 .cursor/
+.claude/
+CLAUDE.md
 
 # macOS
 .DS_Store

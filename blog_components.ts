@@ -55,6 +55,26 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/why-a-song-can-beat-a-sticker/": {
+    altPath: "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Por qué una canción motiva más",
+    },
+    keywords:
+      "music as reward, dopamine and music, Salimpoor, preference assessment, ABA for parents, song taste test, toddler motivation",
+    about: ["Music and dopamine", "Preference assessment"],
+  },
+  "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/": {
+    altPath: "/blog/why-a-song-can-beat-a-sticker/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why a Song Can Beat a Sticker",
+    },
+    keywords:
+      "música como premio, dopamina y música, Salimpoor, evaluación de preferencias, ABA para familias, cata de canciones, motivación infantil",
+    about: ["Music and dopamine", "Preference assessment"],
+  },
   "/blog/first-work-then-zaydio-premack-principle/": {
     altPath: "/es/blog/primero-la-tarea-luego-zaydio/",
     switchCopy: {
