@@ -3,6 +3,7 @@ import {
   postsForLang,
   type BlogPost,
 } from "./blog_posts.ts";
+import { isPublished, publishInstant } from "./publish_gate.ts";
 
 function escapeXml(value: string): string {
   return value
@@ -13,9 +14,11 @@ function escapeXml(value: string): string {
     .replace(/'/g, "&apos;");
 }
 
-function toRfc822(datePublished: string): string {
+function toRfc822(post: BlogPost): string {
+  // Scheduled posts carry their exact go-live time.
+  if (post.publishAt) return new Date(post.publishAt).toUTCString();
   // Noon UTC keeps calendar dates stable across timezones.
-  return new Date(`${datePublished}T12:00:00.000Z`).toUTCString();
+  return new Date(`${post.datePublished}T12:00:00.000Z`).toUTCString();
 }
 
 function itemXml(post: BlogPost): string {
@@ -24,7 +27,7 @@ function itemXml(post: BlogPost): string {
     <title>${escapeXml(post.title)}</title>
     <link>${escapeXml(link)}</link>
     <description>${escapeXml(post.description)}</description>
-    <pubDate>${toRfc822(post.datePublished)}</pubDate>
+    <pubDate>${toRfc822(post)}</pubDate>
     <guid isPermaLink="true">${escapeXml(link)}</guid>
   </item>`;
 }
@@ -33,7 +36,10 @@ export function buildBlogFeedXml(
   lang: "en" | "es",
   lastBuildDate: Date = new Date(),
 ): string {
-  const posts = postsForLang(lang);
+  // Posts whose publishAt is still ahead stay out of the feed.
+  const posts = postsForLang(lang)
+    .filter((p) => isPublished(p, lastBuildDate))
+    .sort((a, b) => publishInstant(b) - publishInstant(a));
   const isEn = lang === "en";
   const channelTitle = isEn ? "Zaydio Blog" : "El Blog de Zaydio";
   const channelLink = isEn

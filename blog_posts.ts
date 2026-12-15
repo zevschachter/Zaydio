@@ -6,8 +6,13 @@ export interface BlogPost {
   path: string;
   title: string;
   description: string;
-  /** YYYY-MM-DD */
+  /** YYYY-MM-DD. For a scheduled post, the publishAt date in America/Los_Angeles. */
   datePublished: string;
+  /**
+   * Optional go-live instant, ISO 8601 with offset (e.g. 2026-12-16T08:00:00-08:00).
+   * Until it passes, publish_gate.ts hides the post everywhere on the site.
+   */
+  publishAt?: string;
 }
 
 export const BLOG_POSTS: BlogPost[] = [
