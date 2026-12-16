@@ -7,11 +7,13 @@ import { BLOG_POSTS } from "./blog_posts.ts";
 import {
   BEGIN_MARKER,
   BLOG_CSS_VERSION,
+  alternatesFor,
   BLOG_INDEX_PAGES,
   END_MARKER,
   fileForPath,
   HELPFUL_JS_VERSION,
   helpfulSlugForPath,
+  langForPath,
   POST_COMPONENTS,
   postsMissingTranslation,
   renderHelpfulWidget,
@@ -66,11 +68,11 @@ Deno.test("every post renders the like button wired to its own slug", () => {
   }
 });
 
-Deno.test("EN<->ES switchers link both directions from one position", () => {
+Deno.test("language switchers link every translation both ways from one position", () => {
   for (const post of BLOG_POSTS) {
-    const config = POST_COMPONENTS[post.path]!;
     const html = postHtml.get(post.path)!;
-    if (!config.altPath) {
+    const alternates = alternatesFor(post);
+    if (alternates.length === 0) {
       assertEquals(
         renderLangSwitch(post),
         "",
@@ -79,18 +81,21 @@ Deno.test("EN<->ES switchers link both directions from one position", () => {
       continue;
     }
 
-    assertStringIncludes(html, renderLangSwitch(post));
+    for (const line of renderLangSwitch(post).split("\n")) {
+      assertStringIncludes(html, line);
+    }
 
-    const counterpart = BLOG_POSTS.find((p) => p.path === config.altPath);
-    assert(
-      counterpart,
-      `${post.path} links to ${config.altPath}, which is not a published post`,
-    );
-    assertEquals(
-      POST_COMPONENTS[config.altPath]?.altPath,
-      post.path,
-      `${config.altPath} does not link back to ${post.path}`,
-    );
+    for (const alt of alternates) {
+      const counterpart = BLOG_POSTS.find((p) => p.path === alt.path);
+      assert(counterpart, `${post.path} links to ${alt.path}, which is not a post`);
+      assertEquals(counterpart.lang, langForPath(alt.path), `${alt.path} language`);
+      assert(
+        alternatesFor(counterpart).some((a) => a.path === post.path),
+        `${alt.path} does not link back to ${post.path}`,
+      );
+      // Translations go live together, so a switcher never points at a hidden post.
+      assertEquals(counterpart.publishAt, post.publishAt, `${alt.path} publishAt`);
+    }
 
     // The switcher sits in the generated block, above the signup box and Sources.
     const switchAt = html.indexOf('class="blog-lang-switch"');
@@ -102,36 +107,33 @@ Deno.test("EN<->ES switchers link both directions from one position", () => {
   }
 });
 
-Deno.test("paired posts declare hreflang in both directions", () => {
+Deno.test("translated posts declare hreflang for every language, both ways", () => {
   const base = "https://www.zaydio.com";
   for (const post of BLOG_POSTS) {
-    const config = POST_COMPONENTS[post.path]!;
     const html = postHtml.get(post.path)!;
+    const alternates = alternatesFor(post);
 
-    if (!config.altPath) {
+    if (alternates.length === 0) {
       // Untranslated posts must not advertise an alternate that doesn't exist.
       assert(
-        !html.includes('hreflang="es"') && !html.includes('hreflang="en"'),
+        !/hreflang="(en|es|hi)"/.test(html),
         `${post.path} has no counterpart but declares hreflang alternates`,
       );
       continue;
     }
 
-    const altLang = post.lang === "en" ? "es" : "en";
-    assertStringIncludes(
-      html,
-      `hreflang="${post.lang}" href="${base}${post.path}"`,
-    );
-    assertStringIncludes(
-      html,
-      `hreflang="${altLang}" href="${base}${config.altPath}"`,
-    );
-    // x-default points at the English original for every pair.
-    const enPath = post.lang === "en" ? post.path : config.altPath;
-    assertStringIncludes(
-      html,
-      `hreflang="x-default" href="${base}${enPath}"`,
-    );
+    assertStringIncludes(html, `hreflang="${post.lang}" href="${base}${post.path}"`);
+    for (const alt of alternates) {
+      assertStringIncludes(
+        html,
+        `hreflang="${langForPath(alt.path)}" href="${base}${alt.path}"`,
+      );
+    }
+    // x-default points at the English original for every set.
+    const enPath = post.lang === "en"
+      ? post.path
+      : alternates.find((a) => langForPath(a.path) === "en")!.path;
+    assertStringIncludes(html, `hreflang="x-default" href="${base}${enPath}"`);
   }
 });
 
@@ -237,7 +239,9 @@ Deno.test("a brand-new post gets every component from one sync run", () => {
   assertEquals(blogPosting.inLanguage, "en");
 
   assertStringIncludes(synced, `data-slug="${helpfulSlugForPath(post.path)}"`);
-  assertStringIncludes(synced, renderLangSwitch(post));
+  for (const line of renderLangSwitch(post).split("\n")) {
+    assertStringIncludes(synced, line);
+  }
   assertStringIncludes(synced, `/blog/blog.css?v=${BLOG_CSS_VERSION}`);
   assertStringIncludes(synced, `/blog/helpful.js?v=${HELPFUL_JS_VERSION}`);
 });

@@ -1,7 +1,10 @@
 /** Shared blog post registry — source of truth for sitemap blog URLs and RSS feeds. */
 
+/** Blog languages. EN lives under /blog/, the others under /<lang>/blog/. */
+export type BlogLang = "en" | "es" | "hi";
+
 export interface BlogPost {
-  lang: "en" | "es";
+  lang: BlogLang;
   /** Absolute path including trailing slash, e.g. /blog/slug/ */
   path: string;
   title: string;
@@ -16,6 +19,186 @@ export interface BlogPost {
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    lang: "en",
+    path: "/blog/transition-songs-for-toddlers/",
+    title:
+      "Transition Songs: Leaving the Park, Turning Off Screens and Getting in the Car Seat",
+    description:
+      "Songs for the hardest switches of the day: leaving the park, turning off a screen and getting in the car seat, built on first/then and songs as guides.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T00:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-transiciones-ninos/",
+    title:
+      "Canciones para las transiciones: salir del parque, apagar pantallas y subir a la sillita del auto",
+    description:
+      "Canciones para los cambios más difíciles del día: salir del parque, apagar una pantalla y subir a la sillita, con la idea de primero/luego.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T00:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ke-transition-gaane/",
+    title:
+      "बच्चों के transition गाने: पार्क से लौटना, screen बंद करना और गाड़ी में बैठना",
+    description:
+      "दिन के सबसे मुश्किल बदलावों के गाने: पार्क से घर आना, screen time खत्म करना और car seat या स्कूटर पर बैठना, पहले-फिर के तरीके के साथ।",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T00:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/clean-up-songs-for-kids/",
+    title:
+      "Clean-Up Songs: Why “The Clean-Up Song” Works, Plus How to Make Your Own",
+    description:
+      "Why the clean-up song works so well in preschools and at home, what research says about moving together to music, and how to write your own.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T16:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-recoger-juguetes/",
+    title:
+      "Canciones para recoger juguetes: por qué funciona “la canción de recoger” y cómo inventar la tuya",
+    description:
+      "Por qué la canción de recoger funciona tan bien en el kínder y en casa, qué dice la investigación sobre moverse juntos con música y cómo inventar la tuya.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T16:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/khilone-samethne-ka-gaana/",
+    title:
+      "खिलौने समेटने का गाना: clean-up song क्यों काम करता है, और अपना कैसे बनाएं",
+    description:
+      "Clean-up song playschool में इतना असरदार क्यों है, साथ में ताल पर चलने के बारे में रिसर्च, और bacchon se khilone kaise samatwaye: अपना गाना बनाएं।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T16:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/bath-time-and-tooth-brushing-songs/",
+    title:
+      "Bath Time and Tooth-Brushing Songs: Brushing Songs and Hair-Washing Without Tears",
+    description:
+      "Tooth-brushing songs with a clear start and finish, and calmer hair-washing: songs for bath time, plus what research says about singing and fussing.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-el-bano-y-lavarse-los-dientes/",
+    title:
+      "Canciones para el baño y lavarse los dientes: cepillado con canción y pelo sin lágrimas",
+    description:
+      "Canciones para lavarse los dientes con inicio y final claros, y lavar el pelo con más calma, más lo que dice la investigación sobre cantar y el llanto.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/nahane-aur-brush-karne-ke-gaane/",
+    title:
+      "नहाने और ब्रश करने के गाने: ब्रश का गाना और बिना रोए बाल धोना",
+    description:
+      "Brush karne ka gaana जिसकी साफ़ शुरुआत और अंत हो, बाल्टी-मग वाले नहाने के लिए गाने, और रिसर्च क्या कहती है गाने और रोने के बारे में।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/mealtime-songs-for-toddlers/",
+    title:
+      "Mealtime Songs: Calmer Meals, Trying New Foods and Staying at the Table",
+    description:
+      "Gentle mealtime songs for calmer meals, curiosity about new foods and staying at the table, plus what research says about pressuring kids to eat.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T00:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-la-hora-de-comer/",
+    title:
+      "Canciones para la hora de comer: comidas más tranquilas, alimentos nuevos y quedarse en la mesa",
+    description:
+      "Canciones suaves para comidas tranquilas, curiosidad por alimentos nuevos y quedarse en la mesa, y lo que dice la investigación sobre presionar a comer.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T00:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/khana-khilane-ke-gaane/",
+    title:
+      "खाना खिलाने के गाने: शांत खाना, नई चीज़ें चखना और टेबल पर टिके रहना",
+    description:
+      "Bacchon ko khana khilane ke gaane, बिना ज़बरदस्ती: शांत खाना, नई चीज़ों के लिए उत्सुकता और टेबल पर बैठना, और रिसर्च क्या कहती है दबाव के बारे में।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T00:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/morning-routine-songs-for-toddlers/",
+    title:
+      "Morning Songs: Getting Little Kids Up, Dressed and Out the Door Without the Battle",
+    description:
+      "Getting dressed and out the door with a toddler, without the battle: morning songs that carry the steps, plus what a small study found.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T16:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-las-mananas-con-ninos/",
+    title:
+      "Canciones para las mañanas: levantarse, vestirse y salir de casa sin pelear",
+    description:
+      "Vestirse y salir de casa con un niño pequeño sin pelear: canciones para la mañana que guían cada paso, y lo que encontró un estudio pequeño.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T16:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/subah-ki-routine-bacchon-ke-gaane/",
+    title:
+      "सुबह की routine के गाने: बिना झगड़े उठना, तैयार होना और समय पर निकलना",
+    description:
+      "Bacchon ki subah ki routine बिना झगड़े: स्कूल या playschool के लिए तैयार होने के गाने, हर स्टेप के लिए एक लाइन, और एक छोटे अध्ययन की बात।",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T16:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/songs-for-everyday-routines/",
+    title:
+      "Songs for Everyday Routines: How Music Makes Hard Parts of the Day Easier",
+    description:
+      "Mornings, meals, bath, clean-up and goodbyes: why routine songs work for little kids, what research says, and a song for each hard part of the day.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/canciones-para-las-rutinas-diarias/",
+    title:
+      "Canciones para las rutinas diarias: cómo la música hace más fáciles los momentos difíciles del día",
+    description:
+      "Mañanas, comidas, baño, recoger juguetes y despedidas: por qué las canciones de rutina funcionan con niños pequeños y una canción para cada momento.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ki-routine-ke-gaane/",
+    title:
+      "रोज़ की routine के गाने: संगीत से दिन के मुश्किल पल कैसे आसान होते हैं",
+    description:
+      "सुबह, खाना, नहाना, खिलौने समेटना और पार्क से घर आना: bacchon ki routine ke gaane क्यों काम करते हैं, रिसर्च क्या कहती है, और हर पल के लिए एक गाना।",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T08:00:00-08:00",
+  },
   {
     lang: "en",
     path: "/blog/singing-with-grandparents/",
@@ -320,7 +503,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
 ];
 
-export function postsForLang(lang: "en" | "es"): BlogPost[] {
+export function postsForLang(lang: BlogLang): BlogPost[] {
   return BLOG_POSTS.filter((p) => p.lang === lang);
 }
 

@@ -214,8 +214,9 @@ export async function handler(req: Request, now: Date = new Date()): Promise<Res
     }));
   }
 
-  if (url.pathname === "/es/blog/feed.xml") {
-    return withSecurityHeaders(new Response(buildBlogFeedXml("es", now), {
+  if (url.pathname === "/es/blog/feed.xml" || url.pathname === "/hi/blog/feed.xml") {
+    const lang = url.pathname.startsWith("/hi/") ? "hi" : "es";
+    return withSecurityHeaders(new Response(buildBlogFeedXml(lang, now), {
       headers: {
         "Content-Type": "application/rss+xml; charset=utf-8",
         "Cache-Control": "public, max-age=300",

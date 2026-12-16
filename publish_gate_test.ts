@@ -1,3 +1,4 @@
+import { HINDI_GUIDE_PATHS } from "./sitemap.ts";
 import {
   assert,
   assertEquals,
@@ -25,7 +26,14 @@ async function get(path: string, now: Date): Promise<{ status: number; body: str
 }
 
 /** Every page a visitor or crawler could use to discover a post. */
-const DISCOVERY_PAGES = ["/", "/index.html", "/blog/", "/es/blog/"];
+const DISCOVERY_PAGES = [
+  "/",
+  "/index.html",
+  "/blog/",
+  "/es/blog/",
+  "/hi/blog/",
+  ...HINDI_GUIDE_PATHS,
+];
 
 function pathVariants(path: string): string[] {
   const bare = path.replace(/\/$/, "");
@@ -149,8 +157,8 @@ Deno.test("scheduled posts: nothing leaks before the slot, everything shows afte
     const T = Date.parse(post.publishAt!);
     const before = new Date(T - 1);
     const after = new Date(T);
-    const feed = post.lang === "en" ? "/blog/feed.xml" : "/es/blog/feed.xml";
-    const index = post.lang === "en" ? "/blog/" : "/es/blog/";
+    const index = post.lang === "en" ? "/blog/" : `/${post.lang}/blog/`;
+    const feed = `${index}feed.xml`;
 
     for (const variant of pathVariants(post.path)) {
       assertEquals((await get(variant, before)).status, 404, `${variant} before slot`);

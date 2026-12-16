@@ -37,7 +37,7 @@
     btn.disabled = true;
     btn.setAttribute("aria-disabled", "true");
     root.classList.add("is-thanks");
-    var text = lang === "es" ? "¡Gracias!" : "Thanks!";
+    var text = lang === "es" ? "¡Gracias!" : lang === "hi" ? "धन्यवाद!" : "Thanks!";
     if (label) label.textContent = text;
     btn.setAttribute("aria-label", text);
   }
@@ -54,6 +54,8 @@
     el.textContent =
       lang === "es"
         ? "A " + count + " familias les ayudó esto"
+        : lang === "hi"
+        ? count + " माता-पिता के काम आया"
         : count + " parents found this helpful";
   }
 
@@ -175,7 +177,8 @@
   }
 
   function initOne(root) {
-    var lang = root.getAttribute("data-lang") === "es" ? "es" : "en";
+    var dataLang = root.getAttribute("data-lang");
+    var lang = dataLang === "es" || dataLang === "hi" ? dataLang : "en";
     var slug = root.getAttribute("data-slug") || slugFromPath();
     if (!slug) {
       root.hidden = true;

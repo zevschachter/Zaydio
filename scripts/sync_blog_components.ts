@@ -56,7 +56,7 @@ function indentOf(line: string): string {
  * carried through verbatim — inserted fields always go *before* it and so
  * always end with a comma of their own.
  */
-const IN_LANGUAGE_LINE = /^([ \t]*)"inLanguage": "(en|es)"(,?)$/m;
+const IN_LANGUAGE_LINE = /^([ \t]*)"inLanguage": "(en|es|hi)"(,?)$/m;
 
 /** Insert post-specific schema keywords next to the existing inLanguage field. */
 function withKeywords(html: string, keywords: string): string {

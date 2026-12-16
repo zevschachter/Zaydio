@@ -1,4 +1,12 @@
-import { absolutePostUrl, BLOG_POSTS } from "./blog_posts.ts";
+import { absolutePostUrl, type BlogLang, BLOG_POSTS } from "./blog_posts.ts";
+
+/** Hindi guide pages for Indian parents (standalone, not blog posts). */
+export const HINDI_GUIDE_PATHS = [
+  "/hi/bacchon-ko-english-sikhane-wale-gaane/",
+  "/hi/abc-song-bacchon-ke-liye/",
+  "/hi/lori-sone-ke-gaane/",
+  "/hi/screen-time-bacchon-ke-liye/",
+];
 
 export interface SitemapEntry {
   loc: string;
@@ -8,7 +16,7 @@ export interface SitemapEntry {
   lastmod?: string;
 }
 
-function blogEntries(lang: "en" | "es"): SitemapEntry[] {
+function blogEntries(lang: BlogLang): SitemapEntry[] {
   return BLOG_POSTS.filter((p) => p.lang === lang).map((p) => ({
     loc: absolutePostUrl(p.path),
     changefreq: "monthly" as const,
@@ -28,6 +36,13 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   ...blogEntries("en"),
   { loc: "https://www.zaydio.com/es/blog/", changefreq: "weekly", priority: "0.7" },
   ...blogEntries("es"),
+  { loc: "https://www.zaydio.com/hi/blog/", changefreq: "weekly", priority: "0.7" },
+  ...blogEntries("hi"),
+  ...HINDI_GUIDE_PATHS.map((path) => ({
+    loc: absolutePostUrl(path),
+    changefreq: "monthly" as const,
+    priority: "0.8",
+  })),
   { loc: "https://www.zaydio.com/albums/everybody-sing.html", changefreq: "monthly", priority: "0.9" },
   { loc: "https://www.zaydio.com/albums/the-new-abcs.html", changefreq: "monthly", priority: "0.9" },
   { loc: "https://www.zaydio.com/albums/sing-along-lullabies.html", changefreq: "monthly", priority: "0.9" },

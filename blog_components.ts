@@ -11,19 +11,19 @@
  * `deno task sync:posts`. Never hand-edit the generated block in a post.
  */
 
-import { BLOG_POSTS, type BlogPost } from "./blog_posts.ts";
+import { BLOG_POSTS, type BlogLang, type BlogPost } from "./blog_posts.ts";
 
 /** Bumped whenever blog.css changes, so cached CSS can't hide a restyle. */
 export const BLOG_CSS_VERSION = "14";
 /** Bumped whenever blog/helpful.js changes. */
-export const HELPFUL_JS_VERSION = "5";
+export const HELPFUL_JS_VERSION = "6";
 
 /**
  * Blog index pages. They aren't posts — no components, no schema — but they do
  * load blog.css, so the sync script keeps their cache-bust versions current
  * along with the posts'.
  */
-export const BLOG_INDEX_PAGES = ["/blog/", "/es/blog/"];
+export const BLOG_INDEX_PAGES = ["/blog/", "/es/blog/", "/hi/blog/"];
 
 /**
  * Marker comments delimiting the generated region inside each post.
@@ -40,6 +40,11 @@ export interface PostComponents {
   altPath: string | null;
   /** Switcher copy; null when there is no counterpart. */
   switchCopy: { lead: string; anchor: string } | null;
+  /**
+   * Further translations beyond `altPath` (posts published in three
+   * languages). Each renders its own switcher line, in its own language.
+   */
+  extraAlternates?: Array<{ path: string; lead: string; anchor: string }>;
   /** 5–8 post-specific schema.org keywords. */
   keywords: string;
   /**
@@ -55,6 +60,312 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/transition-songs-for-toddlers/": {
+    altPath: "/es/blog/canciones-para-transiciones-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para las transiciones",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ke-transition-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों के transition गाने",
+      },
+    ],
+    keywords:
+      "transition songs for toddlers, leaving the park, turning off screens, car seat songs, toddler transitions, first then",
+    about: ["Toddler transitions", "Daily routines"],
+  },
+  "/es/blog/canciones-para-transiciones-ninos/": {
+    altPath: "/blog/transition-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Transition Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ke-transition-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों के transition गाने",
+      },
+    ],
+    keywords:
+      "canciones para transiciones, salir del parque sin berrinche, apagar la tele niños, canciones para la sillita del auto, transiciones infantiles, primero luego",
+    about: ["Toddler transitions", "Daily routines"],
+  },
+  "/hi/blog/bacchon-ke-transition-gaane/": {
+    altPath: "/blog/transition-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Transition Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-transiciones-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para las transiciones",
+      },
+    ],
+    keywords:
+      "bacche ka phone kaise chhudaye, screen time band karna, transition songs, पार्क से घर आना, बच्चे की ज़िद, car seat songs",
+    about: ["Toddler transitions", "Daily routines"],
+  },
+  "/blog/clean-up-songs-for-kids/": {
+    altPath: "/es/blog/canciones-para-recoger-juguetes/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para recoger juguetes",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/khilone-samethne-ka-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खिलौने समेटने का गाना",
+      },
+    ],
+    keywords:
+      "clean up song, toddler clean up, tidy up song, preschool clean up, kids chores, cleaning up toys",
+    about: ["Clean-up routines", "Music and social bonding"],
+  },
+  "/es/blog/canciones-para-recoger-juguetes/": {
+    altPath: "/blog/clean-up-songs-for-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Clean-Up Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/khilone-samethne-ka-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खिलौने समेटने का गाना",
+      },
+    ],
+    keywords:
+      "canción para recoger juguetes, a guardar a guardar, recoger juguetes niños pequeños, canción de limpieza infantil, tareas para niños, ordenar juguetes",
+    about: ["Clean-up routines", "Music and social bonding"],
+  },
+  "/hi/blog/khilone-samethne-ka-gaana/": {
+    altPath: "/blog/clean-up-songs-for-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Clean-Up Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-recoger-juguetes/",
+        lead: "También en español",
+        anchor: "Canciones para recoger juguetes",
+      },
+    ],
+    keywords:
+      "clean up song, bacchon se khilone kaise samatwaye, खिलौने समेटना, playschool clean up, बच्चों को साफ़-सफ़ाई सिखाना, tidy up song",
+    about: ["Clean-up routines", "Music and social bonding"],
+  },
+  "/blog/bath-time-and-tooth-brushing-songs/": {
+    altPath: "/es/blog/canciones-para-el-bano-y-lavarse-los-dientes/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para el baño y los dientes",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/nahane-aur-brush-karne-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नहाने और ब्रश करने के गाने",
+      },
+    ],
+    keywords:
+      "tooth brushing song, brushing teeth toddler, bath time songs, hair washing toddler, toddler bath routine, two minute song",
+    about: ["Bath time", "Tooth brushing"],
+  },
+  "/es/blog/canciones-para-el-bano-y-lavarse-los-dientes/": {
+    altPath: "/blog/bath-time-and-tooth-brushing-songs/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Bath and Brushing Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/nahane-aur-brush-karne-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नहाने और ब्रश करने के गाने",
+      },
+    ],
+    keywords:
+      "canción para lavarse los dientes, cepillado de dientes niños, canciones para el baño, lavar el pelo a niños pequeños, rutina del baño, canción de dos minutos",
+    about: ["Bath time", "Tooth brushing"],
+  },
+  "/hi/blog/nahane-aur-brush-karne-ke-gaane/": {
+    altPath: "/blog/bath-time-and-tooth-brushing-songs/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Bath and Brushing Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-el-bano-y-lavarse-los-dientes/",
+        lead: "También en español",
+        anchor: "Canciones para el baño y los dientes",
+      },
+    ],
+    keywords:
+      "brush karne ka gaana, bacche ko nahlana, bath time songs, बच्चे को ब्रश कैसे कराएं, बाल धोते समय रोना, toddler bath routine",
+    about: ["Bath time", "Tooth brushing"],
+  },
+  "/blog/mealtime-songs-for-toddlers/": {
+    altPath: "/es/blog/canciones-para-la-hora-de-comer/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para la hora de comer",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/khana-khilane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खाना खिलाने के गाने",
+      },
+    ],
+    keywords:
+      "mealtime songs for toddlers, picky eaters, family meals, toddler at the table, trying new foods, mealtime routine",
+    about: ["Family meals", "Daily routines"],
+  },
+  "/es/blog/canciones-para-la-hora-de-comer/": {
+    altPath: "/blog/mealtime-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Mealtime Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/khana-khilane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खाना खिलाने के गाने",
+      },
+    ],
+    keywords:
+      "canciones para la hora de comer, niños que no quieren comer, comidas en familia, niños pequeños en la mesa, probar alimentos nuevos, rutina de comidas",
+    about: ["Family meals", "Daily routines"],
+  },
+  "/hi/blog/khana-khilane-ke-gaane/": {
+    altPath: "/blog/mealtime-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Mealtime Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-la-hora-de-comer/",
+        lead: "También en español",
+        anchor: "Canciones para la hora de comer",
+      },
+    ],
+    keywords:
+      "bacchon ko khana kaise khilaye, khana khilane ke gaane, बच्चा खाना नहीं खाता, picky eater, mealtime routine, बच्चों का खाना",
+    about: ["Family meals", "Daily routines"],
+  },
+  "/blog/morning-routine-songs-for-toddlers/": {
+    altPath: "/es/blog/canciones-para-las-mananas-con-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para las mañanas",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/subah-ki-routine-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सुबह की routine के गाने",
+      },
+    ],
+    keywords:
+      "morning routine for toddlers, getting dressed songs, morning songs for kids, toddler getting ready, preschool mornings, wake up songs",
+    about: ["Morning routines", "Daily routines"],
+  },
+  "/es/blog/canciones-para-las-mananas-con-ninos/": {
+    altPath: "/blog/morning-routine-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Morning Routine Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/subah-ki-routine-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सुबह की routine के गाने",
+      },
+    ],
+    keywords:
+      "rutina de la mañana para niños, canciones para vestirse, canciones de buenos días, niños pequeños por la mañana, salir a tiempo al kínder, canciones para despertar",
+    about: ["Morning routines", "Daily routines"],
+  },
+  "/hi/blog/subah-ki-routine-bacchon-ke-gaane/": {
+    altPath: "/blog/morning-routine-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Morning Routine Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-las-mananas-con-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para las mañanas",
+      },
+    ],
+    keywords:
+      "subah ki routine, bacchon ko school ke liye taiyar karna, morning routine songs, playschool ki taiyari, बच्चों को तैयार करना, toddler morning routine",
+    about: ["Morning routines", "Daily routines"],
+  },
+  "/blog/songs-for-everyday-routines/": {
+    altPath: "/es/blog/canciones-para-las-rutinas-diarias/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones para las rutinas diarias",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ki-routine-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "रोज़ की routine के गाने",
+      },
+    ],
+    keywords:
+      "routine songs for toddlers, toddler daily routine, songs for transitions, toddler routines, family routines, music for kids",
+    about: ["Daily routines", "Music and child development"],
+  },
+  "/es/blog/canciones-para-las-rutinas-diarias/": {
+    altPath: "/blog/songs-for-everyday-routines/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Songs for Everyday Routines",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ki-routine-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "रोज़ की routine के गाने",
+      },
+    ],
+    keywords:
+      "canciones para rutinas infantiles, rutina diaria de niños pequeños, canciones para transiciones, rutinas en familia, música para niños, hábitos infantiles",
+    about: ["Daily routines", "Music and child development"],
+  },
+  "/hi/blog/bacchon-ki-routine-ke-gaane/": {
+    altPath: "/blog/songs-for-everyday-routines/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Songs for Everyday Routines",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-las-rutinas-diarias/",
+        lead: "También en español",
+        anchor: "Canciones para las rutinas diarias",
+      },
+    ],
+    keywords:
+      "bacchon ki routine ke gaane, toddler routine, बच्चों की दिनचर्या, routine songs, बच्चों के लिए गाने, parenting tips in Hindi",
+    about: ["Daily routines", "Music and child development"],
+  },
   "/blog/singing-with-grandparents/": {
     altPath: "/es/blog/cantar-con-los-abuelos/",
     switchCopy: {
@@ -421,6 +732,10 @@ const HELPFUL_COPY = {
     ariaLabel: "Marcar este artículo como útil",
     label: "Esto ayudó",
   },
+  hi: {
+    ariaLabel: "इस पोस्ट को मददगार बताएं",
+    label: "यह काम आया",
+  },
 } as const;
 
 function indentLines(html: string, indent: string): string {
@@ -450,16 +765,27 @@ export function renderSchemaAbout(names: string[], indent: string): string {
   ].join("\n");
 }
 
-/** Contextual EN<->ES switcher. Empty string when no counterpart exists. */
-export function renderLangSwitch(post: BlogPost): string {
+/** Language of a post path: /es/… and /hi/… are translations; the rest is English. */
+export function langForPath(path: string): BlogLang {
+  if (path.startsWith("/es/")) return "es";
+  if (path.startsWith("/hi/")) return "hi";
+  return "en";
+}
+
+/** Every translation of a post: `altPath` first, then any extra alternates. */
+export function alternatesFor(post: BlogPost): Array<{ path: string; lead: string; anchor: string }> {
   const config = POST_COMPONENTS[post.path];
-  if (!config?.altPath || !config.switchCopy) return "";
-  const targetLang = post.lang === "en" ? "es" : "en";
-  const { lead, anchor } = config.switchCopy;
-  return [
-    `<p class="blog-lang-switch" lang="${targetLang}">${lead} &rarr; ` +
-    `<a href="${config.altPath}" hreflang="${targetLang}" lang="${targetLang}">${anchor}</a></p>`,
-  ].join("\n");
+  if (!config?.altPath || !config.switchCopy) return [];
+  return [{ path: config.altPath, ...config.switchCopy }, ...(config.extraAlternates ?? [])];
+}
+
+/** Contextual language switcher, one line per translation. Empty when none exists. */
+export function renderLangSwitch(post: BlogPost): string {
+  return alternatesFor(post).map(({ path, lead, anchor }) => {
+    const targetLang = langForPath(path);
+    return `<p class="blog-lang-switch" lang="${targetLang}">${lead} &rarr; ` +
+      `<a href="${path}" hreflang="${targetLang}" lang="${targetLang}">${anchor}</a></p>`;
+  }).join("\n");
 }
 
 /** Thumbs-up "this helped" control. Reuses the existing /api/helpful counter. */

@@ -1,5 +1,6 @@
 import {
   absolutePostUrl,
+  type BlogLang,
   postsForLang,
   type BlogPost,
 } from "./blog_posts.ts";
@@ -32,22 +33,37 @@ function itemXml(post: BlogPost): string {
   </item>`;
 }
 
+const FEED_CHANNELS: Record<BlogLang, { title: string; link: string; description: string }> = {
+  en: {
+    title: "Zaydio Blog",
+    link: "https://www.zaydio.com/blog/",
+    description:
+      "Practical songs, play ideas, and honest answers for parents of little kids — from the Zaydio team.",
+  },
+  es: {
+    title: "El Blog de Zaydio",
+    link: "https://www.zaydio.com/es/blog/",
+    description:
+      "Canciones, actividades y respuestas honestas para padres de niños pequeños — del equipo de Zaydio.",
+  },
+  hi: {
+    title: "Zaydio ब्लॉग",
+    link: "https://www.zaydio.com/hi/blog/",
+    description:
+      "छोटे बच्चों के माता-पिता के लिए गाने, खेल के आइडिया और ईमानदार जवाब — Zaydio टीम की ओर से।",
+  },
+};
+
 export function buildBlogFeedXml(
-  lang: "en" | "es",
+  lang: BlogLang,
   lastBuildDate: Date = new Date(),
 ): string {
   // Posts whose publishAt is still ahead stay out of the feed.
   const posts = postsForLang(lang)
     .filter((p) => isPublished(p, lastBuildDate))
     .sort((a, b) => publishInstant(b) - publishInstant(a));
-  const isEn = lang === "en";
-  const channelTitle = isEn ? "Zaydio Blog" : "El Blog de Zaydio";
-  const channelLink = isEn
-    ? "https://www.zaydio.com/blog/"
-    : "https://www.zaydio.com/es/blog/";
-  const channelDescription = isEn
-    ? "Practical songs, play ideas, and honest answers for parents of little kids — from the Zaydio team."
-    : "Canciones, actividades y respuestas honestas para padres de niños pequeños — del equipo de Zaydio.";
+  const { title: channelTitle, link: channelLink, description: channelDescription } =
+    FEED_CHANNELS[lang];
 
   return `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">

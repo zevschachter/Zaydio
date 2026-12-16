@@ -2,7 +2,7 @@ import { assertEquals, assertStringIncludes } from "https://deno.land/std@0.208.
 import { buildSitemapXml, SITEMAP_ENTRIES } from "./sitemap.ts";
 
 Deno.test("sitemap includes all SEO pages", () => {
-  assertEquals(SITEMAP_ENTRIES.length, 45);
+  assertEquals(SITEMAP_ENTRIES.length, 68);
 });
 
 Deno.test("buildSitemapXml renders valid urls", () => {
