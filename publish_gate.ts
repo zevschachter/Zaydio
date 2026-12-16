@@ -106,8 +106,10 @@ function escapeHtml(value: string): string {
     .replace(/"/g, "&quot;");
 }
 
+const DATE_LOCALE: Record<string, string> = { en: "en-US", es: "es", hi: "hi-IN", he: "he-IL" };
+
 function visibleDate(post: BlogPost): string {
-  return new Intl.DateTimeFormat("en-US", {
+  return new Intl.DateTimeFormat(DATE_LOCALE[post.lang] ?? "en-US", {
     timeZone: "UTC",
     year: "numeric",
     month: "long",
@@ -115,10 +117,14 @@ function visibleDate(post: BlogPost): string {
   }).format(new Date(`${post.datePublished}T12:00:00Z`));
 }
 
-/** The 3 newest live English posts, as homepage list items. */
-export function renderHomeBlogItems(now: Date = new Date(), indent = "                        "): string {
+/** The 3 newest live posts in `lang`, as homepage list items. */
+export function renderHomeBlogItems(
+  now: Date = new Date(),
+  indent = "                        ",
+  lang: BlogPost["lang"] = "en",
+): string {
   const posts = publishedPosts(now)
-    .filter((p) => p.lang === "en")
+    .filter((p) => p.lang === lang)
     .sort((a, b) => publishInstant(b) - publishInstant(a))
     .slice(0, 3);
   return posts.map((p) => [
@@ -137,8 +143,10 @@ function withHomeBlogItems(html: string, now: Date): string {
   if (end === -1) return html;
   const lineStart = html.lastIndexOf("\n", start) + 1;
   const indent = html.slice(lineStart, start);
+  // Translated homepages (/es/, /hi/, /he/) list posts in their own language.
+  const htmlLang = /<html\b[^>]*\slang="(en|es|hi|he)"/i.exec(html)?.[1] ?? "en";
   return html.slice(0, start + HOME_BLOG_BEGIN.length) + "\n" +
-    renderHomeBlogItems(now, indent) + "\n" + indent + html.slice(end);
+    renderHomeBlogItems(now, indent, htmlLang as BlogPost["lang"]) + "\n" + indent + html.slice(end);
 }
 
 /** Every transform applied to an HTML page before it is served. */

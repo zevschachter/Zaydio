@@ -71,12 +71,20 @@
     banner.id = "consent-banner";
     banner.className = "consent-banner";
     banner.setAttribute("role", "dialog");
-    banner.setAttribute("aria-label", "Cookie preferences");
+    var COPY = {
+      en: ["Cookie preferences", "We use privacy-friendly analytics to improve Zaydio for families. No ads.", "Privacy Policy", "Accept", "Essential only", "/privacy.html"],
+      es: ["Preferencias de cookies", "Usamos analíticas respetuosas con la privacidad para mejorar Zaydio para las familias. Sin anuncios.", "Política de privacidad", "Aceptar", "Solo esenciales", "/es/privacy.html"],
+      hi: ["कुकी सेटिंग्स", "हम परिवारों के लिए Zaydio को बेहतर बनाने के लिए प्राइवेसी का ध्यान रखने वाले एनालिटिक्स इस्तेमाल करते हैं। कोई विज्ञापन नहीं।", "प्राइवेसी पॉलिसी", "स्वीकार करें", "सिर्फ़ ज़रूरी", "/hi/privacy.html"],
+      he: ["העדפות עוגיות", "אנחנו משתמשים בניתוח נתונים ששומר על פרטיות כדי לשפר את Zaydio למשפחות. בלי פרסומות.", "מדיניות פרטיות", "אישור", "רק חיוניות", "/he/privacy.html"],
+    };
+    var lang = (document.documentElement.lang || "en").slice(0, 2);
+    var c = COPY[lang] || COPY.en;
+    banner.setAttribute("aria-label", c[0]);
     banner.innerHTML =
-      '<p class="consent-banner__text">We use privacy-friendly analytics to improve Zaydio for families. No ads. <a href="/privacy.html">Privacy Policy</a></p>' +
+      '<p class="consent-banner__text">' + c[1] + ' <a href="' + c[5] + '">' + c[2] + "</a></p>" +
       '<div class="consent-banner__actions">' +
-      '<button type="button" class="consent-banner__btn consent-banner__btn--primary" id="consent-accept">Accept</button>' +
-      '<button type="button" class="consent-banner__btn" id="consent-essential">Essential only</button>' +
+      '<button type="button" class="consent-banner__btn consent-banner__btn--primary" id="consent-accept">' + c[3] + "</button>" +
+      '<button type="button" class="consent-banner__btn" id="consent-essential">' + c[4] + "</button>" +
       "</div>";
 
     document.body.appendChild(banner);

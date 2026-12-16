@@ -31,6 +31,27 @@ const STATIC_PAGES = [
   { loc: "https://www.zaydio.com/albums/island-vibes-lullabies.html", file: "albums/island-vibes-lullabies.html", changefreq: "monthly", priority: "0.9" },
 ];
 
+// Translated site pages (built by scripts/localize_site.ts).
+const LOCALIZED = [
+  ["", "index.html", "weekly", "0.9"],
+  ["music.html", "music.html", "weekly", "0.8"],
+  ["videos.html", "videos.html", "weekly", "0.7"],
+  ["parents.html", "parents.html", "monthly", "0.7"],
+  ["privacy.html", "privacy.html", "monthly", "0.5"],
+  ["albums/everybody-sing.html", "albums/everybody-sing.html", "monthly", "0.8"],
+  ["albums/the-new-abcs.html", "albums/the-new-abcs.html", "monthly", "0.8"],
+  ["albums/sing-along-lullabies.html", "albums/sing-along-lullabies.html", "monthly", "0.8"],
+  ["albums/island-vibes-lullabies.html", "albums/island-vibes-lullabies.html", "monthly", "0.8"],
+];
+if (!STATIC_PAGES.some((p) => p.file === "he/blog/index.html")) {
+  STATIC_PAGES.push({ loc: "https://www.zaydio.com/he/blog/", file: "he/blog/index.html", changefreq: "weekly", priority: "0.7" });
+}
+for (const lang of ["es", "hi", "he"]) {
+  for (const [path, file, changefreq, priority] of LOCALIZED) {
+    STATIC_PAGES.push({ loc: `https://www.zaydio.com/${lang}/${path}`, file: `${lang}/${file}`, changefreq, priority });
+  }
+}
+
 function isoDate(d) {
   return d.toISOString().slice(0, 10);
 }

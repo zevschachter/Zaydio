@@ -111,6 +111,16 @@ html {
   overflow-x: hidden;
 }
 
+/* overflow-x: clip trims sideways overflow without also clipping the top,
+   so the bouncing ZAYDIO letters in the hero aren't cut off. */
+@supports (overflow-x: clip) {
+  .container,
+  .container-fluid {
+    overflow-x: clip;
+    overflow-y: visible;
+  }
+}
+
 /* Hide yellow border above purple on desktop */
 @media screen and (min-width: 992px) {
   .wavy-border-yellow {

@@ -1,5 +1,26 @@
 import { absolutePostUrl, type BlogLang, BLOG_POSTS } from "./blog_posts.ts";
 
+/** Main pages translated by scripts/localize_site.ts (path in English). */
+const LOCALIZED_PAGES: Array<{ path: string; priority: string; changefreq: "weekly" | "monthly" }> = [
+  { path: "", priority: "0.9", changefreq: "weekly" },
+  { path: "music.html", priority: "0.8", changefreq: "weekly" },
+  { path: "videos.html", priority: "0.7", changefreq: "weekly" },
+  { path: "parents.html", priority: "0.7", changefreq: "monthly" },
+  { path: "privacy.html", priority: "0.5", changefreq: "monthly" },
+  { path: "albums/everybody-sing.html", priority: "0.8", changefreq: "monthly" },
+  { path: "albums/the-new-abcs.html", priority: "0.8", changefreq: "monthly" },
+  { path: "albums/sing-along-lullabies.html", priority: "0.8", changefreq: "monthly" },
+  { path: "albums/island-vibes-lullabies.html", priority: "0.8", changefreq: "monthly" },
+];
+
+function localizedEntries(lang: "es" | "hi" | "he"): SitemapEntry[] {
+  return LOCALIZED_PAGES.map((p) => ({
+    loc: `https://www.zaydio.com/${lang}/${p.path}`,
+    changefreq: p.changefreq,
+    priority: p.priority,
+  }));
+}
+
 /** Hindi guide pages for Indian parents (standalone, not blog posts). */
 export const HINDI_GUIDE_PATHS = [
   "/hi/bacchon-ko-english-sikhane-wale-gaane/",
@@ -49,6 +70,9 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   { loc: "https://www.zaydio.com/albums/the-new-abcs.html", changefreq: "monthly", priority: "0.9" },
   { loc: "https://www.zaydio.com/albums/sing-along-lullabies.html", changefreq: "monthly", priority: "0.9" },
   { loc: "https://www.zaydio.com/albums/island-vibes-lullabies.html", changefreq: "monthly", priority: "0.9" },
+  ...localizedEntries("es"),
+  ...localizedEntries("hi"),
+  ...localizedEntries("he"),
 ];
 
 /**

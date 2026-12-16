@@ -3,10 +3,14 @@
     "start": "deno run --allow-net --allow-read --unstable-kv main.ts",
     "test": "deno test --allow-net --allow-read --unstable-kv",
     "sync:posts": "deno run --allow-read --allow-write scripts/sync_blog_components.ts",
-    "build:albums": "deno run --allow-net --allow-read --allow-write scripts/build-albums.js"
+    "build:albums": "deno run --allow-net --allow-read --allow-write scripts/build-albums.js",
+    "localize": "deno run --allow-read --allow-write scripts/localize_site.ts"
   },
   "compilerOptions": {
-    "lib": ["deno.window", "deno.unstable"]
+    "lib": [
+      "deno.window",
+      "deno.unstable"
+    ]
   },
   "lint": {
     "exclude": [
@@ -17,5 +21,3 @@
     ]
   }
 }
-
-
