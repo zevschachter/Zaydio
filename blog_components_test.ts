@@ -75,17 +75,21 @@ Deno.test("language switchers link every translation both ways from one position
   for (const post of BLOG_POSTS) {
     const html = postHtml.get(post.path)!;
     const alternates = alternatesFor(post);
-    if (alternates.length === 0) {
+    if (alternates.length === 0 || post.lang === "en") {
+      // No counterpart, or an English post: the language pill is the only switcher.
       assertEquals(
         renderLangSwitch(post),
         "",
-        `${post.path} has no counterpart but renders a switcher`,
+        `${post.path} should not render a text switcher`,
       );
-      continue;
-    }
-
-    for (const line of renderLangSwitch(post).split("\n")) {
-      assertStringIncludes(html, line);
+      assert(
+        !html.includes('class="blog-lang-switch"'),
+        `${post.path} still has a text language switcher`,
+      );
+    } else {
+      for (const line of renderLangSwitch(post).split("\n")) {
+        assertStringIncludes(html, line);
+      }
     }
 
     for (const alt of alternates) {
@@ -99,6 +103,8 @@ Deno.test("language switchers link every translation both ways from one position
       // Translations go live together, so a switcher never points at a hidden post.
       assertEquals(counterpart.publishAt, post.publishAt, `${alt.path} publishAt`);
     }
+
+    if (alternates.length === 0 || post.lang === "en") continue;
 
     // The switcher sits in the generated block, above the signup box and Sources.
     const switchAt = html.indexOf('class="blog-lang-switch"');

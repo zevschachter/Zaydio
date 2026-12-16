@@ -787,8 +787,12 @@ export function alternatesFor(post: BlogPost): Array<{ path: string; lead: strin
   return [{ path: config.altPath, ...config.switchCopy }, ...(config.extraAlternates ?? [])];
 }
 
-/** Contextual language switcher, one line per translation. Empty when none exists. */
+/**
+ * Contextual language switcher, one line per translation. Empty when none
+ * exists, and on English posts: those rely on the EN · ES · HI pill alone.
+ */
 export function renderLangSwitch(post: BlogPost): string {
+  if (post.lang === "en") return "";
   return alternatesFor(post).map(({ path, lead, anchor }) => {
     const targetLang = langForPath(path);
     return `<p class="blog-lang-switch" lang="${targetLang}">${lead} &rarr; ` +
