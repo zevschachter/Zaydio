@@ -17,7 +17,9 @@ Deno.test("buildBlogFeedXml HI is a Hindi channel that hides scheduled posts", (
   const early = buildBlogFeedXml("hi", new Date("2026-12-18T15:59:59.999Z"));
   assertStringIncludes(early, "<language>hi</language>");
   assertStringIncludes(early, "<link>https://www.zaydio.com/hi/blog/</link>");
-  assertEquals(early.includes("<item>"), false);
+  // Scheduled routine posts stay out until their time; evergreen Hindi posts are always in.
+  assertEquals(early.includes("/hi/blog/bacchon-ki-routine-ke-gaane/"), false);
+  assertStringIncludes(early, "https://www.zaydio.com/hi/blog/accha-gaana-zaroori-nahin/");
   const live = buildBlogFeedXml("hi", new Date("2026-12-18T16:00:00.000Z"));
   assertStringIncludes(live, "https://www.zaydio.com/hi/blog/bacchon-ki-routine-ke-gaane/");
 });
@@ -31,7 +33,7 @@ Deno.test("sitemap blog URLs match blog_posts registry", () => {
   }
   const registry = BLOG_POSTS.map((p) => `https://www.zaydio.com${p.path}`);
   assertEquals(new Set(sitemapBlog), new Set(registry));
-  assertEquals(SITEMAP_ENTRIES.length, 68);
+  assertEquals(SITEMAP_ENTRIES.length, 85);
 });
 
 Deno.test("buildBlogFeedXml EN is valid RSS 2.0", () => {

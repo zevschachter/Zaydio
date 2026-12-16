@@ -220,6 +220,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-18T00:00:00-08:00",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/",
+    title:
+      "दादा-दादी, नाना-नानी के साथ गाना: पीढ़ियों को जोड़ने वाला संगीत क्यों ज़रूरी है",
+    description:
+      "बच्चे जाने-पहचाने लोगों के गानों को प्यार का संकेत समझते हैं। दादा-दादी के साथ गाना क्यों ज़रूरी है। dada dadi ke saath bacchon ke gaane",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T00:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/screen-free-holiday-music-games/",
     title:
@@ -236,6 +246,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "Juegos musicales sin pantallas para las fiestas en familia",
     description:
       "Baile congelado, adivina la canción con los abuelos y un desfile de ollas: juegos musicales fáciles para las reuniones de fin de año.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T16:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bina-screen-music-games/",
+    title:
+      "पूरे परिवार के लिए बिना स्क्रीन वाले music games: छुट्टियों की दोपहर का मज़ा",
+    description:
+      "फ़्रीज़ डांस, दादा-दादी के साथ धुन पहचानो और बर्तनों की परेड: छुट्टियों में पूरे परिवार के लिए आसान खेल। bina screen bacchon ke khel",
     datePublished: "2026-12-17",
     publishAt: "2026-12-17T16:00:00-08:00",
   },
@@ -260,6 +280,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-17T08:00:00-08:00",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/",
+    title:
+      "बच्चा ओवरस्टिम्युलेटेड है? छुट्टियों के meltdown को संगीत से पहले ही संभालें",
+    description:
+      "शोर, भीड़ और झपकी नहीं: पहुंचने, विदा लेने और इंतज़ार को आसान बनाने वाले गाने, और रिसर्च क्या कहती है। bacche ki zid kaise shant kare",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T08:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/holiday-bedtime-routine-toddlers/",
     title:
@@ -276,6 +306,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "La hora de dormir en las fiestas: cómo mantener la calma cuando se desordena la rutina",
     description:
       "Cenas tarde y camas prestadas desordenan la hora de dormir. Qué dice la investigación sobre las rutinas y cómo una canción la mantiene donde estén.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T00:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/chhuttiyon-mein-sone-ki-routine/",
+    title:
+      "जब छुट्टियां routine बिगाड़ दें, तब बच्चे का सोने का समय शांत कैसे रखें",
+    description:
+      "देर रातें और अनजान बिस्तर सोने का समय बिगाड़ देते हैं। रिसर्च क्या कहती है, और एक लोरी कैसे routine बचाती है। bacche ko sulane ki routine",
     datePublished: "2026-12-17",
     publishAt: "2026-12-17T00:00:00-08:00",
   },
@@ -300,6 +340,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-16T16:00:00-08:00",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/safar-mein-bacchon-ke-gaane/",
+    title:
+      "छुट्टियों के सफ़र में बच्चों के गाने: कार, ट्रेन और फ़्लाइट के लिए गाने और गेम्स",
+    description:
+      "एक स्टडी में गाने से शिशु बात करने के मुकाबले लगभग दोगुनी देर शांत रहे। कार और फ़्लाइट के लिए गाने और गेम्स। safar mein bacchon ke gaane",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T16:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/holiday-survival-guide-songs-for-little-kids/",
     title:
@@ -316,6 +366,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "Guía para sobrevivir las fiestas con niños pequeños: una canción para cada momento",
     description:
       "Viajes largos, cenas tarde, fiestas llenas de gente: una canción para cada momento difícil de las fiestas con niños pequeños, con base en la investigación.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/",
+    title:
+      "छोटे बच्चों के साथ छुट्टियां: हर मुश्किल पल के लिए एक गाना",
+    description:
+      "लंबा सफ़र, देर रातें, भीड़ भरी पार्टियां: toddler के साथ छुट्टियों के हर मुश्किल पल के लिए एक गाना। chhuttiyon mein bacchon ke gaane",
     datePublished: "2026-12-16",
     publishAt: "2026-12-16T08:00:00-08:00",
   },
@@ -338,6 +398,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-12-15",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/inaam-se-routine-tak/",
+    title:
+      "इनाम से routine तक: गाने बच्चों को मुश्किल काम खुद करना कैसे सिखाते हैं",
+    description:
+      "काम के बाद गाना पहला कदम है। रिसर्च बताती है कि गाना काम का हिस्सा बनकर बच्चे को routine खुद करना सिखा सकता है। bacche ki routine kaise banaye",
+    datePublished: "2026-12-15",
+  },
+  {
     lang: "en",
     path: "/blog/why-a-song-can-beat-a-sticker/",
     title:
@@ -353,6 +422,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "Por qué una canción puede motivar más que una calcomanía: lo que dice la ciencia del cerebro",
     description:
       "La música activa el sistema de recompensa del cerebro, incluso antes de que llegue la mejor parte. Qué dice la investigación, cómo los terapeutas descubren el verdadero favorito de un niño y un juego de “cata de canciones” para casa.",
+    datePublished: "2026-12-13",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/gaana-sticker-se-behtar-inaam/",
+    title:
+      "गाना स्टिकर से बेहतर इनाम क्यों हो सकता है: संगीत और दिमाग़ का विज्ञान",
+    description:
+      "पसंदीदा गाना दिमाग़ के इनाम वाले सिस्टम को जगाता है, अच्छा हिस्सा आने से पहले ही। रिसर्च और घर पर “गाने का टेस्ट” खेल। bacchon ko inaam kya de",
     datePublished: "2026-12-13",
   },
   {
@@ -374,6 +452,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-12-02",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/pehle-kaam-phir-zaydio/",
+    title:
+      "पहले काम, फिर Zaydio: “दादी के नियम” के पीछे का 60 साल पुराना विज्ञान",
+    description:
+      "“पहले यह, फिर तुम्हारा पसंदीदा गाना” ज़िद्दी बच्चों पर भी क्यों काम करता है: Premack principle आसान भाषा में। ziddi bacche se kaam kaise karwaye",
+    datePublished: "2026-12-02",
+  },
+  {
     lang: "en",
     path: "/blog/you-dont-have-to-sing-well/",
     title: "You Don't Have to Sing Well: Why Your Toddler Prefers Your Voice Anyway",
@@ -387,6 +474,15 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "¿Cantarle a mi bebé si canto mal? Por qué tu hijo prefiere tu voz de todos modos",
     description:
       "Los bebés no califican el tono. La investigación sobre por qué tu canto imperfecto y desafinado es exactamente lo que tu hijo quiere oír — y lo que las grabaciones no pueden reemplazar.",
+    datePublished: "2026-08-10",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/accha-gaana-zaroori-nahin/",
+    title:
+      "अच्छा गाना ज़रूरी नहीं। सच में।",
+    description:
+      "बच्चे सुर नहीं परखते। रिसर्च बताती है कि आपका बेसुरा गाना ही आपके toddler को सबसे प्यारा लगता है। bacche ke liye gaana gana zaroori hai kya",
     datePublished: "2026-08-10",
   },
   {
@@ -406,6 +502,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-08-04",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/toddler-screen-time-imandar-jawab/",
+    title:
+      "Toddlers का screen time: बच्चों के videos बनाने वालों का ईमानदार जवाब",
+    description:
+      "हम toddlers के लिए music videos बनाते हैं। screen time पर रिसर्च क्या कहती है, और कब हमारे videos न चलाएं। bacchon ka screen time kitna hona chahiye",
+    datePublished: "2026-08-04",
+  },
+  {
     lang: "en",
     path: "/blog/why-toddlers-want-the-same-song-on-repeat/",
     title: "Why Toddlers Want the Same Song on Repeat (It's Not Torture, It's Learning)",
@@ -419,6 +524,15 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Por qué mi hijo quiere la misma canción una y otra vez (no es tortura: es aprendizaje)",
     description:
       "La reproducción número 40 hace más por el cerebro de tu hijo que la primera. La ciencia de por qué los niños piden repetición — y por qué (casi siempre) conviene ceder.",
+    datePublished: "2026-07-29",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/",
+    title:
+      "आपका toddler एक ही गाना बार-बार, बार-बार क्यों सुनना चाहता है",
+    description:
+      "40वीं बार गाना सुनना बच्चे के दिमाग़ के लिए पहली बार से ज़्यादा काम का है। दोहराव का विज्ञान। baccha ek hi gaana baar baar kyon sunta hai",
     datePublished: "2026-07-29",
   },
   {
@@ -438,6 +552,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-26",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/gaanon-se-doosri-bhasha-sikhana/",
+    title:
+      "गाने दूसरी भाषा का सबसे आसान दरवाज़ा हैं — पर उसमें सच में कदम कैसे रखें",
+    description:
+      "गाने toddler के लिए दूसरी भाषा का सबसे आसान रास्ता हैं, पर तभी जब आप भी साथ गाएं। रिसर्च ईमानदारी से समझी गई। bacche ko english kaise sikhaye",
+    datePublished: "2026-07-26",
+  },
+  {
     lang: "en",
     path: "/blog/do-animal-sounds-count-as-words/",
     title: "Do Animal Sounds Count as Words? Yes, and Here's Why That's Great News",
@@ -451,6 +574,15 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "¿Los sonidos de animales cuentan como palabras? Sí, y por qué es una gran noticia",
     description:
       'Los terapeutas del habla cuentan "muu" y "guau" como palabras reales. La ciencia detrás de por qué los sonidos de animales llegan primero — y cómo las canciones de la granja ayudan a hablar.',
+    datePublished: "2026-07-21",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/janwaron-ki-awaaz-pehle-shabd/",
+    title:
+      "क्या जानवरों की आवाज़ भी शब्द मानी जाती है? हाँ, और ये बहुत अच्छी ख़बर है",
+    description:
+      "Speech therapists \"मू\" और \"भौं-भौं\" को असली शब्द गिनते हैं। जानिए जानवरों की आवाज़ पहले क्यों आती है। baccha kab bolna shuru karta hai",
     datePublished: "2026-07-21",
   },
   {
@@ -470,6 +602,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-20",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/bacche-abcd-kaise-seekhte-hain/",
+    title:
+      "Alphabet गाने: बच्चे असल में ABCD कैसे सीखते हैं",
+    description:
+      "सिर्फ़ ABC गाने से अक्षर नहीं आते — पर गाना और ये 6 आसान तरीक़े मिलकर सिखा देते हैं। रिसर्च पर आधारित। bacche ko abcd kaise sikhaye",
+    datePublished: "2026-07-20",
+  },
+  {
     lang: "en",
     path: "/blog/bedtime-songs-for-toddlers/",
     title: "Bedtime Songs for Toddlers: Build a Musical Wind-Down That Works",
@@ -486,6 +627,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-20",
   },
   {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ko-sulane-ke-gaane/",
+    title:
+      "बच्चों को सुलाने के गाने: सोने से पहले की ऐसी musical routine जो सच में काम करे",
+    description:
+      "सोने के वक़्त रोज़ की जंग? लोरी और शांत गानों से toddler की bedtime routine बनाइए, sleep रिसर्च के साथ। bacche ko jaldi kaise sulaye",
+    datePublished: "2026-07-20",
+  },
+  {
     lang: "en",
     path: "/blog/songs-to-teach-toddlers-colors/",
     title: "Songs to Teach Toddlers Colors: 7 Ways That Actually Work",
@@ -499,6 +649,15 @@ export const BLOG_POSTS: BlogPost[] = [
     title: "Canciones de Colores para Niños: 7 Formas que Sí Funcionan",
     description:
       "¿Quieres enseñarle los colores a tu peque? Aquí van 7 actividades sencillas con canciones que puedes hacer hoy — sin imprimibles y sin preparación.",
+    datePublished: "2026-07-19",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/",
+    title:
+      "बच्चों को रंग सिखाने वाले गाने: 7 तरीक़े जो सच में काम करते हैं",
+    description:
+      "Toddler को रंग सिखाने की कोशिश? गानों वाली 7 आसान activities जो आप आज ही कर सकते हैं — न printables, न तैयारी। bacchon ko rang kaise sikhaye",
     datePublished: "2026-07-19",
   },
 ];

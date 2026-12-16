@@ -68,6 +68,295 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/": {
+    altPath: "/blog/songs-to-teach-toddlers-colors/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "7 ways to teach toddlers colors with songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-de-colores-para-ninos/",
+        lead: "También en español",
+        anchor: "Canciones de colores para niños",
+      },
+    ],
+    keywords:
+      "बच्चों को रंग सिखाना, bacchon ko rang kaise sikhaye, colours song for kids, songs to teach toddlers colors, rang pehchanna, toddler color activities",
+    about: ["Language acquisition", "Teaching colors"],
+  },
+  "/hi/blog/bacchon-ko-sulane-ke-gaane/": {
+    altPath: "/blog/bedtime-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Build a musical bedtime wind-down that works",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-dormir-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para dormir niños",
+      },
+    ],
+    keywords:
+      "बच्चों को सुलाने के गाने, लोरी, bacche ko jaldi kaise sulaye, lori for baby, toddler bedtime routine, bedtime songs for toddlers, lullabies",
+    about: ["Sleep", "Bedtime routines"],
+  },
+  "/hi/blog/bacche-abcd-kaise-seekhte-hain/": {
+    altPath: "/blog/alphabet-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "How toddlers really learn their ABCs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-del-abecedario-para-ninos/",
+        lead: "También en español",
+        anchor: "Canciones del abecedario para niños",
+      },
+    ],
+    keywords:
+      "बच्चों को ABCD सिखाना, bacche ko abcd kaise sikhaye, ABC song for kids, alphabet songs for toddlers, abcd gaana, playschool se pehle alphabet",
+    about: ["Alphabet", "Early literacy"],
+  },
+  "/hi/blog/janwaron-ki-awaaz-pehle-shabd/": {
+    altPath: "/blog/do-animal-sounds-count-as-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Do animal sounds count as words?",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/los-sonidos-de-animales-cuentan-como-palabras/",
+        lead: "También en español",
+        anchor: "Los sonidos de animales cuentan como palabras",
+      },
+    ],
+    keywords:
+      "जानवरों की आवाज़ बच्चों के लिए, baccha kab bolna shuru karta hai, bacche ke pehle shabd, toddler first words, animal sounds for kids, farm animal songs",
+    about: ["Language acquisition", "Vocabulary development"],
+  },
+  "/hi/blog/gaanon-se-doosri-bhasha-sikhana/": {
+    altPath: "/blog/teaching-toddlers-second-language-songs/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Teaching your toddler a second language with songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/ensenar-ingles-a-ninos-con-canciones/",
+        lead: "También en español",
+        anchor: "Enseñar inglés a niños con canciones",
+      },
+    ],
+    keywords:
+      "बच्चे को दूसरी भाषा सिखाना, bacche ko english kaise sikhaye, gaano se bhasha sikhana, toddler second language songs, bilingual baccha, English rhymes for kids",
+    about: ["Second-language acquisition", "Bilingualism"],
+  },
+  "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/": {
+    altPath: "/blog/why-toddlers-want-the-same-song-on-repeat/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why toddlers want the same song on repeat",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-mi-hijo-quiere-la-misma-cancion/",
+        lead: "También en español",
+        anchor: "Por qué mi hijo quiere la misma canción una y otra vez",
+      },
+    ],
+    keywords:
+      "बच्चा एक ही गाना बार-बार, baccha ek hi gaana baar baar kyon sunta hai, toddler repetition, same song on repeat, बच्चों में दोहराव, bacche shabd kaise seekhte hain, toddler word learning",
+    about: ["Language acquisition", "Repetition"],
+  },
+  "/hi/blog/toddler-screen-time-imandar-jawab/": {
+    altPath: "/blog/toddler-screen-time-honest-take/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "An honest screen time take for toddler parents",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/es-malo-youtube-para-ninos-pequenos/",
+        lead: "También en español",
+        anchor: "¿Es malo YouTube para niños pequeños?",
+      },
+    ],
+    keywords:
+      "toddler screen time, बच्चों का screen time, bacchon ka screen time kitna hona chahiye, kya YouTube bacchon ke liye bura hai, co-viewing, video deficit, बच्चे और मोबाइल",
+    about: ["Screen time", "Child development"],
+  },
+  "/hi/blog/accha-gaana-zaroori-nahin/": {
+    altPath: "/blog/you-dont-have-to-sing-well/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why your toddler prefers your voice anyway",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantarle-a-mi-bebe-si-canto-mal/",
+        lead: "También en español",
+        anchor: "¿Cantarle a mi bebé si canto mal?",
+      },
+    ],
+    keywords:
+      "बच्चे के लिए गाना, बेसुरा गाना, bacche ko gaana sunana, baby ke liye lori, singing to baby, parent singing voice, माँ की आवाज़ और बच्चा",
+    about: ["Infant-directed singing", "Parent-child interaction"],
+  },
+  "/hi/blog/pehle-kaam-phir-zaydio/": {
+    altPath: "/blog/first-work-then-zaydio-premack-principle/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "First Work, Then Zaydio",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/primero-la-tarea-luego-zaydio/",
+        lead: "También en español",
+        anchor: "Primero la tarea, luego Zaydio",
+      },
+    ],
+    keywords:
+      "पहले काम फिर इनाम, ziddi bacche se kaam kaise karwaye, Premack principle, Grandma's Rule, बच्चों को इनाम, first then board, bacchon ka behaviour",
+    about: ["Premack principle", "Positive reinforcement"],
+  },
+  "/hi/blog/gaana-sticker-se-behtar-inaam/": {
+    altPath: "/blog/why-a-song-can-beat-a-sticker/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why a Song Can Beat a Sticker",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/",
+        lead: "También en español",
+        anchor: "Por qué una canción motiva más",
+      },
+    ],
+    keywords:
+      "बच्चों को इनाम, bacchon ko inaam kya de, music and dopamine, संगीत और दिमाग़, preference assessment, sticker chart alternative, ziddi bacche ko motivate kaise kare",
+    about: ["Music and dopamine", "Preference assessment"],
+  },
+  "/hi/blog/inaam-se-routine-tak/": {
+    altPath: "/blog/from-reward-to-routine-songs-for-hard-things/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "From Reward to Routine",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
+        lead: "También en español",
+        anchor: "De premio a rutina",
+      },
+    ],
+    keywords:
+      "बच्चों की routine, गाने से routine, bacche ki routine kaise banaye, bacche ko kaam kaise karwaye, task songs for kids, toddler routine songs, बच्चे को आत्मनिर्भर बनाना",
+    about: ["Music therapy", "Daily routines"],
+  },
+  "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/": {
+    altPath: "/blog/holiday-survival-guide-songs-for-little-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Holiday Survival Guide",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/guia-de-fiestas-con-ninos-pequenos-canciones/",
+        lead: "También en español",
+        anchor: "Guía de fiestas con niños pequeños",
+      },
+    ],
+    keywords:
+      "छुट्टियों में बच्चों के गाने, chhuttiyon mein bacchon ke gaane, toddler ke saath travel, बच्चों का meltdown, holiday songs for toddlers, शादी और त्योहार में बच्चे, kids songs India",
+    about: ["Music and child development", "Family holidays"],
+  },
+  "/hi/blog/safar-mein-bacchon-ke-gaane/": {
+    altPath: "/blog/holiday-road-trip-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Road-Trip and Flight Sing-Alongs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para viajes en auto y avión",
+      },
+    ],
+    keywords:
+      "सफ़र में बच्चों के गाने, safar mein bacchon ke gaane, toddler ke saath travel, car mein bacchon ke games, road trip songs for kids, फ़्लाइट में बच्चे को शांत कैसे रखें, travel songs for toddlers",
+    about: ["Travel with children", "Music and emotion regulation"],
+  },
+  "/hi/blog/chhuttiyon-mein-sone-ki-routine/": {
+    altPath: "/blog/holiday-bedtime-routine-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Calm Holiday Bedtimes",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/rutina-de-dormir-en-las-fiestas/",
+        lead: "También en español",
+        anchor: "La hora de dormir en las fiestas",
+      },
+    ],
+    keywords:
+      "बच्चे की सोने की routine, bacche ko kaise sulaye, chhuttiyon mein sone ki routine, लोरी, toddler bedtime routine, bedtime songs for toddlers, सफ़र में बच्चे की नींद",
+    about: ["Bedtime routines", "Lullabies"],
+  },
+  "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/": {
+    altPath: "/blog/toddler-holiday-meltdowns-music-transitions/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Music for Holiday Meltdowns",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/",
+        lead: "También en español",
+        anchor: "Música para evitar berrinches",
+      },
+    ],
+    keywords:
+      "बच्चे की ज़िद, bacche ki zid kaise shant kare, toddler meltdown, बच्चा रोना बंद नहीं करता, tantrum songs for toddlers, शादी और त्योहार में बच्चे का meltdown, calming songs for kids",
+    about: ["Toddler transitions", "Music and emotion regulation"],
+  },
+  "/hi/blog/bina-screen-music-games/": {
+    altPath: "/blog/screen-free-holiday-music-games/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Screen-Free Holiday Music Games",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/juegos-musicales-sin-pantallas-para-las-fiestas/",
+        lead: "También en español",
+        anchor: "Juegos musicales sin pantallas",
+      },
+    ],
+    keywords:
+      "बिना स्क्रीन के खेल, bacchon ke liye music games, bina screen bacchon ke khel, फ़्रीज़ डांस, screen-free games for kids, छुट्टियों में बच्चों के खेल, family games India",
+    about: ["Music games", "Family activities"],
+  },
+  "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/": {
+    altPath: "/blog/singing-with-grandparents/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing with Grandparents",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantar-con-los-abuelos/",
+        lead: "También en español",
+        anchor: "Cantar con los abuelos",
+      },
+    ],
+    keywords:
+      "दादा-दादी के साथ गाना, nana nani ke gaane, dada dadi ke saath bacchon ke gaane, बच्चों के लिए लोरी, singing with grandparents, grandparents and grandkids music, पीढ़ियों को जोड़ने वाला संगीत",
+    about: ["Intergenerational relationships", "Music and social bonding"],
+  },
   "/blog/transition-songs-for-toddlers/": {
     altPath: "/es/blog/canciones-para-transiciones-ninos/",
     switchCopy: {
@@ -380,6 +669,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Cantar con los abuelos",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दादा-दादी के साथ गाना",
+      },
+    ],
     keywords:
       "singing with grandparents, grandparents and grandchildren activities, intergenerational music, family songs, music and bonding, grandparent songs",
     about: ["Intergenerational relationships", "Music and social bonding"],
@@ -390,6 +686,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Singing with Grandparents",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दादा-दादी के साथ गाना",
+      },
+    ],
     keywords:
       "cantar con los abuelos, actividades con abuelos y nietos, música entre generaciones, canciones de familia, música y vínculo, canciones de los abuelos",
     about: ["Intergenerational relationships", "Music and social bonding"],
@@ -400,6 +703,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Juegos musicales sin pantallas",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bina-screen-music-games/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बिना स्क्रीन वाले music games",
+      },
+    ],
     keywords:
       "screen-free activities for toddlers, music games for kids, freeze dance, family holiday games, name that tune, homemade instruments",
     about: ["Music games", "Family activities"],
@@ -410,6 +720,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Screen-Free Holiday Music Games",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bina-screen-music-games/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बिना स्क्रीन वाले music games",
+      },
+    ],
     keywords:
       "actividades sin pantallas para niños, juegos musicales para niños, baile congelado, juegos en familia, adivina la canción, instrumentos caseros",
     about: ["Music games", "Family activities"],
@@ -420,6 +737,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Música para evitar berrinches",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे की ज़िद और meltdown",
+      },
+    ],
     keywords:
       "toddler meltdowns, overstimulated toddler, holiday tantrums, transition songs, calming songs for toddlers, toddler transitions",
     about: ["Toddler transitions", "Music and emotion regulation"],
@@ -430,6 +754,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Music for Holiday Meltdowns",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे की ज़िद और meltdown",
+      },
+    ],
     keywords:
       "berrinches en niños pequeños, niño sobreestimulado, berrinches en las fiestas, canciones para transiciones, canciones para calmar niños, transiciones infantiles",
     about: ["Toddler transitions", "Music and emotion regulation"],
@@ -440,6 +771,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "La hora de dormir en las fiestas",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/chhuttiyon-mein-sone-ki-routine/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में सोने की routine",
+      },
+    ],
     keywords:
       "holiday bedtime routine, toddler sleep while traveling, bedtime songs, lullabies for toddlers, toddler bedtime routine, sleep away from home",
     about: ["Bedtime routines", "Lullabies"],
@@ -450,6 +788,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Calm Holiday Bedtimes",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/chhuttiyon-mein-sone-ki-routine/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में सोने की routine",
+      },
+    ],
     keywords:
       "rutina para dormir en las fiestas, sueño infantil en viajes, canciones de cuna, rutina de sueño para niños, dormir fuera de casa, canciones para dormir",
     about: ["Bedtime routines", "Lullabies"],
@@ -460,6 +805,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Canciones para viajes en auto y avión",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/safar-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सफ़र में बच्चों के गाने",
+      },
+    ],
     keywords:
       "road trip songs for toddlers, flying with a toddler, car seat songs, travel games for kids, holiday travel with kids, sing-along songs",
     about: ["Travel with children", "Music and emotion regulation"],
@@ -470,6 +822,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Road-Trip and Flight Sing-Alongs",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/safar-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सफ़र में बच्चों के गाने",
+      },
+    ],
     keywords:
       "canciones para viajar con niños, viajar en avión con un niño pequeño, juegos para el auto, canciones para la sillita, viajes en familia, canciones para cantar juntos",
     about: ["Travel with children", "Music and emotion regulation"],
@@ -480,6 +839,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Guía de fiestas con niños pequeños",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में बच्चों के गाने",
+      },
+    ],
     keywords:
       "holiday tips for toddlers, holidays with little kids, songs for toddlers, toddler routines, family music, holiday survival guide",
     about: ["Music and child development", "Family holidays"],
@@ -490,6 +856,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Holiday Survival Guide",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में बच्चों के गाने",
+      },
+    ],
     keywords:
       "fiestas con niños pequeños, consejos para las fiestas, canciones para niños, rutinas infantiles, música en familia, Navidad con niños",
     about: ["Music and child development", "Family holidays"],
@@ -500,6 +873,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "De premio a rutina",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/inaam-se-routine-tak/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "इनाम से routine तक",
+      },
+    ],
     keywords:
       "songs for routines, task songs, Kern Wolery Aldridge, morning routine songs, independence, fading prompts, ABA for parents",
     about: ["Music therapy", "Daily routines"],
@@ -510,6 +890,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "From Reward to Routine",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/inaam-se-routine-tak/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "इनाम से routine तक",
+      },
+    ],
     keywords:
       "canciones para rutinas, canciones para tareas, Kern Wolery Aldridge, rutina de la mañana, independencia infantil, desvanecer la ayuda, ABA para familias",
     about: ["Music therapy", "Daily routines"],
@@ -520,6 +907,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Por qué una canción motiva más",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaana-sticker-se-behtar-inaam/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना स्टिकर से बेहतर इनाम",
+      },
+    ],
     keywords:
       "music as reward, dopamine and music, Salimpoor, preference assessment, ABA for parents, song taste test, toddler motivation",
     about: ["Music and dopamine", "Preference assessment"],
@@ -530,6 +924,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Why a Song Can Beat a Sticker",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaana-sticker-se-behtar-inaam/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना स्टिकर से बेहतर इनाम",
+      },
+    ],
     keywords:
       "música como premio, dopamina y música, Salimpoor, evaluación de preferencias, ABA para familias, cata de canciones, motivación infantil",
     about: ["Music and dopamine", "Preference assessment"],
@@ -540,6 +941,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Primero la tarea, luego Zaydio",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/pehle-kaam-phir-zaydio/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "पहले काम, फिर Zaydio",
+      },
+    ],
     keywords:
       "Premack principle, Grandma's Rule, first then board, ABA for parents, toddler motivation, music as reward, behavior reinforcement",
     about: ["Premack principle", "Positive reinforcement"],
@@ -550,6 +958,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "First Work, Then Zaydio",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/pehle-kaam-phir-zaydio/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "पहले काम, फिर Zaydio",
+      },
+    ],
     keywords:
       "principio de Premack, regla de la abuela, tarjeta primero luego, ABA para familias, motivación infantil, música como premio, refuerzo positivo",
     about: ["Premack principle", "Positive reinforcement"],
@@ -560,6 +975,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "¿Cantarle a mi bebé si canto mal?",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/accha-gaana-zaroori-nahin/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "अच्छा गाना ज़रूरी नहीं",
+      },
+    ],
     keywords:
       "singing to your baby, infant-directed singing, parent voice preference, singing off key, bonding through music, toddler music development",
     about: ["Infant-directed singing", "Parent-child interaction"],
@@ -570,6 +992,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Why your toddler prefers your voice anyway",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/accha-gaana-zaroori-nahin/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "अच्छा गाना ज़रूरी नहीं",
+      },
+    ],
     keywords:
       "cantarle al bebé, cantar desafinado, voz de mamá y papá, canto dirigido a bebés, vínculo con la música, desarrollo musical infantil",
     about: ["Infant-directed singing", "Parent-child interaction"],
@@ -580,6 +1009,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "¿Es malo YouTube para niños pequeños?",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/toddler-screen-time-imandar-jawab/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Screen time का ईमानदार जवाब",
+      },
+    ],
     keywords:
       "toddler screen time, screen time guidelines, kids YouTube, co-viewing with toddlers, video deficit effect, toddler media habits",
     about: ["Screen time", "Child development"],
@@ -590,6 +1026,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "An honest screen time take for toddler parents",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/toddler-screen-time-imandar-jawab/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Screen time का ईमानदार जवाब",
+      },
+    ],
     keywords:
       "tiempo de pantalla, YouTube para niños, pantallas en la primera infancia, ver videos en familia, recomendaciones de pantallas, niños pequeños y videos",
     about: ["Screen time", "Child development"],
@@ -600,6 +1043,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Por qué mi hijo quiere la misma canción una y otra vez",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "एक ही गाना बार-बार क्यों",
+      },
+    ],
     keywords:
       "toddler repetition, same song on repeat, repeated listening, word learning, memory consolidation, early language development",
     about: ["Language acquisition", "Repetition"],
@@ -610,6 +1060,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Why toddlers want the same song on repeat",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "एक ही गाना बार-बार क्यों",
+      },
+    ],
     keywords:
       "repetición en niños, escuchar la misma canción, aprendizaje de palabras, memoria infantil, música para niños, desarrollo del lenguaje",
     about: ["Language acquisition", "Repetition"],
@@ -620,6 +1077,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Enseñar inglés a niños con canciones",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaanon-se-doosri-bhasha-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गानों से दूसरी भाषा सिखाना",
+      },
+    ],
     keywords:
       "second language for toddlers, bilingual toddlers, songs for language learning, early language exposure, live interaction learning, Spanish songs for kids",
     about: ["Second-language acquisition", "Bilingualism"],
@@ -630,6 +1094,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Teaching your toddler a second language with songs",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaanon-se-doosri-bhasha-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गानों से दूसरी भाषा सिखाना",
+      },
+    ],
     keywords:
       "enseñar inglés a niños, canciones en inglés, bilingüismo temprano, exposición temprana al idioma, aprender inglés cantando, primera infancia",
     about: ["Second-language acquisition", "Bilingualism"],
@@ -640,6 +1111,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Los sonidos de animales cuentan como palabras",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/janwaron-ki-awaaz-pehle-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "जानवरों की आवाज़ और पहले शब्द",
+      },
+    ],
     keywords:
       "toddler language development, animal sounds, first words, onomatopoeia, speech milestones, farm songs for toddlers",
     about: ["Language acquisition", "Vocabulary development"],
@@ -650,6 +1128,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Do animal sounds count as words?",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/janwaron-ki-awaaz-pehle-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "जानवरों की आवाज़ और पहले शब्द",
+      },
+    ],
     keywords:
       "desarrollo del lenguaje infantil, sonidos de animales, primeras palabras, onomatopeyas, hitos del habla, canciones de la granja",
     about: ["Language acquisition", "Vocabulary development"],
@@ -660,6 +1145,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Canciones del abecedario para niños",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-abcd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे ABCD कैसे सीखते हैं",
+      },
+    ],
     keywords:
       "alphabet songs for toddlers, ABC song, letter recognition, early literacy, phonological awareness, teaching toddlers letters",
     about: ["Alphabet", "Early literacy"],
@@ -670,6 +1162,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "How toddlers really learn their ABCs",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-abcd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे ABCD कैसे सीखते हैं",
+      },
+    ],
     keywords:
       "canciones del abecedario, canción del ABC, reconocer letras, lectoescritura temprana, conciencia fonológica, enseñar letras a niños",
     about: ["Alphabet", "Early literacy"],
@@ -680,6 +1179,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Canciones para dormir niños",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-sulane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को सुलाने के गाने",
+      },
+    ],
     keywords:
       "bedtime songs for toddlers, lullabies, toddler sleep routine, wind-down routine, calming music for kids, bedtime resistance",
     about: ["Sleep", "Bedtime routines"],
@@ -690,6 +1196,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "Build a musical bedtime wind-down that works",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-sulane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को सुलाने के गाने",
+      },
+    ],
     keywords:
       "canciones para dormir niños, nanas para bebés, rutina de sueño infantil, música tranquila para dormir, canciones de cuna, hora de dormir sin batallas",
     about: ["Sleep", "Bedtime routines"],
@@ -700,6 +1213,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "También en español",
       anchor: "Canciones de colores para niños",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को रंग सिखाने वाले गाने",
+      },
+    ],
     keywords:
       "songs to teach colors, color recognition, toddler learning activities, color songs for kids, learning through play, music and early learning",
     about: ["Language acquisition", "Teaching colors"],
@@ -710,6 +1230,13 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       lead: "Also in English",
       anchor: "7 ways to teach toddlers colors with songs",
     },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को रंग सिखाने वाले गाने",
+      },
+    ],
     keywords:
       "canciones de colores, enseñar colores a niños, reconocer colores, actividades para niños pequeños, aprender jugando, música y aprendizaje temprano",
     about: ["Language acquisition", "Teaching colors"],
