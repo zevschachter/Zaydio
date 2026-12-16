@@ -14,9 +14,9 @@
 import { BLOG_POSTS, type BlogLang, type BlogPost } from "./blog_posts.ts";
 
 /** Bumped whenever blog.css changes, so cached CSS can't hide a restyle. */
-export const BLOG_CSS_VERSION = "15";
+export const BLOG_CSS_VERSION = "16";
 /** Bumped whenever blog/helpful.js changes. */
-export const HELPFUL_JS_VERSION = "6";
+export const HELPFUL_JS_VERSION = "7";
 /** Bumped whenever blog/lang-pill.js changes. */
 export const LANG_PILL_JS_VERSION = "1";
 
@@ -25,7 +25,7 @@ export const LANG_PILL_JS_VERSION = "1";
  * load blog.css, so the sync script keeps their cache-bust versions current
  * along with the posts'.
  */
-export const BLOG_INDEX_PAGES = ["/blog/", "/es/blog/", "/hi/blog/"];
+export const BLOG_INDEX_PAGES = ["/blog/", "/es/blog/", "/hi/blog/", "/he/blog/"];
 
 /**
  * Marker comments delimiting the generated region inside each post.
@@ -68,6 +68,512 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/he/blog/shirim-lashigra-hayomit/": {
+    altPath: "/blog/songs-for-everyday-routines/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Songs for Everyday Routines",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-las-rutinas-diarias/",
+        lead: "También en español",
+        anchor: "Canciones para las rutinas diarias",
+      },
+      {
+        path: "/hi/blog/bacchon-ki-routine-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "रोज़ की routine के गाने",
+      },
+    ],
+    keywords:
+      "שירים לשגרה, שגרה לפעוטות, שירי ילדים, שגרת בוקר לילדים, שיר סידור, מעברים אצל פעוטות, התקפי זעם פעוטות",
+    about: ["Daily routines", "Music and child development"],
+  },
+  "/he/blog/shirei-boker-lepeutim/": {
+    altPath: "/blog/morning-routine-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Morning Routine Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-las-mananas-con-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para las mañanas",
+      },
+      {
+        path: "/hi/blog/subah-ki-routine-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सुबह की routine के गाने",
+      },
+    ],
+    keywords:
+      "שגרת בוקר לילדים, שירי בוקר, בוקר עם פעוטות, להלביש פעוט, יציאה לגן בבוקר, שירים לשגרה, שירי ילדים",
+    about: ["Morning routines", "Daily routines"],
+  },
+  "/he/blog/shirim-learuchot/": {
+    altPath: "/blog/mealtime-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Mealtime Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-la-hora-de-comer/",
+        lead: "También en español",
+        anchor: "Canciones para la hora de comer",
+      },
+      {
+        path: "/hi/blog/khana-khilane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खाना खिलाने के गाने",
+      },
+    ],
+    keywords:
+      "שירים לארוחות, פעוטות לא אוכלים, ארוחה רגועה עם ילדים, שירי ילדים, ילד בררן באוכל, שגרת ארוחות",
+    about: ["Family meals", "Daily routines"],
+  },
+  "/he/blog/shirei-ambatya-vetsichtzua/": {
+    altPath: "/blog/bath-time-and-tooth-brushing-songs/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Bath and Brushing Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-el-bano-y-lavarse-los-dientes/",
+        lead: "También en español",
+        anchor: "Canciones para el baño y los dientes",
+      },
+      {
+        path: "/hi/blog/nahane-aur-brush-karne-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नहाने और ब्रश करने के गाने",
+      },
+    ],
+    keywords:
+      "שירים לצחצוח שיניים, שירי אמבטיה, חפיפת ראש לילדים, ילד לא מוכן לצחצח שיניים, שירי ילדים, שגרת ערב לפעוטות",
+    about: ["Bath time", "Tooth brushing"],
+  },
+  "/he/blog/shir-lesidur-tzaatzuim/": {
+    altPath: "/blog/clean-up-songs-for-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Clean-Up Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-recoger-juguetes/",
+        lead: "También en español",
+        anchor: "Canciones para recoger juguetes",
+      },
+      {
+        path: "/hi/blog/khilone-samethne-ka-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "खिलौने समेटने का गाना",
+      },
+    ],
+    keywords:
+      "שיר סידור, שיר לסידור צעצועים, ילד לא מסדר צעצועים, שירי גן, שירי ילדים, שגרה לפעוטות",
+    about: ["Clean-up routines", "Music and social bonding"],
+  },
+  "/he/blog/shirei-maavarim-lepeutim/": {
+    altPath: "/blog/transition-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Transition Songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-transiciones-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para las transiciones",
+      },
+      {
+        path: "/hi/blog/bacchon-ke-transition-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों के transition गाने",
+      },
+    ],
+    keywords:
+      "שירי מעבר, ילד לא רוצה לעזוב את הגינה, לכבות מסך לפעוט, כיסא בטיחות בכי, שירי ילדים, שגרה לפעוטות, מעברים בגן",
+    about: ["Toddler transitions", "Daily routines"],
+  },
+  "/he/blog/lashir-im-saba-vesavta/": {
+    altPath: "/blog/singing-with-grandparents/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing with Grandparents",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantar-con-los-abuelos/",
+        lead: "También en español",
+        anchor: "Cantar con los abuelos",
+      },
+      {
+        path: "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दादा-दादी के साथ गाना",
+      },
+    ],
+    keywords:
+      "שירים עם סבא וסבתא, שירי ילדים, שירי ערש, נכדים וסבים, מוזיקה לפעוטות, פעילות לחגים עם ילדים, שירים בין דורות",
+    about: ["Intergenerational relationships", "Music and social bonding"],
+  },
+  "/he/blog/mischakei-musika-bli-masach/": {
+    altPath: "/blog/screen-free-holiday-music-games/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Screen-Free Holiday Music Games",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/juegos-musicales-sin-pantallas-para-las-fiestas/",
+        lead: "También en español",
+        anchor: "Juegos musicales sin pantallas",
+      },
+      {
+        path: "/hi/blog/bina-screen-music-games/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बिना स्क्रीन वाले music games",
+      },
+    ],
+    keywords:
+      "משחקים לחגים עם ילדים, פעילות בלי מסכים, משחקי מוזיקה לילדים, ריקוד הקפאה, פעילות משפחתית בחופש, שירי ילדים",
+    about: ["Music games", "Family activities"],
+  },
+  "/he/blog/mashberim-bachagim-musika/": {
+    altPath: "/blog/toddler-holiday-meltdowns-music-transitions/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Music for Holiday Meltdowns",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/",
+        lead: "También en español",
+        anchor: "Música para evitar berrinches",
+      },
+      {
+        path: "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे की ज़िद और meltdown",
+      },
+    ],
+    keywords:
+      "התפרצויות זעם פעוטות, פעוט מוצף, הצפה חושית ילדים, איך להרגיע פעוט, מעברים לפעוטות, שירי ילדים מרגיעים",
+    about: ["Toddler transitions", "Music and emotion regulation"],
+  },
+  "/he/blog/shina-regua-bachagim/": {
+    altPath: "/blog/holiday-bedtime-routine-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Calm Holiday Bedtimes",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/rutina-de-dormir-en-las-fiestas/",
+        lead: "También en español",
+        anchor: "La hora de dormir en las fiestas",
+      },
+      {
+        path: "/hi/blog/chhuttiyon-mein-sone-ki-routine/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में सोने की routine",
+      },
+    ],
+    keywords:
+      "טקס שינה לפעוטות, שינה בחגים, שירי ערש, פעוט לא נרדם, שגרת שינה, שירי ערש לתינוקות",
+    about: ["Bedtime routines", "Lullabies"],
+  },
+  "/he/blog/shirim-lenesiot-im-peutim/": {
+    altPath: "/blog/holiday-road-trip-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Road-Trip and Flight Sing-Alongs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para viajes en auto y avión",
+      },
+      {
+        path: "/hi/blog/safar-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "सफ़र में बच्चों के गाने",
+      },
+    ],
+    keywords:
+      "שירים לנסיעה, נסיעה עם פעוטות, טיסה עם פעוט, שירי ילדים לאוטו, משחקים לנסיעה ארוכה, שירי ילדים",
+    about: ["Travel with children", "Music and emotion regulation"],
+  },
+  "/he/blog/hagim-im-yeladim-ktanim/": {
+    altPath: "/blog/holiday-survival-guide-songs-for-little-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Holiday Survival Guide",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/guia-de-fiestas-con-ninos-pequenos-canciones/",
+        lead: "También en español",
+        anchor: "Guía de fiestas con niños pequeños",
+      },
+      {
+        path: "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छुट्टियों में बच्चों के गाने",
+      },
+    ],
+    keywords:
+      "חגים עם ילדים קטנים, שירי ילדים, פעוטות בחגים, שירים לילדי גן, שירה לתינוקות, חופשה עם פעוטות",
+    about: ["Music and child development", "Family holidays"],
+  },
+  "/he/blog/mepras-lishigra/": {
+    altPath: "/blog/from-reward-to-routine-songs-for-hard-things/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "From Reward to Routine",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
+        lead: "También en español",
+        anchor: "De premio a rutina",
+      },
+      {
+        path: "/hi/blog/inaam-se-routine-tak/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "इनाम से routine तक",
+      },
+    ],
+    keywords:
+      "שירים לשגרה, שגרת בוקר לילדים, עצמאות אצל פעוטות, חיזוק חיובי, מוזיקה ואוטיזם, ABA, שירי ילדים, שיר לנעילת נעליים",
+    about: ["Music therapy", "Daily routines"],
+  },
+  "/he/blog/shir-menatzeach-madbeka/": {
+    altPath: "/blog/why-a-song-can-beat-a-sticker/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why a Song Can Beat a Sticker",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-una-cancion-motiva-mas-que-una-calcomania/",
+        lead: "También en español",
+        anchor: "Por qué una canción motiva más",
+      },
+      {
+        path: "/hi/blog/gaana-sticker-se-behtar-inaam/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना स्टिकर से बेहतर इनाम",
+      },
+    ],
+    keywords:
+      "מוזיקה כפרס, חיזוק חיובי לילדים, דופמין ומוזיקה, טבלת מדבקות, הערכת העדפות ABA, פרסים לפעוטות, שירי ילדים",
+    about: ["Music and dopamine", "Preference assessment"],
+  },
+  "/he/blog/kodem-mesima-az-zaydio/": {
+    altPath: "/blog/first-work-then-zaydio-premack-principle/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "First Work, Then Zaydio",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/primero-la-tarea-luego-zaydio/",
+        lead: "También en español",
+        anchor: "Primero la tarea, luego Zaydio",
+      },
+      {
+        path: "/hi/blog/pehle-kaam-phir-zaydio/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "पहले काम, फिर Zaydio",
+      },
+    ],
+    keywords:
+      "עקרון פרימק, חוק סבתא, קודם ואחר כך, חיזוק חיובי לילדים, ילד עקשן, ABA, שיתוף פעולה של פעוטות, שירי ילדים",
+    about: ["Premack principle", "Positive reinforcement"],
+  },
+  "/he/blog/lo-tzarich-lashir-tov/": {
+    altPath: "/blog/you-dont-have-to-sing-well/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why your toddler prefers your voice anyway",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantarle-a-mi-bebe-si-canto-mal/",
+        lead: "También en español",
+        anchor: "¿Cantarle a mi bebé si canto mal?",
+      },
+      {
+        path: "/hi/blog/accha-gaana-zaroori-nahin/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "अच्छा गाना ज़रूरी नहीं",
+      },
+    ],
+    keywords:
+      "לשיר לתינוק, שירה לפעוטות, אני לא יודע לשיר, שירי ערש, קול ההורה, שירי ילדים, הרגעת תינוק",
+    about: ["Infant-directed singing", "Parent-child interaction"],
+  },
+  "/he/blog/zman-masach-lepeutim/": {
+    altPath: "/blog/toddler-screen-time-honest-take/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "An honest screen time take for toddler parents",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/es-malo-youtube-para-ninos-pequenos/",
+        lead: "También en español",
+        anchor: "¿Es malo YouTube para niños pequeños?",
+      },
+      {
+        path: "/hi/blog/toddler-screen-time-imandar-jawab/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Screen time का ईमानदार जवाब",
+      },
+    ],
+    keywords:
+      "זמן מסך לפעוטות, פעוטות ומסכים, יוטיוב לילדים, צפייה משותפת, סרטונים חינוכיים לפעוטות, שירי ילדים",
+    about: ["Screen time", "Child development"],
+  },
+  "/he/blog/oto-shir-shuv-veshuv/": {
+    altPath: "/blog/why-toddlers-want-the-same-song-on-repeat/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Why toddlers want the same song on repeat",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-mi-hijo-quiere-la-misma-cancion/",
+        lead: "También en español",
+        anchor: "Por qué mi hijo quiere la misma canción una y otra vez",
+      },
+      {
+        path: "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "एक ही गाना बार-बार क्यों",
+      },
+    ],
+    keywords:
+      "אותו שיר שוב ושוב, פעוטות וחזרתיות, שירי ילדים, למידת מילים בגיל הרך, עוד פעם, התפתחות שפה פעוטות",
+    about: ["Language acquisition", "Repetition"],
+  },
+  "/he/blog/safa-shniya-beshirim/": {
+    altPath: "/blog/teaching-toddlers-second-language-songs/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Teaching your toddler a second language with songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/ensenar-ingles-a-ninos-con-canciones/",
+        lead: "También en español",
+        anchor: "Enseñar inglés a niños con canciones",
+      },
+      {
+        path: "/hi/blog/gaanon-se-doosri-bhasha-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गानों से दूसरी भाषा सिखाना",
+      },
+    ],
+    keywords:
+      "שפה שנייה לפעוטות, אנגלית לפעוטות, שירים באנגלית לילדים, דו-לשוניות, לימוד אנגלית בגיל הרך, שירי ילדים",
+    about: ["Second-language acquisition", "Bilingualism"],
+  },
+  "/he/blog/kolot-shel-hayot-milim-rishonot/": {
+    altPath: "/blog/do-animal-sounds-count-as-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Do animal sounds count as words?",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/los-sonidos-de-animales-cuentan-como-palabras/",
+        lead: "También en español",
+        anchor: "Los sonidos de animales cuentan como palabras",
+      },
+      {
+        path: "/hi/blog/janwaron-ki-awaaz-pehle-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "जानवरों की आवाज़ और पहले शब्द",
+      },
+    ],
+    keywords:
+      "קולות של חיות, מילים ראשונות, התפתחות שפה פעוטות, כמה מילים צריך פעוט לומר, קלינאית תקשורת, שירי חיות לילדים, שירי ילדים",
+    about: ["Language acquisition", "Vocabulary development"],
+  },
+  "/he/blog/eich-peutim-lomdim-otiyot/": {
+    altPath: "/blog/alphabet-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "How toddlers really learn their ABCs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-del-abecedario-para-ninos/",
+        lead: "También en español",
+        anchor: "Canciones del abecedario para niños",
+      },
+      {
+        path: "/hi/blog/bacche-abcd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे ABCD कैसे सीखते हैं",
+      },
+    ],
+    keywords:
+      "שירי אותיות לילדים, לימוד אלף-בית לפעוטות, ABC לילדים, אנגלית לפעוטות, אוריינות בגיל הרך, שירי ילדים באנגלית",
+    about: ["Alphabet", "Early literacy"],
+  },
+  "/he/blog/shirei-eres-lifnei-hashena/": {
+    altPath: "/blog/bedtime-songs-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Build a musical bedtime wind-down that works",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-para-dormir-ninos/",
+        lead: "También en español",
+        anchor: "Canciones para dormir niños",
+      },
+      {
+        path: "/hi/blog/bacchon-ko-sulane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को सुलाने के गाने",
+      },
+    ],
+    keywords:
+      "שירי ערש, שירי ערש לפעוטות, שגרת שינה לפעוטות, השכבה של פעוטות, שירים לפני השינה, איך להרדים פעוט, שירי ילדים",
+    about: ["Sleep", "Bedtime routines"],
+  },
+  "/he/blog/shirim-lelimud-tzvaim/": {
+    altPath: "/blog/songs-to-teach-toddlers-colors/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "7 ways to teach toddlers colors with songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/canciones-de-colores-para-ninos/",
+        lead: "También en español",
+        anchor: "Canciones de colores para niños",
+      },
+      {
+        path: "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को रंग सिखाने वाले गाने",
+      },
+    ],
+    keywords:
+      "שירי צבעים, לימוד צבעים לפעוטות, שירי ילדים על צבעים, מתי פעוטות לומדים צבעים, פעילויות לפעוטות, שירי ילדים באנגלית, משחקים לגיל הרך",
+    about: ["Language acquisition", "Teaching colors"],
+  },
   "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/": {
     altPath: "/blog/songs-to-teach-toddlers-colors/",
     switchCopy: {
@@ -79,6 +585,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-de-colores-para-ninos/",
         lead: "También en español",
         anchor: "Canciones de colores para niños",
+      },
+      {
+        path: "/he/blog/shirim-lelimud-tzvaim/",
+        lead: "גם בעברית",
+        anchor: "שירים ללימוד צבעים",
       },
     ],
     keywords:
@@ -97,6 +608,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Canciones para dormir niños",
       },
+      {
+        path: "/he/blog/shirei-eres-lifnei-hashena/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש לפעוטות",
+      },
     ],
     keywords:
       "बच्चों को सुलाने के गाने, लोरी, bacche ko jaldi kaise sulaye, lori for baby, toddler bedtime routine, bedtime songs for toddlers, lullabies",
@@ -113,6 +629,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-del-abecedario-para-ninos/",
         lead: "También en español",
         anchor: "Canciones del abecedario para niños",
+      },
+      {
+        path: "/he/blog/eich-peutim-lomdim-otiyot/",
+        lead: "גם בעברית",
+        anchor: "שירי אותיות לפעוטות",
       },
     ],
     keywords:
@@ -131,6 +652,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Los sonidos de animales cuentan como palabras",
       },
+      {
+        path: "/he/blog/kolot-shel-hayot-milim-rishonot/",
+        lead: "גם בעברית",
+        anchor: "קולות של חיות כמילים",
+      },
     ],
     keywords:
       "जानवरों की आवाज़ बच्चों के लिए, baccha kab bolna shuru karta hai, bacche ke pehle shabd, toddler first words, animal sounds for kids, farm animal songs",
@@ -147,6 +673,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/ensenar-ingles-a-ninos-con-canciones/",
         lead: "También en español",
         anchor: "Enseñar inglés a niños con canciones",
+      },
+      {
+        path: "/he/blog/safa-shniya-beshirim/",
+        lead: "גם בעברית",
+        anchor: "שפה שנייה בשירים",
       },
     ],
     keywords:
@@ -165,6 +696,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Por qué mi hijo quiere la misma canción una y otra vez",
       },
+      {
+        path: "/he/blog/oto-shir-shuv-veshuv/",
+        lead: "גם בעברית",
+        anchor: "אותו שיר שוב ושוב",
+      },
     ],
     keywords:
       "बच्चा एक ही गाना बार-बार, baccha ek hi gaana baar baar kyon sunta hai, toddler repetition, same song on repeat, बच्चों में दोहराव, bacche shabd kaise seekhte hain, toddler word learning",
@@ -181,6 +717,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/es-malo-youtube-para-ninos-pequenos/",
         lead: "También en español",
         anchor: "¿Es malo YouTube para niños pequeños?",
+      },
+      {
+        path: "/he/blog/zman-masach-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "זמן מסך לפעוטות",
       },
     ],
     keywords:
@@ -199,6 +740,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "¿Cantarle a mi bebé si canto mal?",
       },
+      {
+        path: "/he/blog/lo-tzarich-lashir-tov/",
+        lead: "גם בעברית",
+        anchor: "לא צריך לשיר טוב",
+      },
     ],
     keywords:
       "बच्चे के लिए गाना, बेसुरा गाना, bacche ko gaana sunana, baby ke liye lori, singing to baby, parent singing voice, माँ की आवाज़ और बच्चा",
@@ -215,6 +761,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/primero-la-tarea-luego-zaydio/",
         lead: "También en español",
         anchor: "Primero la tarea, luego Zaydio",
+      },
+      {
+        path: "/he/blog/kodem-mesima-az-zaydio/",
+        lead: "גם בעברית",
+        anchor: "קודם משימה, אחר כך Zaydio",
       },
     ],
     keywords:
@@ -233,6 +784,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Por qué una canción motiva más",
       },
+      {
+        path: "/he/blog/shir-menatzeach-madbeka/",
+        lead: "גם בעברית",
+        anchor: "למה שיר מנצח מדבקה",
+      },
     ],
     keywords:
       "बच्चों को इनाम, bacchon ko inaam kya de, music and dopamine, संगीत और दिमाग़, preference assessment, sticker chart alternative, ziddi bacche ko motivate kaise kare",
@@ -249,6 +805,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/de-premio-a-rutina-canciones-para-cosas-dificiles/",
         lead: "También en español",
         anchor: "De premio a rutina",
+      },
+      {
+        path: "/he/blog/mepras-lishigra/",
+        lead: "גם בעברית",
+        anchor: "מפרס לשגרה",
       },
     ],
     keywords:
@@ -267,6 +828,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Guía de fiestas con niños pequeños",
       },
+      {
+        path: "/he/blog/hagim-im-yeladim-ktanim/",
+        lead: "גם בעברית",
+        anchor: "מדריך הישרדות לחגים",
+      },
     ],
     keywords:
       "छुट्टियों में बच्चों के गाने, chhuttiyon mein bacchon ke gaane, toddler ke saath travel, बच्चों का meltdown, holiday songs for toddlers, शादी और त्योहार में बच्चे, kids songs India",
@@ -283,6 +849,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-para-viajes-en-auto-y-avion-con-ninos/",
         lead: "También en español",
         anchor: "Canciones para viajes en auto y avión",
+      },
+      {
+        path: "/he/blog/shirim-lenesiot-im-peutim/",
+        lead: "גם בעברית",
+        anchor: "שירים לנסיעות ולטיסות",
       },
     ],
     keywords:
@@ -301,6 +872,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "La hora de dormir en las fiestas",
       },
+      {
+        path: "/he/blog/shina-regua-bachagim/",
+        lead: "גם בעברית",
+        anchor: "שעת שינה רגועה בחגים",
+      },
     ],
     keywords:
       "बच्चे की सोने की routine, bacche ko kaise sulaye, chhuttiyon mein sone ki routine, लोरी, toddler bedtime routine, bedtime songs for toddlers, सफ़र में बच्चे की नींद",
@@ -317,6 +893,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/berrinches-en-las-fiestas-musica-y-transiciones/",
         lead: "También en español",
         anchor: "Música para evitar berrinches",
+      },
+      {
+        path: "/he/blog/mashberim-bachagim-musika/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה נגד התפרצויות בחגים",
       },
     ],
     keywords:
@@ -335,6 +916,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Juegos musicales sin pantallas",
       },
+      {
+        path: "/he/blog/mischakei-musika-bli-masach/",
+        lead: "גם בעברית",
+        anchor: "משחקי מוזיקה בלי מסכים",
+      },
     ],
     keywords:
       "बिना स्क्रीन के खेल, bacchon ke liye music games, bina screen bacchon ke khel, फ़्रीज़ डांस, screen-free games for kids, छुट्टियों में बच्चों के खेल, family games India",
@@ -351,6 +937,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/cantar-con-los-abuelos/",
         lead: "También en español",
         anchor: "Cantar con los abuelos",
+      },
+      {
+        path: "/he/blog/lashir-im-saba-vesavta/",
+        lead: "גם בעברית",
+        anchor: "לשיר עם סבא וסבתא",
       },
     ],
     keywords:
@@ -369,6 +960,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों के transition गाने",
       },
+      {
+        path: "/he/blog/shirei-maavarim-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי מעבר לפעוטות",
+      },
     ],
     keywords:
       "transition songs for toddlers, leaving the park, turning off screens, car seat songs, toddler transitions, first then",
@@ -385,6 +981,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacchon-ke-transition-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों के transition गाने",
+      },
+      {
+        path: "/he/blog/shirei-maavarim-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי מעבר לפעוטות",
       },
     ],
     keywords:
@@ -403,6 +1004,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Canciones para las transiciones",
       },
+      {
+        path: "/he/blog/shirei-maavarim-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי מעבר לפעוטות",
+      },
     ],
     keywords:
       "bacche ka phone kaise chhudaye, screen time band karna, transition songs, पार्क से घर आना, बच्चे की ज़िद, car seat songs",
@@ -419,6 +1025,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/khilone-samethne-ka-gaana/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "खिलौने समेटने का गाना",
+      },
+      {
+        path: "/he/blog/shir-lesidur-tzaatzuim/",
+        lead: "גם בעברית",
+        anchor: "שירי סידור צעצועים",
       },
     ],
     keywords:
@@ -437,6 +1048,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "खिलौने समेटने का गाना",
       },
+      {
+        path: "/he/blog/shir-lesidur-tzaatzuim/",
+        lead: "גם בעברית",
+        anchor: "שירי סידור צעצועים",
+      },
     ],
     keywords:
       "canción para recoger juguetes, a guardar a guardar, recoger juguetes niños pequeños, canción de limpieza infantil, tareas para niños, ordenar juguetes",
@@ -453,6 +1069,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-para-recoger-juguetes/",
         lead: "También en español",
         anchor: "Canciones para recoger juguetes",
+      },
+      {
+        path: "/he/blog/shir-lesidur-tzaatzuim/",
+        lead: "גם בעברית",
+        anchor: "שירי סידור צעצועים",
       },
     ],
     keywords:
@@ -471,6 +1092,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "नहाने और ब्रश करने के गाने",
       },
+      {
+        path: "/he/blog/shirei-ambatya-vetsichtzua/",
+        lead: "גם בעברית",
+        anchor: "שירי אמבטיה וצחצוח",
+      },
     ],
     keywords:
       "tooth brushing song, brushing teeth toddler, bath time songs, hair washing toddler, toddler bath routine, two minute song",
@@ -487,6 +1113,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/nahane-aur-brush-karne-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "नहाने और ब्रश करने के गाने",
+      },
+      {
+        path: "/he/blog/shirei-ambatya-vetsichtzua/",
+        lead: "גם בעברית",
+        anchor: "שירי אמבטיה וצחצוח",
       },
     ],
     keywords:
@@ -505,6 +1136,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Canciones para el baño y los dientes",
       },
+      {
+        path: "/he/blog/shirei-ambatya-vetsichtzua/",
+        lead: "גם בעברית",
+        anchor: "שירי אמבטיה וצחצוח",
+      },
     ],
     keywords:
       "brush karne ka gaana, bacche ko nahlana, bath time songs, बच्चे को ब्रश कैसे कराएं, बाल धोते समय रोना, toddler bath routine",
@@ -521,6 +1157,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/khana-khilane-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "खाना खिलाने के गाने",
+      },
+      {
+        path: "/he/blog/shirim-learuchot/",
+        lead: "גם בעברית",
+        anchor: "שירים לארוחות",
       },
     ],
     keywords:
@@ -539,6 +1180,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "खाना खिलाने के गाने",
       },
+      {
+        path: "/he/blog/shirim-learuchot/",
+        lead: "גם בעברית",
+        anchor: "שירים לארוחות",
+      },
     ],
     keywords:
       "canciones para la hora de comer, niños que no quieren comer, comidas en familia, niños pequeños en la mesa, probar alimentos nuevos, rutina de comidas",
@@ -555,6 +1201,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-para-la-hora-de-comer/",
         lead: "También en español",
         anchor: "Canciones para la hora de comer",
+      },
+      {
+        path: "/he/blog/shirim-learuchot/",
+        lead: "גם בעברית",
+        anchor: "שירים לארוחות",
       },
     ],
     keywords:
@@ -573,6 +1224,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "सुबह की routine के गाने",
       },
+      {
+        path: "/he/blog/shirei-boker-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי בוקר לפעוטות",
+      },
     ],
     keywords:
       "morning routine for toddlers, getting dressed songs, morning songs for kids, toddler getting ready, preschool mornings, wake up songs",
@@ -589,6 +1245,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/subah-ki-routine-bacchon-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "सुबह की routine के गाने",
+      },
+      {
+        path: "/he/blog/shirei-boker-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי בוקר לפעוטות",
       },
     ],
     keywords:
@@ -607,6 +1268,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "También en español",
         anchor: "Canciones para las mañanas",
       },
+      {
+        path: "/he/blog/shirei-boker-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "שירי בוקר לפעוטות",
+      },
     ],
     keywords:
       "subah ki routine, bacchon ko school ke liye taiyar karna, morning routine songs, playschool ki taiyari, बच्चों को तैयार करना, toddler morning routine",
@@ -623,6 +1289,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacchon-ki-routine-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "रोज़ की routine के गाने",
+      },
+      {
+        path: "/he/blog/shirim-lashigra-hayomit/",
+        lead: "גם בעברית",
+        anchor: "שירים לשגרה היומית",
       },
     ],
     keywords:
@@ -641,6 +1312,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "रोज़ की routine के गाने",
       },
+      {
+        path: "/he/blog/shirim-lashigra-hayomit/",
+        lead: "גם בעברית",
+        anchor: "שירים לשגרה היומית",
+      },
     ],
     keywords:
       "canciones para rutinas infantiles, rutina diaria de niños pequeños, canciones para transiciones, rutinas en familia, música para niños, hábitos infantiles",
@@ -657,6 +1333,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/es/blog/canciones-para-las-rutinas-diarias/",
         lead: "También en español",
         anchor: "Canciones para las rutinas diarias",
+      },
+      {
+        path: "/he/blog/shirim-lashigra-hayomit/",
+        lead: "גם בעברית",
+        anchor: "שירים לשגרה היומית",
       },
     ],
     keywords:
@@ -675,6 +1356,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "दादा-दादी के साथ गाना",
       },
+      {
+        path: "/he/blog/lashir-im-saba-vesavta/",
+        lead: "גם בעברית",
+        anchor: "לשיר עם סבא וסבתא",
+      },
     ],
     keywords:
       "singing with grandparents, grandparents and grandchildren activities, intergenerational music, family songs, music and bonding, grandparent songs",
@@ -691,6 +1377,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/dada-dadi-nana-nani-ke-saath-gaana/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "दादा-दादी के साथ गाना",
+      },
+      {
+        path: "/he/blog/lashir-im-saba-vesavta/",
+        lead: "גם בעברית",
+        anchor: "לשיר עם סבא וסבתא",
       },
     ],
     keywords:
@@ -709,6 +1400,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बिना स्क्रीन वाले music games",
       },
+      {
+        path: "/he/blog/mischakei-musika-bli-masach/",
+        lead: "גם בעברית",
+        anchor: "משחקי מוזיקה בלי מסכים",
+      },
     ],
     keywords:
       "screen-free activities for toddlers, music games for kids, freeze dance, family holiday games, name that tune, homemade instruments",
@@ -725,6 +1421,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bina-screen-music-games/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बिना स्क्रीन वाले music games",
+      },
+      {
+        path: "/he/blog/mischakei-musika-bli-masach/",
+        lead: "גם בעברית",
+        anchor: "משחקי מוזיקה בלי מסכים",
       },
     ],
     keywords:
@@ -743,6 +1444,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चे की ज़िद और meltdown",
       },
+      {
+        path: "/he/blog/mashberim-bachagim-musika/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה נגד התפרצויות בחגים",
+      },
     ],
     keywords:
       "toddler meltdowns, overstimulated toddler, holiday tantrums, transition songs, calming songs for toddlers, toddler transitions",
@@ -759,6 +1465,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacche-ki-zid-aur-meltdown-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चे की ज़िद और meltdown",
+      },
+      {
+        path: "/he/blog/mashberim-bachagim-musika/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה נגד התפרצויות בחגים",
       },
     ],
     keywords:
@@ -777,6 +1488,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "छुट्टियों में सोने की routine",
       },
+      {
+        path: "/he/blog/shina-regua-bachagim/",
+        lead: "גם בעברית",
+        anchor: "שעת שינה רגועה בחגים",
+      },
     ],
     keywords:
       "holiday bedtime routine, toddler sleep while traveling, bedtime songs, lullabies for toddlers, toddler bedtime routine, sleep away from home",
@@ -793,6 +1509,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/chhuttiyon-mein-sone-ki-routine/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "छुट्टियों में सोने की routine",
+      },
+      {
+        path: "/he/blog/shina-regua-bachagim/",
+        lead: "גם בעברית",
+        anchor: "שעת שינה רגועה בחגים",
       },
     ],
     keywords:
@@ -811,6 +1532,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "सफ़र में बच्चों के गाने",
       },
+      {
+        path: "/he/blog/shirim-lenesiot-im-peutim/",
+        lead: "גם בעברית",
+        anchor: "שירים לנסיעות ולטיסות",
+      },
     ],
     keywords:
       "road trip songs for toddlers, flying with a toddler, car seat songs, travel games for kids, holiday travel with kids, sing-along songs",
@@ -827,6 +1553,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/safar-mein-bacchon-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "सफ़र में बच्चों के गाने",
+      },
+      {
+        path: "/he/blog/shirim-lenesiot-im-peutim/",
+        lead: "גם בעברית",
+        anchor: "שירים לנסיעות ולטיסות",
       },
     ],
     keywords:
@@ -845,6 +1576,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "छुट्टियों में बच्चों के गाने",
       },
+      {
+        path: "/he/blog/hagim-im-yeladim-ktanim/",
+        lead: "גם בעברית",
+        anchor: "מדריך הישרדות לחגים",
+      },
     ],
     keywords:
       "holiday tips for toddlers, holidays with little kids, songs for toddlers, toddler routines, family music, holiday survival guide",
@@ -861,6 +1597,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/chhuttiyon-mein-bacchon-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "छुट्टियों में बच्चों के गाने",
+      },
+      {
+        path: "/he/blog/hagim-im-yeladim-ktanim/",
+        lead: "גם בעברית",
+        anchor: "מדריך הישרדות לחגים",
       },
     ],
     keywords:
@@ -879,6 +1620,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "इनाम से routine तक",
       },
+      {
+        path: "/he/blog/mepras-lishigra/",
+        lead: "גם בעברית",
+        anchor: "מפרס לשגרה",
+      },
     ],
     keywords:
       "songs for routines, task songs, Kern Wolery Aldridge, morning routine songs, independence, fading prompts, ABA for parents",
@@ -895,6 +1641,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/inaam-se-routine-tak/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "इनाम से routine तक",
+      },
+      {
+        path: "/he/blog/mepras-lishigra/",
+        lead: "גם בעברית",
+        anchor: "מפרס לשגרה",
       },
     ],
     keywords:
@@ -913,6 +1664,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "गाना स्टिकर से बेहतर इनाम",
       },
+      {
+        path: "/he/blog/shir-menatzeach-madbeka/",
+        lead: "גם בעברית",
+        anchor: "למה שיר מנצח מדבקה",
+      },
     ],
     keywords:
       "music as reward, dopamine and music, Salimpoor, preference assessment, ABA for parents, song taste test, toddler motivation",
@@ -929,6 +1685,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/gaana-sticker-se-behtar-inaam/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "गाना स्टिकर से बेहतर इनाम",
+      },
+      {
+        path: "/he/blog/shir-menatzeach-madbeka/",
+        lead: "גם בעברית",
+        anchor: "למה שיר מנצח מדבקה",
       },
     ],
     keywords:
@@ -947,6 +1708,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "पहले काम, फिर Zaydio",
       },
+      {
+        path: "/he/blog/kodem-mesima-az-zaydio/",
+        lead: "גם בעברית",
+        anchor: "קודם משימה, אחר כך Zaydio",
+      },
     ],
     keywords:
       "Premack principle, Grandma's Rule, first then board, ABA for parents, toddler motivation, music as reward, behavior reinforcement",
@@ -963,6 +1729,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/pehle-kaam-phir-zaydio/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "पहले काम, फिर Zaydio",
+      },
+      {
+        path: "/he/blog/kodem-mesima-az-zaydio/",
+        lead: "גם בעברית",
+        anchor: "קודם משימה, אחר כך Zaydio",
       },
     ],
     keywords:
@@ -981,6 +1752,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "अच्छा गाना ज़रूरी नहीं",
       },
+      {
+        path: "/he/blog/lo-tzarich-lashir-tov/",
+        lead: "גם בעברית",
+        anchor: "לא צריך לשיר טוב",
+      },
     ],
     keywords:
       "singing to your baby, infant-directed singing, parent voice preference, singing off key, bonding through music, toddler music development",
@@ -997,6 +1773,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/accha-gaana-zaroori-nahin/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "अच्छा गाना ज़रूरी नहीं",
+      },
+      {
+        path: "/he/blog/lo-tzarich-lashir-tov/",
+        lead: "גם בעברית",
+        anchor: "לא צריך לשיר טוב",
       },
     ],
     keywords:
@@ -1015,6 +1796,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "Screen time का ईमानदार जवाब",
       },
+      {
+        path: "/he/blog/zman-masach-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "זמן מסך לפעוטות",
+      },
     ],
     keywords:
       "toddler screen time, screen time guidelines, kids YouTube, co-viewing with toddlers, video deficit effect, toddler media habits",
@@ -1031,6 +1817,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/toddler-screen-time-imandar-jawab/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "Screen time का ईमानदार जवाब",
+      },
+      {
+        path: "/he/blog/zman-masach-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "זמן מסך לפעוטות",
       },
     ],
     keywords:
@@ -1049,6 +1840,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "एक ही गाना बार-बार क्यों",
       },
+      {
+        path: "/he/blog/oto-shir-shuv-veshuv/",
+        lead: "גם בעברית",
+        anchor: "אותו שיר שוב ושוב",
+      },
     ],
     keywords:
       "toddler repetition, same song on repeat, repeated listening, word learning, memory consolidation, early language development",
@@ -1065,6 +1861,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/baccha-ek-hi-gaana-baar-baar-kyon/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "एक ही गाना बार-बार क्यों",
+      },
+      {
+        path: "/he/blog/oto-shir-shuv-veshuv/",
+        lead: "גם בעברית",
+        anchor: "אותו שיר שוב ושוב",
       },
     ],
     keywords:
@@ -1083,6 +1884,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "गानों से दूसरी भाषा सिखाना",
       },
+      {
+        path: "/he/blog/safa-shniya-beshirim/",
+        lead: "גם בעברית",
+        anchor: "שפה שנייה בשירים",
+      },
     ],
     keywords:
       "second language for toddlers, bilingual toddlers, songs for language learning, early language exposure, live interaction learning, Spanish songs for kids",
@@ -1099,6 +1905,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/gaanon-se-doosri-bhasha-sikhana/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "गानों से दूसरी भाषा सिखाना",
+      },
+      {
+        path: "/he/blog/safa-shniya-beshirim/",
+        lead: "גם בעברית",
+        anchor: "שפה שנייה בשירים",
       },
     ],
     keywords:
@@ -1117,6 +1928,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "जानवरों की आवाज़ और पहले शब्द",
       },
+      {
+        path: "/he/blog/kolot-shel-hayot-milim-rishonot/",
+        lead: "גם בעברית",
+        anchor: "קולות של חיות כמילים",
+      },
     ],
     keywords:
       "toddler language development, animal sounds, first words, onomatopoeia, speech milestones, farm songs for toddlers",
@@ -1133,6 +1949,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/janwaron-ki-awaaz-pehle-shabd/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "जानवरों की आवाज़ और पहले शब्द",
+      },
+      {
+        path: "/he/blog/kolot-shel-hayot-milim-rishonot/",
+        lead: "גם בעברית",
+        anchor: "קולות של חיות כמילים",
       },
     ],
     keywords:
@@ -1151,6 +1972,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चे ABCD कैसे सीखते हैं",
       },
+      {
+        path: "/he/blog/eich-peutim-lomdim-otiyot/",
+        lead: "גם בעברית",
+        anchor: "שירי אותיות לפעוטות",
+      },
     ],
     keywords:
       "alphabet songs for toddlers, ABC song, letter recognition, early literacy, phonological awareness, teaching toddlers letters",
@@ -1167,6 +1993,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacche-abcd-kaise-seekhte-hain/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चे ABCD कैसे सीखते हैं",
+      },
+      {
+        path: "/he/blog/eich-peutim-lomdim-otiyot/",
+        lead: "גם בעברית",
+        anchor: "שירי אותיות לפעוטות",
       },
     ],
     keywords:
@@ -1185,6 +2016,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों को सुलाने के गाने",
       },
+      {
+        path: "/he/blog/shirei-eres-lifnei-hashena/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש לפעוטות",
+      },
     ],
     keywords:
       "bedtime songs for toddlers, lullabies, toddler sleep routine, wind-down routine, calming music for kids, bedtime resistance",
@@ -1201,6 +2037,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacchon-ko-sulane-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों को सुलाने के गाने",
+      },
+      {
+        path: "/he/blog/shirei-eres-lifnei-hashena/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש לפעוטות",
       },
     ],
     keywords:
@@ -1219,6 +2060,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों को रंग सिखाने वाले गाने",
       },
+      {
+        path: "/he/blog/shirim-lelimud-tzvaim/",
+        lead: "גם בעברית",
+        anchor: "שירים ללימוד צבעים",
+      },
     ],
     keywords:
       "songs to teach colors, color recognition, toddler learning activities, color songs for kids, learning through play, music and early learning",
@@ -1235,6 +2081,11 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
         path: "/hi/blog/bacchon-ko-rang-sikhane-ke-gaane/",
         lead: "हिन्दी में भी पढ़ें",
         anchor: "बच्चों को रंग सिखाने वाले गाने",
+      },
+      {
+        path: "/he/blog/shirim-lelimud-tzvaim/",
+        lead: "גם בעברית",
+        anchor: "שירים ללימוד צבעים",
       },
     ],
     keywords:
@@ -1271,6 +2122,10 @@ const HELPFUL_COPY = {
     ariaLabel: "इस पोस्ट को मददगार बताएं",
     label: "यह काम आया",
   },
+  he: {
+    ariaLabel: "לסמן שהפוסט הזה עזר",
+    label: "זה עזר",
+  },
 } as const;
 
 function indentLines(html: string, indent: string): string {
@@ -1300,10 +2155,11 @@ export function renderSchemaAbout(names: string[], indent: string): string {
   ].join("\n");
 }
 
-/** Language of a post path: /es/… and /hi/… are translations; the rest is English. */
+/** Language of a post path: /es/…, /hi/… and /he/… are translations; the rest is English. */
 export function langForPath(path: string): BlogLang {
   if (path.startsWith("/es/")) return "es";
   if (path.startsWith("/hi/")) return "hi";
+  if (path.startsWith("/he/")) return "he";
   return "en";
 }
 
@@ -1332,12 +2188,14 @@ const LANG_PILL_ITEMS: Array<{ lang: BlogLang; label: string; index: string }> =
   { lang: "en", label: "English", index: "/blog/" },
   { lang: "es", label: "Español", index: "/es/blog/" },
   { lang: "hi", label: "हिन्दी", index: "/hi/blog/" },
+  { lang: "he", label: "עברית", index: "/he/blog/" },
 ];
 
 const LANG_PILL_ARIA: Record<BlogLang, string> = {
   en: "Read in another language",
   es: "Leer en otro idioma",
   hi: "दूसरी भाषा में पढ़ें",
+  he: "לקרוא בשפה אחרת",
 };
 
 /**

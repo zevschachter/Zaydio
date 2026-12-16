@@ -690,3 +690,31 @@ nav.lang-pill a.lang-pill-option,
 nav.lang-pill a.lang-pill-option:hover {
   text-decoration: none;
 }
+
+/* Hebrew (right-to-left) pages */
+[dir="rtl"] .blog-article ul,
+[dir="rtl"] .blog-article ol,
+[dir="rtl"] .blog-post-list,
+[dir="rtl"] .hi-guides ul {
+  padding-left: 0;
+}
+
+[dir="rtl"] .blog-article ul,
+[dir="rtl"] .blog-article ol {
+  padding-right: 1.5rem;
+}
+
+[dir="rtl"] .blog-sources {
+  padding-left: 0;
+  padding-right: 1.25rem;
+}
+
+[dir="rtl"] .navbar-nav.ms-lg-auto {
+  margin-left: 0 !important;
+  margin-right: auto !important;
+}
+
+[dir="rtl"] .lang-pill-option[lang="en"],
+[dir="rtl"] .lang-pill-option[lang="es"] {
+  direction: ltr;
+}

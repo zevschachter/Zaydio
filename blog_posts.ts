@@ -1,7 +1,7 @@
 /** Shared blog post registry — source of truth for sitemap blog URLs and RSS feeds. */
 
 /** Blog languages. EN lives under /blog/, the others under /<lang>/blog/. */
-export type BlogLang = "en" | "es" | "hi";
+export type BlogLang = "en" | "es" | "hi" | "he";
 
 export interface BlogPost {
   lang: BlogLang;
@@ -50,6 +50,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-20T00:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/shirei-maavarim-lepeutim/",
+    title:
+      "שירי מעבר: לעזוב את הגינה, לכבות מסכים ולהיכנס לכיסא הבטיחות",
+    description:
+      "שירים למעברים הכי קשים של היום: לעזוב את הגינה, לכבות מסך ולהיכנס לכיסא הבטיחות, על בסיס \"קודם/ואז\" ושירים שמובילים.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T00:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/clean-up-songs-for-kids/",
     title:
@@ -76,6 +86,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "खिलौने समेटने का गाना: clean-up song क्यों काम करता है, और अपना कैसे बनाएं",
     description:
       "Clean-up song playschool में इतना असरदार क्यों है, साथ में ताल पर चलने के बारे में रिसर्च, और bacchon se khilone kaise samatwaye: अपना गाना बनाएं।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T16:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shir-lesidur-tzaatzuim/",
+    title:
+      "שירי סידור צעצועים: למה \"שיר הסידור\" עובד, ואיך להמציא שיר משלכם",
+    description:
+      "למה שיר הסידור עובד כל כך טוב בגן ובבית, מה המחקר אומר על תנועה משותפת למוזיקה, ואיך לכתוב שיר סידור משלכם.",
     datePublished: "2026-12-19",
     publishAt: "2026-12-19T16:00:00-08:00",
   },
@@ -110,6 +130,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-19T08:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/shirei-ambatya-vetsichtzua/",
+    title:
+      "שירים לאמבטיה ולצחצוח שיניים: צחצוח עם שיר וחפיפת ראש בלי דמעות",
+    description:
+      "שירי צחצוח שיניים עם התחלה וסוף ברורים, וחפיפת ראש רגועה יותר: שירים לזמן האמבטיה, ומה המחקר אומר על שירה ואי-שקט.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T08:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/mealtime-songs-for-toddlers/",
     title:
@@ -136,6 +166,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "खाना खिलाने के गाने: शांत खाना, नई चीज़ें चखना और टेबल पर टिके रहना",
     description:
       "Bacchon ko khana khilane ke gaane, बिना ज़बरदस्ती: शांत खाना, नई चीज़ों के लिए उत्सुकता और टेबल पर बैठना, और रिसर्च क्या कहती है दबाव के बारे में।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T00:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shirim-learuchot/",
+    title:
+      "שירים לארוחות: ארוחות רגועות יותר, טעימות חדשות ולהישאר ליד השולחן",
+    description:
+      "שירים עדינים לארוחות רגועות, לסקרנות לגבי מאכלים חדשים ולישיבה ליד השולחן, ומה המחקר אומר על לחץ על ילדים לאכול.",
     datePublished: "2026-12-19",
     publishAt: "2026-12-19T00:00:00-08:00",
   },
@@ -170,6 +210,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-18T16:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/shirei-boker-lepeutim/",
+    title:
+      "שירי בוקר: איך להעיר, להלביש ולהוציא ילדים קטנים מהבית בלי מלחמה",
+    description:
+      "להתלבש ולצאת מהבית עם פעוט בלי מלחמה: שירי בוקר שמובילים את הילד צעד אחר צעד, ומה מצא מחקר קטן בנושא.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T16:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/songs-for-everyday-routines/",
     title:
@@ -196,6 +246,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "रोज़ की routine के गाने: संगीत से दिन के मुश्किल पल कैसे आसान होते हैं",
     description:
       "सुबह, खाना, नहाना, खिलौने समेटना और पार्क से घर आना: bacchon ki routine ke gaane क्यों काम करते हैं, रिसर्च क्या कहती है, और हर पल के लिए एक गाना।",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shirim-lashigra-hayomit/",
+    title:
+      "שירים לשגרה היומית: איך מוזיקה מקלה על החלקים הקשים של היום",
+    description:
+      "בקרים, ארוחות, מקלחת, סידור ופרידות: למה שירי שגרה עובדים עם ילדים קטנים, מה המחקר אומר, ושיר לכל חלק קשה ביום.",
     datePublished: "2026-12-18",
     publishAt: "2026-12-18T08:00:00-08:00",
   },
@@ -230,6 +290,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-18T00:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/lashir-im-saba-vesavta/",
+    title:
+      "לשיר עם סבא וסבתא: למה מוזיקה בין דורות חשובה",
+    description:
+      "תינוקות מתייחסים לשירים מאנשים מוכרים כאל אות חברתי. למה כדאי לשיר עם סבא וסבתא, ואיך Zaydio התחיל מהשירים של סבא אחד.",
+    datePublished: "2026-12-18",
+    publishAt: "2026-12-18T00:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/screen-free-holiday-music-games/",
     title:
@@ -256,6 +326,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "पूरे परिवार के लिए बिना स्क्रीन वाले music games: छुट्टियों की दोपहर का मज़ा",
     description:
       "फ़्रीज़ डांस, दादा-दादी के साथ धुन पहचानो और बर्तनों की परेड: छुट्टियों में पूरे परिवार के लिए आसान खेल। bina screen bacchon ke khel",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T16:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/mischakei-musika-bli-masach/",
+    title:
+      "משחקי מוזיקה לחגים בלי מסכים לכל המשפחה",
+    description:
+      "ריקוד הקפאה, \"נחשו את השיר\" עם סבא וסבתא ומצעד סירים מהמטבח: משחקי מוזיקה פשוטים למפגשי חג, מהפעוטות ועד סבא וסבתא.",
     datePublished: "2026-12-17",
     publishAt: "2026-12-17T16:00:00-08:00",
   },
@@ -290,6 +370,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-17T08:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/mashberim-bachagim-musika/",
+    title:
+      "פעוט מוצף? איך מוזיקה עוזרת למנוע התפרצויות בחגים",
+    description:
+      "רעש, המון אנשים ובלי שנת צהריים: שירים שמקלים על הגעה, פרידה והמתנה, ומה אומר המחקר על שירה והרגעה של ילדים קטנים.",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T08:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/holiday-bedtime-routine-toddlers/",
     title:
@@ -316,6 +406,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "जब छुट्टियां routine बिगाड़ दें, तब बच्चे का सोने का समय शांत कैसे रखें",
     description:
       "देर रातें और अनजान बिस्तर सोने का समय बिगाड़ देते हैं। रिसर्च क्या कहती है, और एक लोरी कैसे routine बचाती है। bacche ko sulane ki routine",
+    datePublished: "2026-12-17",
+    publishAt: "2026-12-17T00:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shina-regua-bachagim/",
+    title:
+      "איך לשמור על שעת שינה רגועה כשהחגים משבשים את השגרה",
+    description:
+      "לילות מאוחרים ומיטות זרות משבשים את שעת השינה. מה מצאו מחקרים על טקסי שינה, ואיך שיר שומר על השגרה בכל מקום שבו ישנים.",
     datePublished: "2026-12-17",
     publishAt: "2026-12-17T00:00:00-08:00",
   },
@@ -350,6 +450,16 @@ export const BLOG_POSTS: BlogPost[] = [
     publishAt: "2026-12-16T16:00:00-08:00",
   },
   {
+    lang: "he",
+    path: "/he/blog/shirim-lenesiot-im-peutim/",
+    title:
+      "שירים לנסיעות ולטיסות בחגים: שירים ומשחקים לכיסא הבטיחות ולמטוס",
+    description:
+      "במחקר אחד, שירה השאירה תינוקות רגועים בערך פי שניים יותר זמן מדיבור. שירים ומשחקים לכיסא הבטיחות ולמטוס בנסיעה של החג.",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T16:00:00-08:00",
+  },
+  {
     lang: "en",
     path: "/blog/holiday-survival-guide-songs-for-little-kids/",
     title:
@@ -376,6 +486,16 @@ export const BLOG_POSTS: BlogPost[] = [
       "छोटे बच्चों के साथ छुट्टियां: हर मुश्किल पल के लिए एक गाना",
     description:
       "लंबा सफ़र, देर रातें, भीड़ भरी पार्टियां: toddler के साथ छुट्टियों के हर मुश्किल पल के लिए एक गाना। chhuttiyon mein bacchon ke gaane",
+    datePublished: "2026-12-16",
+    publishAt: "2026-12-16T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/hagim-im-yeladim-ktanim/",
+    title:
+      "מדריך הישרדות לחגים להורים לילדים קטנים: שיר לכל רגע",
+    description:
+      "נסיעות ארוכות, לילות מאוחרים ומפגשים עמוסים: שיר לכל רגע מאתגר בחגים עם פעוטות וילדי גן, מבוסס על מחקרים על שירה.",
     datePublished: "2026-12-16",
     publishAt: "2026-12-16T08:00:00-08:00",
   },
@@ -407,6 +527,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-12-15",
   },
   {
+    lang: "he",
+    path: "/he/blog/mepras-lishigra/",
+    title:
+      "מפרס לשגרה: איך שירים עוזרים לילדים לעשות דברים קשים בעצמם",
+    description:
+      "שיר אחרי המשימה הוא רק הצעד הראשון. מחקר מראה ששירים יכולים להפוך לחלק מהמשימה ולעזור לילדים לעשות שגרות בעצמם. איך עושים את המעבר בבית.",
+    datePublished: "2026-12-15",
+  },
+  {
     lang: "en",
     path: "/blog/why-a-song-can-beat-a-sticker/",
     title:
@@ -431,6 +560,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "गाना स्टिकर से बेहतर इनाम क्यों हो सकता है: संगीत और दिमाग़ का विज्ञान",
     description:
       "पसंदीदा गाना दिमाग़ के इनाम वाले सिस्टम को जगाता है, अच्छा हिस्सा आने से पहले ही। रिसर्च और घर पर “गाने का टेस्ट” खेल। bacchon ko inaam kya de",
+    datePublished: "2026-12-13",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shir-menatzeach-madbeka/",
+    title:
+      "למה שיר יכול לנצח מדבקה: מה מדעי המוח אומרים על מוזיקה כפרס",
+    description:
+      "מוזיקה מפעילה את מערכת התגמול במוח, עוד לפני הקטע הטוב. מה אומר המחקר, איך מוצאים את הפרס שהילד באמת אוהב, ומשחק “טעימת שירים” לבית.",
     datePublished: "2026-12-13",
   },
   {
@@ -461,6 +599,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-12-02",
   },
   {
+    lang: "he",
+    path: "/he/blog/kodem-mesima-az-zaydio/",
+    title:
+      "קודם משימה, אחר כך Zaydio: המדע בן 60 השנה שמאחורי “חוק סבתא”",
+    description:
+      "למה “קודם זה, ואחר כך השיר האהוב” עובד גם על הילדים הכי עקשנים: עקרון פרימק בהסבר להורים, עם רעיון לכרטיס “קודם / אחר כך”.",
+    datePublished: "2026-12-02",
+  },
+  {
     lang: "en",
     path: "/blog/you-dont-have-to-sing-well/",
     title: "You Don't Have to Sing Well: Why Your Toddler Prefers Your Voice Anyway",
@@ -483,6 +630,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "अच्छा गाना ज़रूरी नहीं। सच में।",
     description:
       "बच्चे सुर नहीं परखते। रिसर्च बताती है कि आपका बेसुरा गाना ही आपके toddler को सबसे प्यारा लगता है। bacche ke liye gaana gana zaroori hai kya",
+    datePublished: "2026-08-10",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/lo-tzarich-lashir-tov/",
+    title:
+      "לא צריך לשיר טוב. באמת.",
+    description:
+      "תינוקות לא נותנים ציון על זיופים. מה אומר המחקר על למה השירה הלא מושלמת שלכם היא בדיוק מה שהפעוט רוצה לשמוע, ומה הקלטות לא יכולות להחליף.",
     datePublished: "2026-08-10",
   },
   {
@@ -511,6 +667,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-08-04",
   },
   {
+    lang: "he",
+    path: "/he/blog/zman-masach-lepeutim/",
+    title:
+      "זמן מסך בלי ייפוי: מבט כן מאנשים שעושים תוכן לפעוטות",
+    description:
+      "אנחנו עושים קליפים מוזיקליים לפעוטות. הנה הקריאה הכנה שלנו במחקר על זמן מסך, כולל מתי לא כדאי להשתמש בסרטונים שלנו.",
+    datePublished: "2026-08-04",
+  },
+  {
     lang: "en",
     path: "/blog/why-toddlers-want-the-same-song-on-repeat/",
     title: "Why Toddlers Want the Same Song on Repeat (It's Not Torture, It's Learning)",
@@ -533,6 +698,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "आपका toddler एक ही गाना बार-बार, बार-बार क्यों सुनना चाहता है",
     description:
       "40वीं बार गाना सुनना बच्चे के दिमाग़ के लिए पहली बार से ज़्यादा काम का है। दोहराव का विज्ञान। baccha ek hi gaana baar baar kyon sunta hai",
+    datePublished: "2026-07-29",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/oto-shir-shuv-veshuv/",
+    title:
+      "למה הפעוט שלכם רוצה את אותו שיר שוב, ושוב, ושוב",
+    description:
+      "ההשמעה ה-40 עושה למוח של הפעוט יותר מהראשונה. המדע שמאחורי הדרישה לחזרות, ולמה כדאי (בדרך כלל) להיכנע.",
     datePublished: "2026-07-29",
   },
   {
@@ -561,6 +735,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-26",
   },
   {
+    lang: "he",
+    path: "/he/blog/safa-shniya-beshirim/",
+    title:
+      "שירים הם הדלת הכי קלה לשפה שנייה: ככה עוברים בה באמת",
+    description:
+      "שירים הם הדרך הכי קלה לשפה שנייה לפעוטות, אבל רק אם גם אתם שרים. המחקר על חשיפה דו-לשונית מוקדמת, מוסבר בכנות.",
+    datePublished: "2026-07-26",
+  },
+  {
     lang: "en",
     path: "/blog/do-animal-sounds-count-as-words/",
     title: "Do Animal Sounds Count as Words? Yes, and Here's Why That's Great News",
@@ -583,6 +766,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "क्या जानवरों की आवाज़ भी शब्द मानी जाती है? हाँ, और ये बहुत अच्छी ख़बर है",
     description:
       "Speech therapists \"मू\" और \"भौं-भौं\" को असली शब्द गिनते हैं। जानिए जानवरों की आवाज़ पहले क्यों आती है। baccha kab bolna shuru karta hai",
+    datePublished: "2026-07-21",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/kolot-shel-hayot-milim-rishonot/",
+    title:
+      "האם קולות של חיות נחשבים מילים? כן, וזו בשורה מצוינת",
+    description:
+      "קלינאי תקשורת סופרים \"מו\" ו\"הב\" כמילים אמיתיות. המדע שמסביר למה קולות של חיות מגיעים ראשונים, ואיך שירי חווה עוזרים לפעוטות לדבר.",
     datePublished: "2026-07-21",
   },
   {
@@ -611,6 +803,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-20",
   },
   {
+    lang: "he",
+    path: "/he/blog/eich-peutim-lomdim-otiyot/",
+    title:
+      "שירי אותיות לפעוטות: איך ילדים באמת לומדים את האלף-בית",
+    description:
+      "שיר ה-ABC לבד לא ילמד אותיות, אבל שירה ועוד 6 טריקים פשוטים כן. איך פעוטות באמת לומדים את האלף-בית, על סמך מחקרי אוריינות.",
+    datePublished: "2026-07-20",
+  },
+  {
     lang: "en",
     path: "/blog/bedtime-songs-for-toddlers/",
     title: "Bedtime Songs for Toddlers: Build a Musical Wind-Down That Works",
@@ -636,6 +837,15 @@ export const BLOG_POSTS: BlogPost[] = [
     datePublished: "2026-07-20",
   },
   {
+    lang: "he",
+    path: "/he/blog/shirei-eres-lifnei-hashena/",
+    title:
+      "שירי ערש לפעוטות: איך בונים שגרת הרגעה מוזיקלית שבאמת עובדת",
+    description:
+      "מלחמות השכבה? כך משתמשים בשירי ערש ובשירים רגועים כדי לבנות לפעוט שגרת הרגעה לפני השינה שבאמת עובדת, על סמך מחקרי שינה.",
+    datePublished: "2026-07-20",
+  },
+  {
     lang: "en",
     path: "/blog/songs-to-teach-toddlers-colors/",
     title: "Songs to Teach Toddlers Colors: 7 Ways That Actually Work",
@@ -658,6 +868,15 @@ export const BLOG_POSTS: BlogPost[] = [
       "बच्चों को रंग सिखाने वाले गाने: 7 तरीक़े जो सच में काम करते हैं",
     description:
       "Toddler को रंग सिखाने की कोशिश? गानों वाली 7 आसान activities जो आप आज ही कर सकते हैं — न printables, न तैयारी। bacchon ko rang kaise sikhaye",
+    datePublished: "2026-07-19",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shirim-lelimud-tzvaim/",
+    title:
+      "שירים ללימוד צבעים לפעוטות: 7 דרכים שבאמת עובדות",
+    description:
+      "מנסים ללמד את הפעוט צבעים? הנה 7 פעילויות פשוטות עם שירים שאפשר לעשות כבר היום, בלי דפי עבודה ובלי הכנות, רק מוזיקה ומשחק.",
     datePublished: "2026-07-19",
   },
 ];

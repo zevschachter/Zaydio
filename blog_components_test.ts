@@ -283,14 +283,14 @@ Deno.test("posts without a translation are reported, never invented", () => {
 
 
 Deno.test("language pill: every post links each language to its translation or that blog's index", () => {
-  const indexFor = { en: "/blog/", es: "/es/blog/", hi: "/hi/blog/" } as const;
+  const indexFor = { en: "/blog/", es: "/es/blog/", hi: "/hi/blog/", he: "/he/blog/" } as const;
   for (const post of BLOG_POSTS) {
     const pill = renderLangPillForPost(post);
     const hrefs = [...pill.matchAll(/class="lang-pill-option" href="([^"]+)"/g)].map((m) => m[1]);
-    assertEquals(hrefs.length, 3, `${post.path}: pill should have 3 options`);
+    assertEquals(hrefs.length, 4, `${post.path}: pill should have 4 options`);
     const byLang = new Map<string, string>([[post.lang, post.path]]);
     for (const alt of alternatesFor(post)) byLang.set(langForPath(alt.path), alt.path);
-    (["en", "es", "hi"] as const).forEach((lang, i) => {
+    (["en", "es", "hi", "he"] as const).forEach((lang, i) => {
       assertEquals(hrefs[i], byLang.get(lang) ?? indexFor[lang], `${post.path}: ${lang} option`);
     });
     assertEquals(

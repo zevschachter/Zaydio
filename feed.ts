@@ -52,6 +52,12 @@ const FEED_CHANNELS: Record<BlogLang, { title: string; link: string; description
     description:
       "छोटे बच्चों के माता-पिता के लिए गाने, खेल के आइडिया और ईमानदार जवाब — Zaydio टीम की ओर से।",
   },
+  he: {
+    title: "הבלוג של Zaydio",
+    link: "https://www.zaydio.com/he/blog/",
+    description:
+      "שירים, רעיונות למשחק ותשובות כנות להורים לילדים קטנים — מצוות Zaydio.",
+  },
 };
 
 export function buildBlogFeedXml(

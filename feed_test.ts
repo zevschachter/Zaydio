@@ -3,11 +3,12 @@ import { BLOG_POSTS, postsForLang } from "./blog_posts.ts";
 import { buildBlogFeedXml } from "./feed.ts";
 import { HINDI_GUIDE_PATHS, SITEMAP_ENTRIES } from "./sitemap.ts";
 
-Deno.test("blog_posts drive EN, ES and HI feeds", () => {
+Deno.test("blog_posts drive EN, ES, HI and HE feeds", () => {
   const en = postsForLang("en");
   const es = postsForLang("es");
   const hi = postsForLang("hi");
-  assertEquals(en.length + es.length + hi.length, BLOG_POSTS.length);
+  const he = postsForLang("he");
+  assertEquals(en.length + es.length + hi.length + he.length, BLOG_POSTS.length);
   assertEquals(en[0].path, "/blog/transition-songs-for-toddlers/");
   assertEquals(es[0].path, "/es/blog/canciones-para-transiciones-ninos/");
   assertEquals(hi[0].path, "/hi/blog/bacchon-ke-transition-gaane/");
@@ -33,7 +34,7 @@ Deno.test("sitemap blog URLs match blog_posts registry", () => {
   }
   const registry = BLOG_POSTS.map((p) => `https://www.zaydio.com${p.path}`);
   assertEquals(new Set(sitemapBlog), new Set(registry));
-  assertEquals(SITEMAP_ENTRIES.length, 85);
+  assertEquals(SITEMAP_ENTRIES.length, 109);
 });
 
 Deno.test("buildBlogFeedXml EN is valid RSS 2.0", () => {

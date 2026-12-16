@@ -38,6 +38,8 @@ export const SITEMAP_ENTRIES: SitemapEntry[] = [
   ...blogEntries("es"),
   { loc: "https://www.zaydio.com/hi/blog/", changefreq: "weekly", priority: "0.7" },
   ...blogEntries("hi"),
+  { loc: "https://www.zaydio.com/he/blog/", changefreq: "weekly", priority: "0.7" },
+  ...blogEntries("he"),
   ...HINDI_GUIDE_PATHS.map((path) => ({
     loc: absolutePostUrl(path),
     changefreq: "monthly" as const,
