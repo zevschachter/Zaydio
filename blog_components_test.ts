@@ -17,6 +17,9 @@ import {
   POST_COMPONENTS,
   postsMissingTranslation,
   renderHelpfulWidget,
+  renderLangPill,
+  renderLangPillForIndex,
+  renderLangPillForPost,
   renderLangSwitch,
   renderSchemaAbout,
 } from "./blog_components.ts";
@@ -217,6 +220,7 @@ Deno.test("a brand-new post gets every component from one sync run", () => {
     "    ]",
     "}",
     "</script>",
+    "                <h1>Draft</h1>",
     `                ${BEGIN_MARKER}`,
     `                ${END_MARKER}`,
     '<script src="/blog/helpful.js?v=1"></script>',
@@ -224,6 +228,10 @@ Deno.test("a brand-new post gets every component from one sync run", () => {
   ].join("\n");
 
   const synced = syncPostHtml(post, skeleton);
+  assert(
+    synced.indexOf('data-lang-pill') < synced.indexOf("<h1>Draft</h1>"),
+    "the language pill is inserted above the H1",
+  );
 
   const json = /<script type="application\/ld\+json">([\s\S]*?)<\/script>/
     .exec(synced)![1];
@@ -265,4 +273,46 @@ Deno.test("posts without a translation are reported, never invented", () => {
   // Every published post is currently paired; a new untranslated post shows up
   // here until its counterpart lands, and this list is what the checklist reads.
   assertEquals(postsMissingTranslation().map((p) => p.path), []);
+});
+
+
+Deno.test("language pill: every post links each language to its translation or that blog's index", () => {
+  const indexFor = { en: "/blog/", es: "/es/blog/", hi: "/hi/blog/" } as const;
+  for (const post of BLOG_POSTS) {
+    const pill = renderLangPillForPost(post);
+    const hrefs = [...pill.matchAll(/class="lang-pill-option" href="([^"]+)"/g)].map((m) => m[1]);
+    assertEquals(hrefs.length, 3, `${post.path}: pill should have 3 options`);
+    const byLang = new Map<string, string>([[post.lang, post.path]]);
+    for (const alt of alternatesFor(post)) byLang.set(langForPath(alt.path), alt.path);
+    (["en", "es", "hi"] as const).forEach((lang, i) => {
+      assertEquals(hrefs[i], byLang.get(lang) ?? indexFor[lang], `${post.path}: ${lang} option`);
+    });
+    assertEquals(
+      (pill.match(/aria-current="page"/g) ?? []).length,
+      1,
+      `${post.path}: exactly one current language`,
+    );
+    assertStringIncludes(pill, `href="${post.path}" hreflang="${post.lang}" lang="${post.lang}" aria-current="page"`);
+  }
+});
+
+Deno.test("language pill: every post and blog index carries it above the H1", async () => {
+  const pages = [
+    ...BLOG_POSTS.map((p) => ({ path: p.path, pill: renderLangPillForPost(p) })),
+    ...BLOG_INDEX_PAGES.map((path) => ({ path, pill: renderLangPillForIndex(path) })),
+  ];
+  for (const { path, pill } of pages) {
+    const html = await Deno.readTextFile(fileForPath(path));
+    const firstLine = pill.split("\n")[0].trim();
+    const pillAt = html.indexOf(firstLine);
+    assert(pillAt > 0, `${path}: language pill missing — run \`deno task sync:posts\``);
+    assert(pillAt < html.search(/<h1[\s>]/), `${path}: language pill should come before the H1`);
+    for (const line of pill.split("\n")) assertStringIncludes(html, line.trim());
+  }
+});
+
+Deno.test("language pill: fallback links to another blog index carry no hreflang", () => {
+  const pill = renderLangPill("en", { en: "/blog/x/" });
+  assertStringIncludes(pill, '<a class="lang-pill-option" href="/es/blog/" lang="es">Español</a>');
+  assertStringIncludes(pill, '<a class="lang-pill-option" href="/hi/blog/" lang="hi">हिन्दी</a>');
 });

@@ -19,7 +19,13 @@ import {
   END_MARKER,
   fileForPath,
   HELPFUL_JS_VERSION,
+  LANG_PILL_BEGIN_PREFIX,
+  LANG_PILL_END,
+  LANG_PILL_JS_VERSION,
   POST_COMPONENTS,
+  renderLangPillForIndex,
+  renderLangPillForPost,
+  renderLangPillRegion,
   renderPostComponents,
   renderSchemaAbout,
 } from "../blog_components.ts";
@@ -34,6 +40,33 @@ const GENERATED_REGION = new RegExp(
   }[ \\t]*$`,
   "m",
 );
+
+const LANG_PILL_REGION = new RegExp(
+  `^[ \\t]*${escapeRegExp(LANG_PILL_BEGIN_PREFIX)}[\\s\\S]*?${
+    escapeRegExp(LANG_PILL_END)
+  }[ \\t]*$`,
+  "m",
+);
+
+/** First H1 in the page body: the pill is inserted directly above it. */
+const FIRST_H1_LINE = /^([ \t]*)<h1[\s>]/m;
+
+/**
+ * Write (or refresh) the language pill region. An existing region is replaced
+ * in place; otherwise the pill goes directly above the page's first H1.
+ */
+export function withLangPill(html: string, pill: string, file: string): string {
+  const existing = LANG_PILL_REGION.exec(html);
+  if (existing) {
+    const indent = indentOf(existing[0]);
+    return html.replace(existing[0], () => renderLangPillRegion(pill, indent));
+  }
+  const h1 = FIRST_H1_LINE.exec(html);
+  if (!h1) throw new Error(`${file}: no <h1> to place the language pill above`);
+  const indent = h1[1];
+  return html.slice(0, h1.index) + renderLangPillRegion(pill, indent) + "\n\n" +
+    html.slice(h1.index);
+}
 
 /** Pre-template markup: the hand-pasted helpful button and its guide comment. */
 const LEGACY_HELPFUL_BLOCK =
@@ -82,6 +115,13 @@ function withAbout(html: string, about: string[]): string {
   );
 }
 
+/** Blog index pages: language pill plus current asset versions. */
+export function syncIndexHtml(path: string, html: string): string {
+  return withAssetVersions(
+    withLangPill(html, renderLangPillForIndex(path), fileForPath(path)),
+  );
+}
+
 export function withAssetVersions(html: string): string {
   return html
     .replace(
@@ -91,6 +131,10 @@ export function withAssetVersions(html: string): string {
     .replace(
       /\/blog\/helpful\.js\?v=[^"']+/g,
       `/blog/helpful.js?v=${HELPFUL_JS_VERSION}`,
+    )
+    .replace(
+      /\/blog\/lang-pill\.js\?v=[^"']+/g,
+      `/blog/lang-pill.js?v=${LANG_PILL_JS_VERSION}`,
     );
 }
 
@@ -120,6 +164,7 @@ export function syncPostHtml(post: BlogPost, html: string): string {
   const indent = indentOf(existing[0]);
   next = next.replace(existing[0], () => renderPostComponents(post, indent));
 
+  next = withLangPill(next, renderLangPillForPost(post), fileForPath(post.path));
   next = withKeywords(next, config.keywords);
   next = withAbout(next, config.about);
   return withAssetVersions(next);
@@ -135,7 +180,7 @@ async function main() {
     })),
     ...BLOG_INDEX_PAGES.map((path) => ({
       file: fileForPath(path),
-      sync: withAssetVersions,
+      sync: (html: string) => syncIndexHtml(path, html),
     })),
   ];
 
