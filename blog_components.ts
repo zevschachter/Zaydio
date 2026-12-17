@@ -14,7 +14,7 @@
 import { BLOG_POSTS, type BlogLang, type BlogPost } from "./blog_posts.ts";
 
 /** Bumped whenever blog.css changes, so cached CSS can't hide a restyle. */
-export const BLOG_CSS_VERSION = "16";
+export const BLOG_CSS_VERSION = "17";
 /** Bumped whenever blog/helpful.js changes. */
 export const HELPFUL_JS_VERSION = "7";
 /** Bumped whenever blog/lang-pill.js changes. */

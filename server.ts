@@ -258,6 +258,10 @@ export async function handler(req: Request, now: Date = new Date()): Promise<Res
     fsRoot: ".",
     showDirListing: false,
   });
+  // Missing files get the friendly 404 page instead of plain "Not Found".
+  if (response.status === 404 && (req.method === "GET" || req.method === "HEAD")) {
+    return await notFound();
+  }
   const secured = withSecurityHeaders(response);
   const contentType = secured.headers.get("content-type") || "";
   // Keep HTML fresh so blog/index and article pages don't stick in browser caches.

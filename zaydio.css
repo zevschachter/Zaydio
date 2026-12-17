@@ -25,7 +25,7 @@ https://zaydio.com
   --color-green:      #6BCB77;
   --color-green-dark: #2E8B57; /* WCAG AA with white text (Island Vibes) */
   --color-orange:     #FF8C42;
-  --color-orange-dark:#C2571A; /* WCAG AA with white text */
+  --color-orange-dark:#A9460F; /* WCAG AA with white text */
   --color-orange-light:#FFF4EC;
   --color-orange-glow:rgba(255, 140, 66, 0.35);
   --color-navy:       #1A1A2E;
@@ -5747,9 +5747,12 @@ video.album-cover-img {
   }
 }
 
-@media (min-width: 992px) {
+/* Four albums: 2 x 2 on tablets and small laptops, one row of four on wide
+   screens, so no album sits alone on its own row. */
+@media (min-width: 1200px) {
   .music-album-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
   }
 }
 
@@ -5949,3 +5952,17 @@ video.album-cover-img {
     transition: none;
   }
 }
+
+/* ---- Readability pass (Dec 2026): text on colored backgrounds meets WCAG AA ---- */
+.site-footer, .site-footer p, .site-footer .footer-nav a { opacity: 1 !important; color: #fff; }
+.seo-breadcrumb, .seo-breadcrumb a, .seo-lead, .header-subtitle, .section-subtitle,
+.section-platforms > p, .seo-hero p { opacity: 1 !important; color: #fff !important; }
+:root { --color-green-dark: #236b43; }
+.btn-video-white, .videos-album-card-link { color: #1a7f78 !important; }
+.featured-label { color: #b4500f !important; }
+.zshorts__cta { background: #c73232 !important; }
+.music-stream-btn.spotify-btn { color: #0b2a17 !important; }
+.music-stream-btn.amazon-btn { color: #062a30 !important; }
+.btn-subscribe { color: #a8460d !important; }
+.signup-btn, .parents-page .mt-3 > a { background-color: #a8460d; }
+.seo-breadcrumb a { display: inline-block; padding: 8px 2px; }

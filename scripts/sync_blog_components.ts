@@ -48,21 +48,33 @@ const LANG_PILL_REGION = new RegExp(
   "m",
 );
 
-/** First H1 in the page body: the pill is inserted directly above it. */
+/** First H1 in the page body: fallback spot for pages without a menu bar. */
 const FIRST_H1_LINE = /^([ \t]*)<h1[\s>]/m;
 
+/** The menu bar's logo link: the pill goes right after it, inside the navbar. */
+const NAV_BRAND_LINE = /^([ \t]*)<a class="navbar-brand[^"]*"[^>]*>[\s\S]*?<\/a>[ \t]*$/m;
+
 /**
- * Write (or refresh) the language pill region. An existing region is replaced
- * in place; otherwise the pill goes directly above the page's first H1.
+ * Write (or refresh) the language pill region. It lives in the menu bar,
+ * right after the logo; a page without a menu bar gets it above its first H1.
+ * An existing region anywhere else in the page is removed first.
  */
 export function withLangPill(html: string, pill: string, file: string): string {
   const existing = LANG_PILL_REGION.exec(html);
   if (existing) {
-    const indent = indentOf(existing[0]);
-    return html.replace(existing[0], () => renderLangPillRegion(pill, indent));
+    const after = html.indexOf("\n", existing.index + existing[0].length);
+    // Drop the old region plus one blank line that followed it.
+    let tail = html.slice(after + 1);
+    if (/^[ \t]*\n/.test(tail)) tail = tail.replace(/^[ \t]*\n/, "");
+    html = html.slice(0, existing.index) + tail;
+  }
+  const brand = NAV_BRAND_LINE.exec(html);
+  if (brand) {
+    const at = brand.index + brand[0].length;
+    return html.slice(0, at) + "\n" + renderLangPillRegion(pill, brand[1]) + html.slice(at);
   }
   const h1 = FIRST_H1_LINE.exec(html);
-  if (!h1) throw new Error(`${file}: no <h1> to place the language pill above`);
+  if (!h1) throw new Error(`${file}: no menu bar or <h1> to place the language pill in`);
   const indent = h1[1];
   return html.slice(0, h1.index) + renderLangPillRegion(pill, indent) + "\n\n" +
     html.slice(h1.index);

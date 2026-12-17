@@ -2,53 +2,64 @@
 <html lang="en">
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Page Not Found | Zaydio Kids Music</title>
     <meta name="description" content="This page wandered off! Head back to Zaydio for kids music, sing-along songs, and family adventures.">
     <meta name="robots" content="noindex">
-    <link rel="icon" type="image/png" href="ZAYDIOLOGO.png?v=3">
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
-    <link href="zaydio.css?v=9.0" rel="stylesheet">
+    <link rel="icon" type="image/png" href="/ZAYDIOLOGO.png?v=3">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=DM+Sans:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
+        * { box-sizing: border-box; }
         body {
+            margin: 0;
             min-height: 100vh;
             display: flex;
             flex-direction: column;
             align-items: center;
             justify-content: center;
-            background: #4ECDC4;
+            background: linear-gradient(160deg, #6C5CE7 0%, #1a7f78 100%);
             color: #fff;
             text-align: center;
-            padding: 30px;
+            padding: 32px 16px;
+            font-family: "DM Sans", system-ui, sans-serif;
         }
-        .error-code { font-family: 'Fredoka', sans-serif; font-size: 6rem; font-weight: 700; }
-        .error-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 24px; }
+        .logo { width: 150px; height: auto; margin-bottom: 8px; }
+        .error-code { font-family: "Baloo 2", system-ui, sans-serif; font-size: 5.5rem; font-weight: 800; line-height: 1; color: #FFD93D; text-shadow: 0 4px 0 rgba(0,0,0,.18); }
+        h1 { font-family: "Baloo 2", system-ui, sans-serif; font-size: clamp(1.6rem, 5vw, 2.3rem); margin: 8px 0 6px; }
+        p { max-width: 420px; margin: 0 auto; font-size: 1.05rem; }
+        .home-btn {
+            display: inline-block; margin-top: 22px; padding: 14px 30px; border-radius: 999px;
+            background: #FFD93D; color: #1a1a2e; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.1rem; text-decoration: none;
+            box-shadow: 0 6px 18px rgba(0,0,0,.18);
+        }
+        .error-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; max-width: 640px; }
         .error-nav a {
-            color: #6C5CE7;
-            background: #fff;
-            padding: 10px 20px;
-            border-radius: 50px;
-            font-weight: 700;
-            text-decoration: none;
+            color: #1a1a2e; background: #fff; padding: 10px 18px; border-radius: 999px;
+            font-weight: 700; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center;
         }
-        .logo { width: 140px; height: auto; margin-bottom: 20px; }
+        .langs { margin-top: 26px; font-size: .95rem; }
+        .langs a { color: #fff; font-weight: 700; margin: 0 8px; }
+        a:focus-visible { outline: 3px solid #FFD93D; outline-offset: 3px; }
     </style>
 </head>
 <body>
-    <img src="ZAYDIOLOGO.webp?v=3" alt="Zaydio kids music" class="logo" width="140" height="93" onerror="this.src='ZAYDIOLOGO.png?v=3'">
-    <div class="error-code">404</div>
-    <h1 style="font-family:'Fredoka',sans-serif;">This page went on an adventure!</h1>
-    <p style="max-width:400px;opacity:0.95;">Let&rsquo;s get you back to the music.</p>
-    <a href="/" class="error-nav" style="display:inline-block;margin-top:16px;">&#127925; Back to Home</a>
+    <img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio kids music" class="logo" width="150" height="100" onerror="this.src='/ZAYDIOLOGO.png?v=3'">
+    <div class="error-code" aria-hidden="true">404</div>
+    <h1>This page went on an adventure!</h1>
+    <p>We looked under every leaf. Let&rsquo;s get you back to the music.</p>
+    <a href="/" class="home-btn">&#127925; Back to Zaydio</a>
     <nav class="error-nav" aria-label="Helpful links">
-        <a href="/">Home</a>
+        <a href="/music.html">Music</a>
         <a href="/videos.html">Videos</a>
         <a href="/blog/">Blog</a>
         <a href="/parents.html">For Families</a>
-        <a href="/privacy.html">Privacy</a>
-        <a href="/albums/everybody-sing.html">Everybody Sing</a>
-        <a href="/albums/the-new-abcs.html">The New ABCs</a>
-        <a href="/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
-        <a href="/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
     </nav>
+    <p class="langs">
+        <a href="/es/" lang="es" hreflang="es">Español</a>
+        <a href="/hi/" lang="hi" hreflang="hi">हिन्दी</a>
+        <a href="/he/" lang="he" hreflang="he" dir="rtl">עברית</a>
+    </p>
 </body>
 </html>

@@ -131,7 +131,7 @@ export function renderHomeBlogItems(
     `${indent}<li>`,
     `${indent}    <a href="${p.path}" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">${escapeHtml(p.title)}</a>`,
     `${indent}    <p class="mb-1" style="color:var(--p-color);">${escapeHtml(p.description)}</p>`,
-    `${indent}    <time datetime="${p.datePublished}" style="font-size:0.9rem;opacity:0.75;">${visibleDate(p)}</time>`,
+    `${indent}    <time datetime="${p.datePublished}" style="font-size:0.9rem;color:#5c6361;">${visibleDate(p)}</time>`,
     `${indent}</li>`,
   ].join("\n")).join("\n");
 }

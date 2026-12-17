@@ -49,7 +49,7 @@ const PILL_ARIA: Record<SiteLang, string> = {
   he: "לקרוא בשפה אחרת",
 };
 export const LANG_PILL_JS_VERSION = "1";
-export const LANG_PILL_CSS_VERSION = "1";
+export const LANG_PILL_CSS_VERSION = "2";
 
 const FONT_LINKS: Partial<Record<SiteLang, string>> = {
   hi: `<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
@@ -367,21 +367,22 @@ function withPrivacyNote(html: string, page: string, lang: SiteLang): string {
   );
 }
 
+/** The menu bar's logo link: the pill goes right after it, inside the navbar. */
+const NAV_BRAND = /^([ \t]*)<a class="navbar-brand[^"]*"[^>]*>[\s\S]*?<\/a>[ \t]*$/m;
+
 function withPill(html: string, page: string, lang: SiteLang): string {
+  // Remove any existing pill (older builds placed it above the page heading).
   const begin = html.indexOf(SITE_PILL_BEGIN);
   if (begin !== -1) {
     const end = html.indexOf(SITE_PILL_END, begin) + SITE_PILL_END.length;
     const lineStart = html.lastIndexOf("\n", begin) + 1;
-    const indent = html.slice(lineStart, begin);
-    return html.slice(0, begin) + region(page, lang, indent).trimStart() + html.slice(end);
+    const after = html.indexOf("\n", end);
+    html = html.slice(0, lineStart) + html.slice(after + 1);
   }
-  // Homepage: above the welcome video. Other pages: directly above the first <h1>.
-  const anchor = page === "index.html"
-    ? /^([ \t]*)<div class="row align-items-center welcome-open__row">/m
-    : /^([ \t]*)<h1[\s>]/m;
-  const m = anchor.exec(html);
-  if (!m) throw new Error(`${page}: nowhere to place the language pill`);
-  return html.slice(0, m.index) + region(page, lang, m[1]) + "\n" + html.slice(m.index);
+  const m = NAV_BRAND.exec(html);
+  if (!m) throw new Error(`${page}: no navbar logo to place the language pill after`);
+  const at = m.index + m[0].length;
+  return html.slice(0, at) + "\n" + region(page, lang, m[1]) + html.slice(at);
 }
 
 function region(page: string, lang: SiteLang, indent: string): string {

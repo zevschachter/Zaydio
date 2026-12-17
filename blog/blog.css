@@ -718,3 +718,64 @@ nav.lang-pill a.lang-pill-option:hover {
 [dir="rtl"] .lang-pill-option[lang="es"] {
   direction: ltr;
 }
+
+/* Language pill in the menu bar (all pages). On desktop it sits at the far
+   end of the menu; on phones it shows short labels next to the menu button. */
+.navbar .lang-pill {
+  order: 2;
+  flex: 0 0 auto;
+  margin: 0;
+  margin-inline-start: auto;
+  padding: 3px;
+  border-width: 1.5px;
+  box-shadow: none;
+  width: auto;
+}
+.navbar .navbar-toggler { order: 3; margin-inline-start: 10px; }
+.navbar .navbar-collapse { order: 4; }
+.navbar .lang-pill-option {
+  min-height: 34px;
+  min-width: 0;
+  padding: 0.2rem 0.75rem;
+  font-size: 0.85rem;
+}
+.navbar .lang-pill-thumb { top: 3px; bottom: 3px; }
+@media (min-width: 992px) {
+  .navbar .lang-pill { order: 5; margin-inline-start: 16px; }
+}
+@media (max-width: 991.98px) {
+  .navbar .lang-pill-option {
+    font-size: 0;
+    min-height: 32px;
+    padding: 0 0.6rem;
+  }
+  .navbar .lang-pill-option::before {
+    font-size: 0.8rem;
+    line-height: 1;
+  }
+  .navbar .lang-pill-option[lang="en"]::before { content: "EN"; content: "EN" / ""; }
+  .navbar .lang-pill-option[lang="es"]::before { content: "ES"; content: "ES" / ""; }
+  .navbar .lang-pill-option[lang="hi"]::before { content: "हि"; content: "हि" / ""; }
+  .navbar .lang-pill-option[lang="he"]::before { content: "עב"; content: "עב" / ""; }
+}
+@media (max-width: 359.98px) {
+  .navbar .lang-pill-option { padding: 0 0.45rem; }
+  .navbar .navbar-brand-image { max-width: 72px; height: auto; }
+}
+
+/* Readability: WhatsApp share button and boilerplate links meet WCAG AA */
+.blog-whatsapp { color: #062e16 !important; }
+.blog-boilerplate a { color: #135f5a; }
+
+/* Bigger tap targets for breadcrumbs and series links on phones */
+.blog-breadcrumb a,
+.seo-breadcrumb a {
+  display: inline-block;
+  padding: 8px 2px;
+}
+.blog-series a {
+  display: inline-block;
+  min-width: 32px;
+  padding: 6px 8px;
+  text-align: center;
+}
