@@ -21,6 +21,7 @@
 
 import { posix } from "https://deno.land/std@0.208.0/path/mod.ts";
 import { absolutePostUrl, BLOG_POSTS, type BlogPost } from "./blog_posts.ts";
+import { POST_TOPICS } from "./blog_topics.ts";
 
 /** Release schedule timezone: visible dates are the publish date here. */
 export const PUBLISH_TIME_ZONE = "America/Los_Angeles";
@@ -127,13 +128,23 @@ export function renderHomeBlogItems(
     .filter((p) => p.lang === lang)
     .sort((a, b) => publishInstant(b) - publishInstant(a))
     .slice(0, 3);
-  return posts.map((p) => [
-    `${indent}<li>`,
-    `${indent}    <a href="${p.path}" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">${escapeHtml(p.title)}</a>`,
-    `${indent}    <p class="mb-1" style="color:var(--p-color);">${escapeHtml(p.description)}</p>`,
-    `${indent}    <time datetime="${p.datePublished}" style="font-size:0.9rem;color:#5c6361;">${visibleDate(p)}</time>`,
-    `${indent}</li>`,
-  ].join("\n")).join("\n");
+  return posts.map((p) => {
+    const t = POST_TOPICS[p.path];
+    const card = t ? t.card : "/og-image.jpg";
+    const lines = [
+      `${indent}<li class="home-blog-card">`,
+      `${indent}    <a class="home-blog-card__img" href="${p.path}" tabindex="-1" aria-hidden="true"><img src="${card}" alt="" width="600" height="315" loading="lazy" decoding="async"></a>`,
+    ];
+    if (t) {
+      lines.push(`${indent}    <span class="home-blog-card__tag" style="background:${t.color}">${escapeHtml(t.tag)}</span>`);
+    }
+    lines.push(
+      `${indent}    <a class="home-blog-card__title" href="${p.path}">${escapeHtml(p.title)}</a>`,
+      `${indent}    <time datetime="${p.datePublished}">${visibleDate(p)}</time>`,
+      `${indent}</li>`,
+    );
+    return lines.join("\n");
+  }).join("\n");
 }
 
 function withHomeBlogItems(html: string, now: Date): string {

@@ -5966,3 +5966,36 @@ video.album-cover-img {
 .btn-subscribe { color: #a8460d !important; }
 .signup-btn, .parents-page .mt-3 > a { background-color: #a8460d; }
 .seo-breadcrumb a { display: inline-block; padding: 8px 2px; }
+
+/* Homepage "From the Blog": three image cards with a topic tag */
+.home-blog-grid { display: grid; grid-template-columns: 1fr; gap: 1.25rem; }
+@media (min-width: 768px) { .home-blog-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+.home-blog-card {
+  display: flex; flex-direction: column; background: #fff; border-radius: 18px; overflow: hidden;
+  border: 2px solid rgba(26, 26, 46, 0.08); box-shadow: 0 6px 20px rgba(26, 26, 46, 0.06);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.home-blog-card:hover { transform: translateY(-3px); border-color: #4ECDC4; box-shadow: 0 12px 28px rgba(78, 205, 196, 0.22); }
+.home-blog-card__img { display: block; aspect-ratio: 1200 / 630; background: #FFF9E6; }
+.home-blog-card__img img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.home-blog-card__tag {
+  align-self: flex-start; margin: 0.85rem 1rem 0.35rem; padding: 0.15rem 0.7rem; border-radius: 999px;
+  color: #fff; font-family: var(--heading-font-family); font-weight: 700; font-size: 0.8rem; line-height: 1.5;
+}
+.home-blog-card__title {
+  margin: 0 1rem 0.5rem; font-family: var(--heading-font-family); font-weight: 700; font-size: 1.1rem;
+  line-height: 1.25; color: #1a1a2e; text-decoration: none;
+}
+.home-blog-card__title:hover { color: #1a7f78; text-decoration: underline; }
+.home-blog-card time { margin: auto 1rem 1rem; font-size: 0.85rem; color: #5c6361; }
+
+/* "Zaydio speaks your language" strip */
+.home-langs-actions .home-lang-btn { background: #fff; color: #1a1a2e; border: 2px solid #4ECDC4; min-width: 8.5rem; }
+.home-langs-actions .home-lang-btn:hover { background: #4ECDC4; color: #1a1a2e; }
+.home-langs-actions .home-lang-btn[aria-current="page"] { background: #1a7f78; border-color: #1a7f78; color: #fff; }
+.home-langs-yt { margin: 16px 0 0 !important; font-size: 0.95rem !important; }
+.home-langs-yt a { color: #1a7f78; font-weight: 700; }
+
+/* Cookie banner: readable white text on a deeper gradient */
+.consent-banner { background: linear-gradient(90deg, #5847d6, #1a7f78); }
+.consent-banner__text { color: #fff !important; }

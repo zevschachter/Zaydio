@@ -625,7 +625,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "From Reward to Routine: How Songs Can Help Kids Do Hard Things on Their Own",
     description:
-      "A song after the task is step one. Research shows songs can also become part of the task, helping kids do routines more independently. How to make the shift at home.",
+      "A song after the task is step one. Songs can also become part of the task, helping kids do routines more on their own. How to make the shift at home.",
     datePublished: "2026-12-15",
   },
   {
@@ -634,7 +634,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "De premio a rutina: cómo las canciones ayudan a los niños a hacer cosas difíciles por sí mismos",
     description:
-      "Una canción después de la tarea es el primer paso. La investigación muestra que las canciones también pueden ser parte de la tarea y ayudar a los niños a hacer sus rutinas con más independencia.",
+      "Una canción después de la tarea es el primer paso. Las canciones también pueden ser parte de la tarea y dar a los niños más independencia.",
     datePublished: "2026-12-15",
   },
   {
@@ -661,7 +661,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Why a Song Can Beat a Sticker: What Brain Science Says About Music as a Reward",
     description:
-      "Music lights up the brain’s reward system — even before the best part starts. What the research says, how therapists find a child’s true favorite, and a “song taste test” game to try at home.",
+      "Music lights up the brain’s reward system before the best part even starts. What research says, and a “song taste test” game to try at home.",
     datePublished: "2026-12-13",
   },
   {
@@ -670,7 +670,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Por qué una canción puede motivar más que una calcomanía: lo que dice la ciencia del cerebro",
     description:
-      "La música activa el sistema de recompensa del cerebro, incluso antes de que llegue la mejor parte. Qué dice la investigación, cómo los terapeutas descubren el verdadero favorito de un niño y un juego de “cata de canciones” para casa.",
+      "La música activa el sistema de recompensa del cerebro antes de la mejor parte. Qué dice la investigación y un juego de “cata de canciones”.",
     datePublished: "2026-12-13",
   },
   {
@@ -706,7 +706,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Primero la tarea, luego Zaydio: la ciencia detrás de la “regla de la abuela”",
     description:
-      "Por qué “primero esto, luego tu canción favorita” funciona hasta con los niños más tercos: el principio de Premack explicado para familias, con una idea de tarjeta Primero/Luego.",
+      "Por qué “primero esto, luego tu canción favorita” funciona hasta con los niños más tercos: el principio de Premack explicado para familias.",
     datePublished: "2026-12-02",
   },
   {
@@ -740,7 +740,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/es/blog/cantarle-a-mi-bebe-si-canto-mal/",
     title: "¿Cantarle a mi bebé si canto mal? Por qué tu hijo prefiere tu voz de todos modos",
     description:
-      "Los bebés no califican el tono. La investigación sobre por qué tu canto imperfecto y desafinado es exactamente lo que tu hijo quiere oír — y lo que las grabaciones no pueden reemplazar.",
+      "Los bebés no califican el tono. Por qué tu canto imperfecto es justo lo que tu hijo quiere oír, y lo que las grabaciones no pueden reemplazar.",
     datePublished: "2026-08-10",
   },
   {
@@ -808,7 +808,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/es/blog/por-que-mi-hijo-quiere-la-misma-cancion/",
     title: "Por qué mi hijo quiere la misma canción una y otra vez (no es tortura: es aprendizaje)",
     description:
-      "La reproducción número 40 hace más por el cerebro de tu hijo que la primera. La ciencia de por qué los niños piden repetición — y por qué (casi siempre) conviene ceder.",
+      "La reproducción número 40 hace más por el cerebro de tu hijo que la primera. Por qué los niños piden repetición y por qué conviene ceder.",
     datePublished: "2026-07-29",
   },
   {
@@ -842,7 +842,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/es/blog/ensenar-ingles-a-ninos-con-canciones/",
     title: "Enseñar inglés a niños con canciones (lo que sí funciona)",
     description:
-      "Las canciones son la puerta más fácil al inglés para niños pequeños — pero solo si tú también cantas. La investigación sobre la exposición temprana, explicada con honestidad.",
+      "Las canciones son la puerta más fácil al inglés para niños pequeños, pero solo si tú también cantas. Lo que dice la investigación, con honestidad.",
     datePublished: "2026-07-26",
   },
   {
@@ -876,7 +876,7 @@ export const BLOG_POSTS: BlogPost[] = [
     path: "/es/blog/los-sonidos-de-animales-cuentan-como-palabras/",
     title: "¿Los sonidos de animales cuentan como palabras? Sí, y por qué es una gran noticia",
     description:
-      'Los terapeutas del habla cuentan "muu" y "guau" como palabras reales. La ciencia detrás de por qué los sonidos de animales llegan primero — y cómo las canciones de la granja ayudan a hablar.',
+      "Los terapeutas del habla cuentan “muu” y “guau” como palabras. Por qué los sonidos de animales llegan primero y cómo ayudan las canciones.",
     datePublished: "2026-07-21",
   },
   {

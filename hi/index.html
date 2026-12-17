@@ -55,7 +55,7 @@
 
         <link href="/bootstrap-icons.css?v=5.1" rel="stylesheet">
 
-        <link href="/zaydio.css?v=12.4" rel="stylesheet">
+        <link href="/zaydio.css?v=12.5" rel="stylesheet">
     <link href="/lang-pill.css?v=2" rel="stylesheet">
     <!-- lang-fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
@@ -531,46 +531,6 @@
                 </div>
             </div>
 
-            <!-- "From the Blog": main.ts fills in the 3 newest live posts from blog_posts.ts -->
-            <section class="home-blog-strip section-padding" aria-labelledby="home-blog-heading" style="background:#FFF9E6;">
-                <div class="container" style="max-width:760px;">
-                    <h2 id="home-blog-heading" class="mb-4" style="font-family:var(--heading-font-family);">ब्लॉग से</h2>
-                    <ul class="list-unstyled mb-4" style="display:grid;gap:1.25rem;">
-                        <!-- BEGIN home-blog-posts: rendered per request by publish_gate.ts from blog_posts.ts -->
-                        <li>
-                            <a href="/hi/blog/inaam-se-routine-tak/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">इनाम से रूटीन तक: गाने बच्चों को मुश्किल काम खुद करने में कैसे मदद करते हैं</a>
-                            <p class="mb-1" style="color:var(--p-color);">काम के बाद गाना पहला कदम है। रिसर्च बताती है कि गाना काम का हिस्सा भी बन सकता है, जिससे बच्चे अपने रूटीन ज़्यादा खुद से करते हैं। घर पर यह बदलाव कैसे लाएँ, जानिए।</p>
-                            <time datetime="2026-12-15" style="font-size:0.9rem;opacity:0.75;">15 दिसंबर 2026</time>
-                        </li>
-                        <li>
-                            <a href="/hi/blog/gaana-sticker-se-behtar-inaam/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">गाना स्टिकर से बेहतर इनाम क्यों: ब्रेन साइंस क्या कहती है</a>
-                            <p class="mb-1" style="color:var(--p-color);">संगीत दिमाग के रिवॉर्ड सिस्टम को जगा देता है — सबसे अच्छा हिस्सा शुरू होने से पहले ही। रिसर्च क्या कहती है, थेरेपिस्ट बच्चे का असली पसंदीदा गाना कैसे पहचानते हैं, और घर पर खेलने के लिए एक “सॉन्ग टेस्ट” गेम।</p>
-                            <time datetime="2026-12-13" style="font-size:0.9rem;opacity:0.75;">13 दिसंबर 2026</time>
-                        </li>
-                        <li>
-                            <a href="/hi/blog/pehle-kaam-phir-zaydio/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">पहले काम, फिर Zaydio: “दादी के नियम” के पीछे 60 साल पुरानी साइंस</a>
-                            <p class="mb-1" style="color:var(--p-color);">“पहले यह, फिर तुम्हारा पसंदीदा गाना” सबसे ज़िद्दी बच्चों पर भी क्यों काम करता है — पेरेंट्स के लिए आसान भाषा में प्रीमैक सिद्धांत, साथ में प्रिंट करने लायक First/Then आइडिया।</p>
-                            <time datetime="2026-12-02" style="font-size:0.9rem;opacity:0.75;">2 दिसंबर 2026</time>
-                        </li>
-                        <!-- END home-blog-posts -->
-                    </ul>
-                    <p class="mb-0"><a href="/hi/blog/" style="font-weight:700;">सारी पोस्ट पढ़ें &rarr;</a></p>
-                </div>
-            </section>
-
-            <section class="home-espanol-strip" aria-labelledby="home-espanol-heading">
-                <div class="container">
-                    <div class="home-espanol-card" lang="es">
-                        <h2 id="home-espanol-heading">स्पेनिश बोलते हैं? &#127926;</h2>
-                        <p>Zaydio स्पेनिश में भी गाता है। वही गाने, वही दोस्त &mdash; स्पेनिश में वीडियो और पेरेंट्स के लिए स्पेनिश ब्लॉग के साथ।</p>
-                        <div class="home-espanol-actions">
-                            <a href="/es/blog/" class="home-espanol-btn home-espanol-btn--blog" aria-label="Zaydio का स्पेनिश ब्लॉग पढ़ें">स्पेनिश ब्लॉग</a>
-                            <a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer" class="home-espanol-btn home-espanol-btn--youtube" aria-label="YouTube पर Zaydio का स्पेनिश चैनल देखें">YouTube स्पेनिश में</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <section class="events-section section-bg section-padding reveal" id="section_4" aria-labelledby="latest-video-heading">
                 <div class="container">
                     <div class="row">
@@ -605,6 +565,50 @@
                     </div>
                 </div>
             </section>
+
+            <!-- "From the Blog": main.ts fills in the 3 newest live posts from blog_posts.ts -->
+            <section class="home-blog-strip section-padding" aria-labelledby="home-blog-heading" style="background:#FFF9E6;">
+                <div class="container">
+                    <h2 id="home-blog-heading" class="mb-4" style="font-family:var(--heading-font-family);">ब्लॉग से</h2>
+                    <ul class="list-unstyled mb-4 home-blog-grid">
+                        <!-- BEGIN home-blog-posts: rendered per request by publish_gate.ts from blog_posts.ts -->
+                        <li>
+                            <a href="/hi/blog/inaam-se-routine-tak/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">इनाम से रूटीन तक: गाने बच्चों को मुश्किल काम खुद करने में कैसे मदद करते हैं</a>
+                            <p class="mb-1" style="color:var(--p-color);">काम के बाद गाना पहला कदम है। रिसर्च बताती है कि गाना काम का हिस्सा भी बन सकता है, जिससे बच्चे अपने रूटीन ज़्यादा खुद से करते हैं। घर पर यह बदलाव कैसे लाएँ, जानिए।</p>
+                            <time datetime="2026-12-15" style="font-size:0.9rem;opacity:0.75;">15 दिसंबर 2026</time>
+                        </li>
+                        <li>
+                            <a href="/hi/blog/gaana-sticker-se-behtar-inaam/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">गाना स्टिकर से बेहतर इनाम क्यों: ब्रेन साइंस क्या कहती है</a>
+                            <p class="mb-1" style="color:var(--p-color);">संगीत दिमाग के रिवॉर्ड सिस्टम को जगा देता है — सबसे अच्छा हिस्सा शुरू होने से पहले ही। रिसर्च क्या कहती है, थेरेपिस्ट बच्चे का असली पसंदीदा गाना कैसे पहचानते हैं, और घर पर खेलने के लिए एक “सॉन्ग टेस्ट” गेम।</p>
+                            <time datetime="2026-12-13" style="font-size:0.9rem;opacity:0.75;">13 दिसंबर 2026</time>
+                        </li>
+                        <li>
+                            <a href="/hi/blog/pehle-kaam-phir-zaydio/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">पहले काम, फिर Zaydio: “दादी के नियम” के पीछे 60 साल पुरानी साइंस</a>
+                            <p class="mb-1" style="color:var(--p-color);">“पहले यह, फिर तुम्हारा पसंदीदा गाना” सबसे ज़िद्दी बच्चों पर भी क्यों काम करता है — पेरेंट्स के लिए आसान भाषा में प्रीमैक सिद्धांत, साथ में प्रिंट करने लायक First/Then आइडिया।</p>
+                            <time datetime="2026-12-02" style="font-size:0.9rem;opacity:0.75;">2 दिसंबर 2026</time>
+                        </li>
+                        <!-- END home-blog-posts -->
+                    </ul>
+                    <p class="mb-0"><a href="/hi/blog/" style="font-weight:700;">सारी पोस्ट पढ़ें &rarr;</a></p>
+                </div>
+            </section>
+
+            <section class="home-espanol-strip home-langs-strip" aria-labelledby="home-langs-heading">
+                <div class="container">
+                    <div class="home-espanol-card">
+                        <h2 id="home-langs-heading">Zaydio आपकी भाषा बोलता है <span aria-hidden="true">&#127926;</span></h2>
+                        <p>इस साइट का हर पेज और हर ब्लॉग पोस्ट अंग्रेज़ी, स्पैनिश, हिन्दी और हिब्रू में है। वही गाने, वही दोस्त।</p>
+                        <div class="home-espanol-actions home-langs-actions">
+                            <a href="/" hreflang="en" lang="en" class="home-espanol-btn home-lang-btn">English</a>
+                            <a href="/es/" hreflang="es" lang="es" class="home-espanol-btn home-lang-btn">Español</a>
+                            <a href="/hi/" hreflang="hi" lang="hi" class="home-espanol-btn home-lang-btn" aria-current="page">हिन्दी</a>
+                            <a href="/he/" hreflang="he" lang="he" dir="rtl" class="home-espanol-btn home-lang-btn">עברית</a>
+                        </div>
+                        <p class="home-langs-yt"><a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer">YouTube पर Zaydio en Español</a></p>
+                    </div>
+                </div>
+            </section>
+
 
 
             <!-- Wavy transition: light yellow into teal -->

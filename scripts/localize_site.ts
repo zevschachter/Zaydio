@@ -264,7 +264,8 @@ export function localizeHtml(src: string, page: string, lang: SiteLang, dict: Di
       }
       if (/^<a\b/i.test(tok)) {
         const v = attr(tok, "href");
-        if (v !== null) tok = setAttr(tok, "href", localizeHref(v, lang, page));
+        // Links with hreflang already point at a specific language: leave them.
+        if (v !== null && attr(tok, "hreflang") === null) tok = setAttr(tok, "href", localizeHref(v, lang, page));
       } else if (/^<link\b/i.test(tok)) {
         const v = attr(tok, "href");
         if (v !== null) tok = setAttr(tok, "href", absolutize(v, page));
@@ -292,6 +293,8 @@ export function localizeHtml(src: string, page: string, lang: SiteLang, dict: Di
   let html = out.join("");
   html = withHead(html, page, lang);
   html = withPill(html, page, lang);
+  html = html.replace(/(<a\b[^>]*\bhreflang="([a-z]+)"[^>]*class="[^"]*\bhome-lang-btn\b[^"]*")( aria-current="page")?/g,
+    (_m, start: string, l: string) => l === lang ? `${start} aria-current="page"` : start);
   html = withPrivacyNote(html, page, lang);
   return html;
 }

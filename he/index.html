@@ -55,7 +55,7 @@
 
         <link href="/bootstrap-icons.css?v=5.1" rel="stylesheet">
 
-        <link href="/zaydio.css?v=12.4" rel="stylesheet">
+        <link href="/zaydio.css?v=12.5" rel="stylesheet">
     <link href="/lang-pill.css?v=2" rel="stylesheet">
     <!-- lang-fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Varela+Round&display=swap" rel="stylesheet">
@@ -530,46 +530,6 @@
                 </div>
             </div>
 
-            <!-- "From the Blog": main.ts fills in the 3 newest live posts from blog_posts.ts -->
-            <section class="home-blog-strip section-padding" aria-labelledby="home-blog-heading" style="background:#FFF9E6;">
-                <div class="container" style="max-width:760px;">
-                    <h2 id="home-blog-heading" class="mb-4" style="font-family:var(--heading-font-family);">מהבלוג</h2>
-                    <ul class="list-unstyled mb-4" style="display:grid;gap:1.25rem;">
-                        <!-- BEGIN home-blog-posts: rendered per request by publish_gate.ts from blog_posts.ts -->
-                        <li>
-                            <a href="/he/blog/mepras-lishigra/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">מפרס לשגרה: איך שירים עוזרים לילדים לעשות דברים קשים בעצמם</a>
-                            <p class="mb-1" style="color:var(--p-color);">שיר אחרי משימה הוא רק הצעד הראשון. מחקרים מראים ששירים יכולים להפוך לחלק מהמשימה עצמה ולעזור לילדים לעשות שגרות באופן עצמאי יותר. ככה עושים את המעבר בבית.</p>
-                            <time datetime="2026-12-15" style="font-size:0.9rem;opacity:0.75;">15 בדצמבר 2026</time>
-                        </li>
-                        <li>
-                            <a href="/he/blog/shir-menatzeach-madbeka/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">למה שיר יכול לנצח מדבקה: מה מדעי המוח אומרים על מוזיקה כפרס</a>
-                            <p class="mb-1" style="color:var(--p-color);">מוזיקה מדליקה את מערכת התגמול במוח — עוד לפני שהחלק הכי טוב מתחיל. מה המחקר אומר, איך מטפלים מגלים את השיר האהוב באמת על הילד, ומשחק “טעימת שירים” לנסות בבית.</p>
-                            <time datetime="2026-12-13" style="font-size:0.9rem;opacity:0.75;">13 בדצמבר 2026</time>
-                        </li>
-                        <li>
-                            <a href="/he/blog/kodem-mesima-az-zaydio/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">קודם משימה, אחר כך Zaydio: המדע בן 60 השנה שמאחורי “חוק סבתא”</a>
-                            <p class="mb-1" style="color:var(--p-color);">למה “קודם זה, ואז השיר האהוב עליך” עובד אפילו על הילדים הכי עקשנים — עקרון פרימק בהסבר להורים, עם רעיון ללוח “קודם/אחר כך” להדפסה.</p>
-                            <time datetime="2026-12-02" style="font-size:0.9rem;opacity:0.75;">2 בדצמבר 2026</time>
-                        </li>
-                        <!-- END home-blog-posts -->
-                    </ul>
-                    <p class="mb-0"><a href="/he/blog/" style="font-weight:700;">לכל הפוסטים &larr;</a></p>
-                </div>
-            </section>
-
-            <section class="home-espanol-strip" aria-labelledby="home-espanol-heading">
-                <div class="container">
-                    <div class="home-espanol-card" lang="es">
-                        <h2 id="home-espanol-heading">מדברים ספרדית? &#127926;</h2>
-                        <p>Zaydio שר גם בספרדית. אותם שירים, אותם חברים &mdash; עם סרטונים ובלוג להורים בספרדית.</p>
-                        <div class="home-espanol-actions">
-                            <a href="/es/blog/" class="home-espanol-btn home-espanol-btn--blog" aria-label="לבלוג של Zaydio בספרדית">הבלוג בספרדית</a>
-                            <a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer" class="home-espanol-btn home-espanol-btn--youtube" aria-label="לערוץ היוטיוב של Zaydio בספרדית">YouTube בספרדית</a>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
             <section class="events-section section-bg section-padding reveal" id="section_4" aria-labelledby="latest-video-heading">
                 <div class="container">
                     <div class="row">
@@ -604,6 +564,50 @@
                     </div>
                 </div>
             </section>
+
+            <!-- "From the Blog": main.ts fills in the 3 newest live posts from blog_posts.ts -->
+            <section class="home-blog-strip section-padding" aria-labelledby="home-blog-heading" style="background:#FFF9E6;">
+                <div class="container">
+                    <h2 id="home-blog-heading" class="mb-4" style="font-family:var(--heading-font-family);">מהבלוג</h2>
+                    <ul class="list-unstyled mb-4 home-blog-grid">
+                        <!-- BEGIN home-blog-posts: rendered per request by publish_gate.ts from blog_posts.ts -->
+                        <li>
+                            <a href="/he/blog/mepras-lishigra/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">מפרס לשגרה: איך שירים עוזרים לילדים לעשות דברים קשים בעצמם</a>
+                            <p class="mb-1" style="color:var(--p-color);">שיר אחרי משימה הוא רק הצעד הראשון. מחקרים מראים ששירים יכולים להפוך לחלק מהמשימה עצמה ולעזור לילדים לעשות שגרות באופן עצמאי יותר. ככה עושים את המעבר בבית.</p>
+                            <time datetime="2026-12-15" style="font-size:0.9rem;opacity:0.75;">15 בדצמבר 2026</time>
+                        </li>
+                        <li>
+                            <a href="/he/blog/shir-menatzeach-madbeka/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">למה שיר יכול לנצח מדבקה: מה מדעי המוח אומרים על מוזיקה כפרס</a>
+                            <p class="mb-1" style="color:var(--p-color);">מוזיקה מדליקה את מערכת התגמול במוח — עוד לפני שהחלק הכי טוב מתחיל. מה המחקר אומר, איך מטפלים מגלים את השיר האהוב באמת על הילד, ומשחק “טעימת שירים” לנסות בבית.</p>
+                            <time datetime="2026-12-13" style="font-size:0.9rem;opacity:0.75;">13 בדצמבר 2026</time>
+                        </li>
+                        <li>
+                            <a href="/he/blog/kodem-mesima-az-zaydio/" style="font-family:var(--heading-font-family);font-weight:700;font-size:1.15rem;color:inherit;text-decoration:underline;">קודם משימה, אחר כך Zaydio: המדע בן 60 השנה שמאחורי “חוק סבתא”</a>
+                            <p class="mb-1" style="color:var(--p-color);">למה “קודם זה, ואז השיר האהוב עליך” עובד אפילו על הילדים הכי עקשנים — עקרון פרימק בהסבר להורים, עם רעיון ללוח “קודם/אחר כך” להדפסה.</p>
+                            <time datetime="2026-12-02" style="font-size:0.9rem;opacity:0.75;">2 בדצמבר 2026</time>
+                        </li>
+                        <!-- END home-blog-posts -->
+                    </ul>
+                    <p class="mb-0"><a href="/he/blog/" style="font-weight:700;">לכל הפוסטים &larr;</a></p>
+                </div>
+            </section>
+
+            <section class="home-espanol-strip home-langs-strip" aria-labelledby="home-langs-heading">
+                <div class="container">
+                    <div class="home-espanol-card">
+                        <h2 id="home-langs-heading">Zaydio מדבר בשפה שלכם <span aria-hidden="true">&#127926;</span></h2>
+                        <p>כל עמוד באתר וכל פוסט בבלוג זמינים באנגלית, בספרדית, בהינדי ובעברית. אותם שירים, אותם חברים.</p>
+                        <div class="home-espanol-actions home-langs-actions">
+                            <a href="/" hreflang="en" lang="en" class="home-espanol-btn home-lang-btn">English</a>
+                            <a href="/es/" hreflang="es" lang="es" class="home-espanol-btn home-lang-btn">Español</a>
+                            <a href="/hi/" hreflang="hi" lang="hi" class="home-espanol-btn home-lang-btn">हिन्दी</a>
+                            <a href="/he/" hreflang="he" lang="he" dir="rtl" class="home-espanol-btn home-lang-btn" aria-current="page">עברית</a>
+                        </div>
+                        <p class="home-langs-yt"><a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer">Zaydio en Español ביוטיוב</a></p>
+                    </div>
+                </div>
+            </section>
+
 
 
             <!-- Wavy transition: light yellow into teal -->

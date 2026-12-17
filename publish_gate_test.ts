@@ -109,8 +109,10 @@ Deno.test("a scheduled post is hidden everywhere, then appears at its time", asy
 
 Deno.test("homepage lists the 3 newest live English posts", () => {
   const html = renderHomeBlogItems(new Date("2026-12-15T12:00:00Z"));
-  const hrefs = [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]);
+  // Each card links its image and its title to the post.
+  const hrefs = [...new Set([...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]))];
   assertEquals(hrefs.length, 3);
+  assertEquals((html.match(/class="home-blog-card"/g) ?? []).length, 3);
   for (const href of hrefs) {
     const post = BLOG_POSTS.find((p) => p.path === href)!;
     assertEquals(post.lang, "en");
