@@ -49,7 +49,7 @@ const PILL_ARIA: Record<SiteLang, string> = {
   he: "לקרוא בשפה אחרת",
 };
 export const LANG_PILL_JS_VERSION = "1";
-export const LANG_PILL_CSS_VERSION = "2";
+export const LANG_PILL_CSS_VERSION = "3";
 
 const FONT_LINKS: Partial<Record<SiteLang, string>> = {
   hi: `<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">

@@ -743,7 +743,7 @@ nav.lang-pill a.lang-pill-option:hover {
 @media (min-width: 992px) {
   .navbar .lang-pill { order: 5; margin-inline-start: 16px; }
 }
-@media (max-width: 991.98px) {
+@media (max-width: 1279.98px) {
   .navbar .lang-pill-option {
     font-size: 0;
     min-height: 32px;
@@ -833,3 +833,6 @@ nav.lang-pill a.lang-pill-option:hover {
   margin-top: auto;
   padding-top: 0.25rem;
 }
+
+/* Keep the logo from being squeezed (and overlapping the menu) on laptops */
+.navbar .navbar-brand { flex-shrink: 0; }
