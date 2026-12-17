@@ -53,6 +53,27 @@
     }
   }
 
+  function copy(key, title) {
+    var lv = globalThis.ZAYDIO_LATEST_VIDEO || {};
+    var lang = (document.documentElement.lang || "en").slice(0, 2);
+    var set = (lv.i18n && (lv.i18n[lang] || lv.i18n.en)) || {};
+    var fallback = {
+      play: "Play {t} video",
+      alt: "{t} — Zaydio music video",
+      watch: "Watch {t} on YouTube",
+      outNow: "{t} — Out Now!",
+    };
+    var tpl = set[key] || fallback[key] || "{t}";
+    return tpl.replace("{t}", title);
+  }
+
+  function localDescription(data) {
+    var lv = globalThis.ZAYDIO_LATEST_VIDEO || {};
+    var lang = (document.documentElement.lang || "en").slice(0, 2);
+    var set = lv.i18n && lv.i18n[lang];
+    return (set && set.description) || data.description;
+  }
+
   function escapeAttr(text) {
     return String(text)
       .replace(/&/g, "&amp;")
@@ -119,8 +140,8 @@
       stage.appendChild(previewHost);
     }
 
-    button.setAttribute("aria-label", "Play " + title + " video");
-    img.alt = title + " — Zaydio music video";
+    button.setAttribute("aria-label", copy("play", title));
+    img.alt = copy("alt", title);
     img.width = 1280;
     img.height = 720;
     img.src = thumbUrl;
@@ -330,8 +351,8 @@
         encodeURIComponent(data.id) +
         "?autoplay=1&rel=0&modestbranding=1&playsinline=1\" " +
         'title="' +
-        escapeAttr(title) +
-        ' — Zaydio music video" ' +
+        escapeAttr(copy("alt", title)) +
+        '" ' +
         'allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" ' +
         "allowfullscreen></iframe>";
     }
@@ -367,16 +388,17 @@
     var watchUrl = data.url || "https://www.youtube.com/watch?v=" + data.id;
 
     if (titleEl) titleEl.textContent = data.title;
-    if (descEl && data.description) descEl.textContent = data.description;
+    var desc = localDescription(data);
+    if (descEl && desc) descEl.textContent = desc;
     if (watchEl) {
       watchEl.href = watchUrl;
-      watchEl.setAttribute("aria-label", "Watch " + data.title + " on YouTube");
+      watchEl.setAttribute("aria-label", copy("watch", data.title));
     }
-    if (featuredTitle) featuredTitle.textContent = data.title + " — Out Now!";
-    if (featuredDesc && data.description) featuredDesc.textContent = data.description;
+    if (featuredTitle) featuredTitle.textContent = copy("outNow", data.title);
+    if (featuredDesc && desc) featuredDesc.textContent = desc;
     if (featuredWatch) {
       featuredWatch.href = watchUrl;
-      featuredWatch.textContent = "Watch " + data.title + " on YouTube";
+      featuredWatch.textContent = copy("watch", data.title);
     }
     if (heroTitle) heroTitle.textContent = data.title;
     if (heroLabel) heroLabel.hidden = false;

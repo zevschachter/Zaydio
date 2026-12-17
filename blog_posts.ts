@@ -524,7 +524,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "इनाम से routine तक: गाने बच्चों को मुश्किल काम खुद करना कैसे सिखाते हैं",
     description:
       "काम के बाद गाना पहला कदम है। रिसर्च बताती है कि गाना काम का हिस्सा बनकर बच्चे को routine खुद करना सिखा सकता है। bacche ki routine kaise banaye",
-    datePublished: "2026-12-15",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -533,7 +533,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "מפרס לשגרה: איך שירים עוזרים לילדים לעשות דברים קשים בעצמם",
     description:
       "שיר אחרי המשימה הוא רק הצעד הראשון. מחקר מראה ששירים יכולים להפוך לחלק מהמשימה ולעזור לילדים לעשות שגרות בעצמם. איך עושים את המעבר בבית.",
-    datePublished: "2026-12-15",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -560,7 +560,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "गाना स्टिकर से बेहतर इनाम क्यों हो सकता है: संगीत और दिमाग़ का विज्ञान",
     description:
       "पसंदीदा गाना दिमाग़ के इनाम वाले सिस्टम को जगाता है, अच्छा हिस्सा आने से पहले ही। रिसर्च और घर पर “गाने का टेस्ट” खेल। bacchon ko inaam kya de",
-    datePublished: "2026-12-13",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -569,7 +569,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "למה שיר יכול לנצח מדבקה: מה מדעי המוח אומרים על מוזיקה כפרס",
     description:
       "מוזיקה מפעילה את מערכת התגמול במוח, עוד לפני הקטע הטוב. מה אומר המחקר, איך מוצאים את הפרס שהילד באמת אוהב, ומשחק “טעימת שירים” לבית.",
-    datePublished: "2026-12-13",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -596,7 +596,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "पहले काम, फिर Zaydio: “दादी के नियम” के पीछे का 60 साल पुराना विज्ञान",
     description:
       "“पहले यह, फिर तुम्हारा पसंदीदा गाना” ज़िद्दी बच्चों पर भी क्यों काम करता है: Premack principle आसान भाषा में। ziddi bacche se kaam kaise karwaye",
-    datePublished: "2026-12-02",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -605,7 +605,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "קודם משימה, אחר כך Zaydio: המדע בן 60 השנה שמאחורי “חוק סבתא”",
     description:
       "למה “קודם זה, ואחר כך השיר האהוב” עובד גם על הילדים הכי עקשנים: עקרון פרימק בהסבר להורים, עם רעיון לכרטיס “קודם / אחר כך”.",
-    datePublished: "2026-12-02",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -630,7 +630,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "अच्छा गाना ज़रूरी नहीं। सच में।",
     description:
       "बच्चे सुर नहीं परखते। रिसर्च बताती है कि आपका बेसुरा गाना ही आपके toddler को सबसे प्यारा लगता है। bacche ke liye gaana gana zaroori hai kya",
-    datePublished: "2026-08-10",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -639,7 +639,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "לא צריך לשיר טוב. באמת.",
     description:
       "תינוקות לא נותנים ציון על זיופים. מה אומר המחקר על למה השירה הלא מושלמת שלכם היא בדיוק מה שהפעוט רוצה לשמוע, ומה הקלטות לא יכולות להחליף.",
-    datePublished: "2026-08-10",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -664,7 +664,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Toddlers का screen time: बच्चों के videos बनाने वालों का ईमानदार जवाब",
     description:
       "हम toddlers के लिए music videos बनाते हैं। screen time पर रिसर्च क्या कहती है, और कब हमारे videos न चलाएं। bacchon ka screen time kitna hona chahiye",
-    datePublished: "2026-08-04",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -673,7 +673,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "זמן מסך בלי ייפוי: מבט כן מאנשים שעושים תוכן לפעוטות",
     description:
       "אנחנו עושים קליפים מוזיקליים לפעוטות. הנה הקריאה הכנה שלנו במחקר על זמן מסך, כולל מתי לא כדאי להשתמש בסרטונים שלנו.",
-    datePublished: "2026-08-04",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -698,7 +698,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "आपका toddler एक ही गाना बार-बार, बार-बार क्यों सुनना चाहता है",
     description:
       "40वीं बार गाना सुनना बच्चे के दिमाग़ के लिए पहली बार से ज़्यादा काम का है। दोहराव का विज्ञान। baccha ek hi gaana baar baar kyon sunta hai",
-    datePublished: "2026-07-29",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -707,7 +707,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "למה הפעוט שלכם רוצה את אותו שיר שוב, ושוב, ושוב",
     description:
       "ההשמעה ה-40 עושה למוח של הפעוט יותר מהראשונה. המדע שמאחורי הדרישה לחזרות, ולמה כדאי (בדרך כלל) להיכנע.",
-    datePublished: "2026-07-29",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -732,7 +732,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "गाने दूसरी भाषा का सबसे आसान दरवाज़ा हैं — पर उसमें सच में कदम कैसे रखें",
     description:
       "गाने toddler के लिए दूसरी भाषा का सबसे आसान रास्ता हैं, पर तभी जब आप भी साथ गाएं। रिसर्च ईमानदारी से समझी गई। bacche ko english kaise sikhaye",
-    datePublished: "2026-07-26",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -741,7 +741,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "שירים הם הדלת הכי קלה לשפה שנייה: ככה עוברים בה באמת",
     description:
       "שירים הם הדרך הכי קלה לשפה שנייה לפעוטות, אבל רק אם גם אתם שרים. המחקר על חשיפה דו-לשונית מוקדמת, מוסבר בכנות.",
-    datePublished: "2026-07-26",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -766,7 +766,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "क्या जानवरों की आवाज़ भी शब्द मानी जाती है? हाँ, और ये बहुत अच्छी ख़बर है",
     description:
       "Speech therapists \"मू\" और \"भौं-भौं\" को असली शब्द गिनते हैं। जानिए जानवरों की आवाज़ पहले क्यों आती है। baccha kab bolna shuru karta hai",
-    datePublished: "2026-07-21",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -775,7 +775,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "האם קולות של חיות נחשבים מילים? כן, וזו בשורה מצוינת",
     description:
       "קלינאי תקשורת סופרים \"מו\" ו\"הב\" כמילים אמיתיות. המדע שמסביר למה קולות של חיות מגיעים ראשונים, ואיך שירי חווה עוזרים לפעוטות לדבר.",
-    datePublished: "2026-07-21",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -800,7 +800,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "Alphabet गाने: बच्चे असल में ABCD कैसे सीखते हैं",
     description:
       "सिर्फ़ ABC गाने से अक्षर नहीं आते — पर गाना और ये 6 आसान तरीक़े मिलकर सिखा देते हैं। रिसर्च पर आधारित। bacche ko abcd kaise sikhaye",
-    datePublished: "2026-07-20",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -809,7 +809,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "שירי אותיות לפעוטות: איך ילדים באמת לומדים את האלף-בית",
     description:
       "שיר ה-ABC לבד לא ילמד אותיות, אבל שירה ועוד 6 טריקים פשוטים כן. איך פעוטות באמת לומדים את האלף-בית, על סמך מחקרי אוריינות.",
-    datePublished: "2026-07-20",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -834,7 +834,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "बच्चों को सुलाने के गाने: सोने से पहले की ऐसी musical routine जो सच में काम करे",
     description:
       "सोने के वक़्त रोज़ की जंग? लोरी और शांत गानों से toddler की bedtime routine बनाइए, sleep रिसर्च के साथ। bacche ko jaldi kaise sulaye",
-    datePublished: "2026-07-20",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -843,7 +843,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "שירי ערש לפעוטות: איך בונים שגרת הרגעה מוזיקלית שבאמת עובדת",
     description:
       "מלחמות השכבה? כך משתמשים בשירי ערש ובשירים רגועים כדי לבנות לפעוט שגרת הרגעה לפני השינה שבאמת עובדת, על סמך מחקרי שינה.",
-    datePublished: "2026-07-20",
+    datePublished: "2026-12-16",
   },
   {
     lang: "en",
@@ -868,7 +868,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "बच्चों को रंग सिखाने वाले गाने: 7 तरीक़े जो सच में काम करते हैं",
     description:
       "Toddler को रंग सिखाने की कोशिश? गानों वाली 7 आसान activities जो आप आज ही कर सकते हैं — न printables, न तैयारी। bacchon ko rang kaise sikhaye",
-    datePublished: "2026-07-19",
+    datePublished: "2026-12-16",
   },
   {
     lang: "he",
@@ -877,7 +877,7 @@ export const BLOG_POSTS: BlogPost[] = [
       "שירים ללימוד צבעים לפעוטות: 7 דרכים שבאמת עובדות",
     description:
       "מנסים ללמד את הפעוט צבעים? הנה 7 פעילויות פשוטות עם שירים שאפשר לעשות כבר היום, בלי דפי עבודה ובלי הכנות, רק מוזיקה ומשחק.",
-    datePublished: "2026-07-19",
+    datePublished: "2026-12-16",
   },
 ];
 

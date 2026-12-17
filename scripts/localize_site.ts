@@ -292,6 +292,7 @@ export function localizeHtml(src: string, page: string, lang: SiteLang, dict: Di
   let html = out.join("");
   html = withHead(html, page, lang);
   html = withPill(html, page, lang);
+  html = withPrivacyNote(html, page, lang);
   return html;
 }
 
@@ -346,6 +347,24 @@ export function renderSitePill(page: string, lang: SiteLang): string {
     `</nav>`,
     `<script defer src="/blog/lang-pill.js?v=${LANG_PILL_JS_VERSION}"></script>`,
   ].join("\n");
+}
+
+// Translated privacy pages point to the English version as the official one
+// until a legal review of the translations is done.
+const PRIVACY_NOTE: Record<string, string> = {
+  es: 'Esta es una traducción para tu comodidad. La versión oficial es la <a href="/privacy.html" hreflang="en" lang="en">Privacy Policy en inglés</a>; si hay alguna diferencia, prevalece el texto en inglés.',
+  hi: 'यह आपकी सुविधा के लिए किया गया अनुवाद है। आधिकारिक संस्करण <a href="/privacy.html" hreflang="en" lang="en">अंग्रेज़ी Privacy Policy</a> है; किसी भी अंतर की स्थिति में अंग्रेज़ी पाठ मान्य होगा।',
+  he: 'זהו תרגום לנוחותכם. הגרסה הרשמית היא <a href="/privacy.html" hreflang="en" lang="en">מדיניות הפרטיות באנגלית</a>; בכל מקרה של סתירה, הנוסח באנגלית הוא הקובע.',
+};
+
+function withPrivacyNote(html: string, page: string, lang: SiteLang): string {
+  if (page !== "privacy.html" || lang === "en") return html;
+  const note = PRIVACY_NOTE[lang];
+  if (!note || html.includes('class="privacy-translation-note"')) return html;
+  return html.replace(
+    /(<p class="seo-lead">[\s\S]*?<\/p>)/,
+    `$1\n                <p class="privacy-translation-note" style="max-width:640px;margin:12px auto 0;padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.9);color:#1a2744;font-size:.95rem;">${note}</p>`,
+  );
 }
 
 function withPill(html: string, page: string, lang: SiteLang): string {
