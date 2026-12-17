@@ -68,6 +68,270 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/singing-to-your-baby-mood-study/": {
+    altPath: "/es/blog/cantarle-al-bebe-mejora-su-animo/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Cantar y el ánimo del bebé",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ke-liye-gaane-ke-fayde/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना और बच्चे का mood",
+      },
+      {
+        path: "/he/blog/shira-letinok-matzav-ruach/",
+        lead: "גם בעברית",
+        anchor: "שירה ומצב הרוח של התינוק",
+      },
+    ],
+    keywords:
+      "singing to baby, baby mood, infant directed singing, lullabies, fussy baby, Child Development study 2025",
+    about: ["Infant-directed singing", "Infant mood"],
+  },
+  "/es/blog/cantarle-al-bebe-mejora-su-animo/": {
+    altPath: "/blog/singing-to-your-baby-mood-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing and baby's mood",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ke-liye-gaane-ke-fayde/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना और बच्चे का mood",
+      },
+      {
+        path: "/he/blog/shira-letinok-matzav-ruach/",
+        lead: "גם בעברית",
+        anchor: "שירה ומצב הרוח של התינוק",
+      },
+    ],
+    keywords:
+      "cantarle al bebé, beneficios de cantarle al bebé, ánimo del bebé, canciones de cuna, bebé inquieto, canto dirigido al bebé, estudio Child Development 2025",
+    about: ["Infant-directed singing", "Infant mood"],
+  },
+  "/hi/blog/baby-ke-liye-gaane-ke-fayde/": {
+    altPath: "/blog/singing-to-your-baby-mood-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing and baby's mood",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantarle-al-bebe-mejora-su-animo/",
+        lead: "También en español",
+        anchor: "Cantar y el ánimo del bebé",
+      },
+      {
+        path: "/he/blog/shira-letinok-matzav-ruach/",
+        lead: "גם בעברית",
+        anchor: "שירה ומצב הרוח של התינוק",
+      },
+    ],
+    keywords:
+      "बच्चे के लिए गाना, baby ke liye gaane ke fayde, बच्चे का mood, लोरी, चिड़चिड़ा बच्चा, baby ko shant kaise kare, infant directed singing, Child Development study 2025",
+    about: ["Infant-directed singing", "Infant mood"],
+  },
+  "/he/blog/shira-letinok-matzav-ruach/": {
+    altPath: "/blog/singing-to-your-baby-mood-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Singing and baby's mood",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cantarle-al-bebe-mejora-su-animo/",
+        lead: "También en español",
+        anchor: "Cantar y el ánimo del bebé",
+      },
+      {
+        path: "/hi/blog/baby-ke-liye-gaane-ke-fayde/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गाना और बच्चे का mood",
+      },
+    ],
+    keywords:
+      "שירה לתינוק, מצב רוח של תינוק, לשיר לתינוק, שירי ערש, תינוק בכיין, מחקר שירה לתינוקות 2025",
+    about: ["Infant-directed singing", "Infant mood"],
+  },
+  "/blog/clapping-to-the-beat-early-reading/": {
+    altPath: "/es/blog/ritmo-y-aprender-a-leer/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "El ritmo y la lectura",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/taal-par-tali-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "ताल और पढ़ना",
+      },
+      {
+        path: "/he/blog/ketzev-vekria/",
+        lead: "גם בעברית",
+        anchor: "קצב וקריאה",
+      },
+    ],
+    keywords:
+      "rhythm and reading, phonological awareness, clapping syllables, beat games for kids, preschool literacy, music and reading",
+    about: ["Rhythm and literacy", "Phonological awareness"],
+  },
+  "/es/blog/ritmo-y-aprender-a-leer/": {
+    altPath: "/blog/clapping-to-the-beat-early-reading/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Keeping a beat and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/taal-par-tali-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "ताल और पढ़ना",
+      },
+      {
+        path: "/he/blog/ketzev-vekria/",
+        lead: "גם בעברית",
+        anchor: "קצב וקריאה",
+      },
+    ],
+    keywords:
+      "ritmo y lectura, aprender a leer, conciencia fonológica, aplaudir sílabas, juegos de ritmo para niños, lectoescritura preescolar, música y lectura",
+    about: ["Rhythm and literacy", "Phonological awareness"],
+  },
+  "/hi/blog/taal-par-tali-aur-padhna-seekhna/": {
+    altPath: "/blog/clapping-to-the-beat-early-reading/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Keeping a beat and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/ritmo-y-aprender-a-leer/",
+        lead: "También en español",
+        anchor: "El ritmo y la lectura",
+      },
+      {
+        path: "/he/blog/ketzev-vekria/",
+        lead: "גם בעברית",
+        anchor: "קצב וקריאה",
+      },
+    ],
+    keywords:
+      "ताल और पढ़ना, bacche ko padhna kaise sikhaye, phonological awareness, ताली वाले खेल, bacchon ke liye taal ke khel, preschool literacy, संगीत और पढ़ाई",
+    about: ["Rhythm and literacy", "Phonological awareness"],
+  },
+  "/he/blog/ketzev-vekria/": {
+    altPath: "/blog/clapping-to-the-beat-early-reading/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Keeping a beat and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/ritmo-y-aprender-a-leer/",
+        lead: "También en español",
+        anchor: "El ritmo y la lectura",
+      },
+      {
+        path: "/hi/blog/taal-par-tali-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "ताल और पढ़ना",
+      },
+    ],
+    keywords:
+      "קצב וקריאה, מודעות פונולוגית, מחיאת כפיים להברות, משחקי קצב לילדים, הכנה לקריאה בגן, מוזיקה וקריאה",
+    about: ["Rhythm and literacy", "Phonological awareness"],
+  },
+  "/blog/slow-tv-calm-videos-for-toddlers/": {
+    altPath: "/es/blog/videos-tranquilos-para-ninos-pequenos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Programas más lentos",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Toddlers के लिए धीमे shows",
+      },
+      {
+        path: "/he/blog/televizia-itit-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "תוכניות איטיות לפעוטות",
+      },
+    ],
+    keywords:
+      "slow TV for kids, overstimulating kids shows, calm shows for toddlers, fast paced cartoons, screen time toddlers, choosing kids videos",
+    about: ["Children's media", "Screen time"],
+  },
+  "/es/blog/videos-tranquilos-para-ninos-pequenos/": {
+    altPath: "/blog/slow-tv-calm-videos-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Slower shows for toddlers",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Toddlers के लिए धीमे shows",
+      },
+      {
+        path: "/he/blog/televizia-itit-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "תוכניות איטיות לפעוטות",
+      },
+    ],
+    keywords:
+      "videos tranquilos para niños, programas lentos para niños, slow TV para niños, caricaturas sobreestimulantes, tiempo de pantalla niños pequeños, cómo elegir videos infantiles",
+    about: ["Children's media", "Screen time"],
+  },
+  "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/": {
+    altPath: "/blog/slow-tv-calm-videos-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Slower shows for toddlers",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/videos-tranquilos-para-ninos-pequenos/",
+        lead: "También en español",
+        anchor: "Programas más lentos",
+      },
+      {
+        path: "/he/blog/televizia-itit-lepeutim/",
+        lead: "גם בעברית",
+        anchor: "תוכניות איטיות לפעוטות",
+      },
+    ],
+    keywords:
+      "bacchon ke liye slow TV, बच्चों के लिए शांत videos, toddlers के लिए धीमे shows, तेज़ cartoons, bacchon ka screen time, बच्चों के videos कैसे चुनें, overstimulating kids shows",
+    about: ["Children's media", "Screen time"],
+  },
+  "/he/blog/televizia-itit-lepeutim/": {
+    altPath: "/blog/slow-tv-calm-videos-for-toddlers/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Slower shows for toddlers",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/videos-tranquilos-para-ninos-pequenos/",
+        lead: "También en español",
+        anchor: "Programas más lentos",
+      },
+      {
+        path: "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Toddlers के लिए धीमे shows",
+      },
+    ],
+    keywords:
+      "תוכניות איטיות לפעוטות, טלוויזיה איטית לילדים, תוכניות רגועות לפעוטות, גירוי יתר מסרטונים, סרטים מצוירים מהירים, זמן מסך לפעוטות, בחירת סרטונים לילדים",
+    about: ["Children's media", "Screen time"],
+  },
   "/he/blog/shirim-lashigra-hayomit/": {
     altPath: "/blog/songs-for-everyday-routines/",
     switchCopy: {

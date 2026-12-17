@@ -9,9 +9,9 @@ Deno.test("blog_posts drive EN, ES, HI and HE feeds", () => {
   const hi = postsForLang("hi");
   const he = postsForLang("he");
   assertEquals(en.length + es.length + hi.length + he.length, BLOG_POSTS.length);
-  assertEquals(en[0].path, "/blog/transition-songs-for-toddlers/");
-  assertEquals(es[0].path, "/es/blog/canciones-para-transiciones-ninos/");
-  assertEquals(hi[0].path, "/hi/blog/bacchon-ke-transition-gaane/");
+  assertEquals(en[0].path, "/blog/slow-tv-calm-videos-for-toddlers/");
+  assertEquals(es[0].path, "/es/blog/videos-tranquilos-para-ninos-pequenos/");
+  assertEquals(hi[0].path, "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/");
 });
 
 Deno.test("buildBlogFeedXml HI is a Hindi channel that hides scheduled posts", () => {
@@ -34,7 +34,7 @@ Deno.test("sitemap blog URLs match blog_posts registry", () => {
   }
   const registry = BLOG_POSTS.map((p) => `https://www.zaydio.com${p.path}`);
   assertEquals(new Set(sitemapBlog), new Set(registry));
-  assertEquals(SITEMAP_ENTRIES.length, 136);
+  assertEquals(SITEMAP_ENTRIES.length, 148);
 });
 
 Deno.test("buildBlogFeedXml EN is valid RSS 2.0", () => {

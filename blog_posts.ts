@@ -21,6 +21,126 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/slow-tv-calm-videos-for-toddlers/",
+    title:
+      "Why Parents Are Choosing Slower Shows for Toddlers (and How to Spot One)",
+    description:
+      "Parents are turning to slower, calmer kids' videos. What research says about fast-paced shows, what matters more than speed, and a checklist for choosing.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T16:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/videos-tranquilos-para-ninos-pequenos/",
+    title:
+      "Por qué los padres eligen programas más lentos para niños pequeños (y cómo reconocerlos)",
+    description:
+      "Cada vez más padres eligen videos tranquilos para niños pequeños. Qué dice la investigación sobre los programas rápidos, qué importa más y cómo elegir bien.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T16:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ke-liye-slow-tv-shant-videos/",
+    title:
+      "माता-पिता toddlers के लिए धीमे shows क्यों चुन रहे हैं (और ऐसा show कैसे पहचानें)",
+    description:
+      "Bacchon ke liye slow TV: माता-पिता धीमे, शांत videos चुन रहे हैं। तेज़ shows पर रिसर्च क्या कहती है, रफ़्तार से ज़्यादा क्या ज़रूरी है, और checklist।",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T16:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/televizia-itit-lepeutim/",
+    title:
+      "למה הורים בוחרים תוכניות איטיות יותר לפעוטות (ואיך מזהים אחת)",
+    description:
+      "יותר ויותר הורים בוחרים סרטונים איטיים ורגועים לפעוטות. מה המחקר אומר על תוכניות מהירות, מה חשוב יותר מהקצב, ורשימת בדיקה לבחירה.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T16:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/clapping-to-the-beat-early-reading/",
+    title:
+      "Clap It Out: What Keeping a Beat Has to Do With Learning to Read",
+    description:
+      "New studies link keeping a steady beat to the sound skills kids need for reading. What the research shows, what it doesn't, and beat games to try at home.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/ritmo-y-aprender-a-leer/",
+    title:
+      "Aplaude el ritmo: qué tiene que ver seguir el pulso con aprender a leer",
+    description:
+      "Estudios recientes vinculan seguir el ritmo con las habilidades que los niños necesitan para aprender a leer. Qué muestra la investigación y juegos para casa.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/taal-par-tali-aur-padhna-seekhna/",
+    title:
+      "ताली बजाइए: ताल पकड़ने का पढ़ना सीखने से क्या रिश्ता है",
+    description:
+      "नए अध्ययन ताल पकड़ने को पढ़ने के लिए ज़रूरी sound skills से जोड़ते हैं। रिसर्च क्या दिखाती है, क्या नहीं, और घर पर ताल वाले खेल।",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/ketzev-vekria/",
+    title:
+      "מחאו כפיים: מה הקשר בין שמירה על קצב ללמידת קריאה",
+    description:
+      "קצב וקריאה: מחקרים חדשים קושרים שמירה על קצב קבוע למיומנויות השמיעה שילדים צריכים כדי לקרוא. מה הוכח, מה לא, ומשחקי קצב לבית.",
+    datePublished: "2026-12-20",
+    publishAt: "2026-12-20T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/singing-to-your-baby-mood-study/",
+    title:
+      "Singing to Your Baby Really Does Lift Their Mood: What a 2025 Study Found",
+    description:
+      "A 2025 study had parents sing more to their babies for four weeks. Babies' moods improved. What the researchers did, what it means, and how to start.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T12:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/cantarle-al-bebe-mejora-su-animo/",
+    title:
+      "Cantarle a tu bebé de verdad mejora su ánimo: lo que encontró un estudio de 2025",
+    description:
+      "Un estudio de 2025 pidió a padres cantarles más a sus bebés por cuatro semanas, y su ánimo mejoró. Qué hicieron, qué significa y cómo cantarle a tu bebé.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T12:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/baby-ke-liye-gaane-ke-fayde/",
+    title:
+      "बच्चे के लिए गाने से सच में उसका mood अच्छा होता है: 2025 के एक अध्ययन में क्या मिला",
+    description:
+      "Baby ke liye gaane ke fayde: 2025 के एक अध्ययन में माता-पिता ने चार हफ़्ते ज़्यादा गाया और बच्चों का mood सुधरा। क्या हुआ और कैसे शुरू करें।",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T12:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/shira-letinok-matzav-ruach/",
+    title:
+      "שירה לתינוק באמת משפרת לו את מצב הרוח: מה מצא מחקר מ-2025",
+    description:
+      "שירה לתינוק משפרת את מצב הרוח? במחקר מ-2025 הורים שרו יותר במשך ארבעה שבועות, והתינוקות היו שמחים יותר. מה נמצא ואיך מתחילים.",
+    datePublished: "2026-12-19",
+    publishAt: "2026-12-19T12:00:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/transition-songs-for-toddlers/",
     title:
       "Transition Songs: Leaving the Park, Turning Off Screens and Getting in the Car Seat",
