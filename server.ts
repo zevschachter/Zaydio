@@ -96,6 +96,18 @@ function htmlResponse(html: string, init: ResponseInit, now: Date): Response {
 }
 
 export async function handler(req: Request, now: Date = new Date()): Promise<Response> {
+  // zaydio.com (no www) -> www.zaydio.com, keeping the path, so old links and
+  // Google's non-www URLs land on the right page instead of a 404.
+  {
+    const u = new URL(req.url);
+    if (u.hostname === "zaydio.com") {
+      return new Response(null, {
+        status: 301,
+        headers: { Location: `https://www.zaydio.com${u.pathname}${u.search}` },
+      });
+    }
+  }
+
   const url = new URL(req.url);
 
   // Scheduled posts: 404 until their publishAt passes (see publish_gate.ts).

@@ -196,3 +196,9 @@ Deno.test("isHiddenPath ignores live posts and unrelated paths", () => {
   assertFalse(isHiddenPath("/blog/why-a-song-can-beat-a-sticker/", now));
   assertFalse(isHiddenPath("/zaydio.css", now));
 });
+
+Deno.test("zaydio.com without www redirects to the same page on www", async () => {
+  const res = await handler(new Request("https://zaydio.com/albums/the-new-abcs.html?x=1"));
+  assertEquals(res.status, 301);
+  assertEquals(res.headers.get("location"), "https://www.zaydio.com/albums/the-new-abcs.html?x=1");
+});
