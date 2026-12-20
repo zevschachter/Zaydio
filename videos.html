@@ -358,17 +358,17 @@
     /* Fallback shorts if there's no API key or the request fails.
        Add IDs from youtube.com/shorts/<ID> — the section hides itself if this is empty AND the API is unavailable. */
     var FALLBACK = [
-      { id: 'Wm1Y6nARn68', title: 'Where Does Rain Come From? Clouds, Rain & Flowers' },
-      { id: 'MMKuqS7pXcQ', title: 'Humpty Dumpty, Twinkle Twinkle + 13 MORE!' },
-      { id: '3p6lZV-THvY', title: 'Cloudy With a Chance of Zaydio' },
-      { id: 'MN8Oa6baxIE', title: 'Colors Make Colours!' },
-      { id: 'XvPTSOPO52c', title: 'Burbles' },
-      { id: 'm5PDUSBkiPQ', title: 'Farm Animal Sounds' },
-      { id: 'r-OMWIJDBPA', title: 'Grow Flower Grow!' },
-      { id: 'lqYquU6T0dw', title: 'Birds Eat Worms' },
-      { id: 'Ke5tVja1XN4', title: "Let's Learn Colors!" },
-      { id: 'MvTdeHemgkk', title: 'Cloudy with a Chance of ZAYDIO' },
-      { id: 'LOzbUdVu-6M', title: '4 Seasons' },
+      { id: 'Wm1Y6nARn68', title: 'Where Does Rain Come From? Clouds, Rain & Flowers' , date: '2026-07-28T00:00:00+00:00' },
+      { id: 'MMKuqS7pXcQ', title: 'Humpty Dumpty, Twinkle Twinkle + 13 MORE!' , date: '2026-07-07T21:39:44+00:00' },
+      { id: '3p6lZV-THvY', title: 'Cloudy With a Chance of Zaydio' , date: '2026-06-14T00:00:00+00:00' },
+      { id: 'MN8Oa6baxIE', title: 'Colors Make Colours!' , date: '2026-06-13T00:00:00+00:00' },
+      { id: 'XvPTSOPO52c', title: 'Burbles' , date: '2026-06-05T00:00:00+00:00' },
+      { id: 'm5PDUSBkiPQ', title: 'Farm Animal Sounds' , date: '2026-05-31T00:00:00+00:00' },
+      { id: 'r-OMWIJDBPA', title: 'Grow Flower Grow!' , date: '2026-05-27T00:00:00+00:00' },
+      { id: 'lqYquU6T0dw', title: 'Birds Eat Worms' , date: '2026-04-30T00:00:00+00:00' },
+      { id: 'Ke5tVja1XN4', title: "Let's Learn Colors!" , date: '2026-04-01T00:00:00+00:00' },
+      { id: 'MvTdeHemgkk', title: 'Cloudy with a Chance of ZAYDIO' , date: '2026-03-31T02:00:00+00:00' },
+      { id: 'LOzbUdVu-6M', title: '4 Seasons' , date: '2026-03-31T01:00:00+00:00' },
     ];
     /* ========================================== */
 
@@ -662,19 +662,19 @@
             || (thumbs.medium && thumbs.medium.url)
             || (thumbs.default && thumbs.default.url)
             || '';
-          return { id: (s.resourceId||{}).videoId, title: s.title || 'Zaydio Short', thumb: thumb };
+          return { id: (s.resourceId||{}).videoId, title: s.title || 'Zaydio Short', thumb: thumb, date: (it.contentDetails && it.contentDetails.videoPublishedAt) || s.publishedAt || '' };
         }).filter(function(v){ return v.id; });
         return items;
       });
     }
 
     function loadShorts(){
-      var cached = cacheGet('zshorts');
+      var cached = cacheGet('zshorts2');
       if(cached && cached.length){ return Promise.resolve(cached); }
       if(!YT_API_KEY){ return Promise.resolve(FALLBACK); }
       return fetchPlaylist(SHORTS_PLAYLIST)
         .then(function(items){ return items.length ? items : fetchPlaylist(UPLOADS_PLAYLIST); })
-        .then(function(items){ if(items.length) cacheSet('zshorts', items); return items.length ? items : FALLBACK; })
+        .then(function(items){ if(items.length) cacheSet('zshorts2', items); return items.length ? items : FALLBACK; })
         .catch(function(){ return FALLBACK; });
     }
 
@@ -785,13 +785,15 @@
       try{
         var ld = {
           '@context':'https://schema.org', '@type':'ItemList', 'name':'Zaydio Shorts',
-          'itemListElement': videos.map(function(v,i){
+          // Google needs an uploadDate for every video, so only dated items are listed.
+          'itemListElement': videos.filter(function(v){ return v.date; }).map(function(v,i){
             return { '@type':'ListItem', 'position': i+1, 'item': {
               '@type':'VideoObject', 'name': v.title,
               'description': v.title + ' — a fun, family-friendly Zaydio short for kids.',
               'thumbnailUrl': 'https://i.ytimg.com/vi/' + v.id + '/hqdefault.jpg',
               'contentUrl': 'https://www.youtube.com/shorts/' + v.id,
-              'embedUrl': 'https://www.youtube.com/embed/' + v.id
+              'embedUrl': 'https://www.youtube.com/embed/' + v.id,
+              'uploadDate': v.date
             }};
           })
         };
