@@ -21,6 +21,206 @@ export interface BlogPost {
 export const BLOG_POSTS: BlogPost[] = [
   {
     lang: "en",
+    path: "/blog/how-kids-learn-new-words/",
+    title:
+      "How Kids Learn New Words: A Parent's Guide (No Flashcards Were Harmed)",
+    description:
+      "How do kids learn new words? What the newest research says about talking, reading, singing and dictionaries, in plain English, with things to try today.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/como-aprenden-palabras-nuevas-los-ninos/",
+    title:
+      "Cómo aprenden palabras nuevas los niños: guía para padres (sin maltratar ninguna tarjeta)",
+    description:
+      "¿Cómo aprenden palabras nuevas los niños? Lo que dice la investigación más reciente sobre hablar, leer, cantar y usar el diccionario, con ideas para hoy.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/",
+    title:
+      "बच्चे नए शब्द कैसे सीखते हैं: माता-पिता के लिए guide (एक भी flashcard को तकलीफ़ नहीं हुई)",
+    description:
+      "Bacche naye shabd kaise seekhte hain? बातचीत, कहानी, गाने और dictionary पर नई रिसर्च क्या कहती है, आसान भाषा में, आज आज़माने वाली बातों के साथ।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/eich-yeladim-lomdim-milim/",
+    title:
+      "איך ילדים לומדים מילים חדשות: מדריך להורים (אף כרטיסייה לא נפגעה)",
+    description:
+      "איך ילדים לומדים מילים חדשות? מה המחקר העדכני אומר על שיחה, ספרים, שירים ומילון, בשפה פשוטה, עם דברים שאפשר לנסות כבר היום.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/how-many-words-should-my-child-know/",
+    title:
+      "How Many Words Should My Child Know? A Year-by-Year Guide for 2027",
+    description:
+      "How many words should a child know at 1, 2, 3, 4 and 5? A 2027 year-by-year chart from CDC milestones and vocabulary research, minus the panic.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/cuantas-palabras-debe-decir-un-nino-por-edad/",
+    title:
+      "¿Cuántas palabras debe saber mi hijo? Guía año por año para 2027",
+    description:
+      "¿Cuántas palabras debe decir un niño a los 1, 2, 3, 4 y 5 años? Tabla 2027 por edad con los hitos de los CDC y estudios de vocabulario, sin pánico.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacche-ko-kitne-shabd-aane-chahiye/",
+    title:
+      "मेरे बच्चे को कितने शब्द आने चाहिए? 2027 के लिए साल-दर-साल guide",
+    description:
+      "Bacche ko kitne shabd aane chahiye? 1, 2, 3, 4 और 5 साल के लिए 2027 का chart, CDC milestones और शब्दावली की रिसर्च से, बिना घबराहट के।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/kama-milim-yeled-tzarich-ladaat/",
+    title:
+      "כמה מילים הילד שלי צריך לדעת? מדריך שנה אחר שנה ל-2027",
+    description:
+      "כמה מילים ילד צריך לדעת בגיל 1, 2, 3, 4 ו-5? טבלה ל-2027 לפי אבני הדרך של ה-CDC ומחקרי אוצר מילים, בלי להיכנס ללחץ.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/how-to-teach-kids-to-use-a-dictionary/",
+    title:
+      "How to Teach Kids to Use a Dictionary (Before They \"Erode\" at a Restaurant)",
+    description:
+      "When can kids use a dictionary, and how do you teach it? An age-by-age plan, 5 simple look-up steps, games, and what research says goes hilariously wrong.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/como-ensenar-a-usar-el-diccionario-a-ninos/",
+    title:
+      "Cómo enseñar a los niños a usar el diccionario (sin que nadie \"erosione\" en un restaurante)",
+    description:
+      "¿A qué edad pueden usar el diccionario los niños y cómo se les enseña? Plan por edades, 5 pasos para buscar palabras, juegos y lo que dicen los estudios.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacchon-ko-dictionary-dekhna-kaise-sikhaye/",
+    title:
+      "बच्चों को dictionary देखना कैसे सिखाएं (ताकि पूरा परिवार \"erode\" न करने लगे)",
+    description:
+      "Bacchon ko dictionary dekhna kaise sikhaye? उम्र के हिसाब से plan, शब्द ढूंढने के 5 आसान कदम, खेल, और रिसर्च के कुछ मज़ेदार किस्से।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/eich-melamdim-yeladim-lehishtamesh-bemilon/",
+    title:
+      "איך מלמדים ילדים להשתמש במילון (לפני שמישהו \"יסחוף\" במסעדה)",
+    description:
+      "מתי ילדים יכולים להשתמש במילון ואיך מלמדים אותם? תוכנית לפי גיל, 5 צעדים לחיפוש מילה, משחקים, ומה המחקר אומר על טעויות מצחיקות במיוחד.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/how-to-explain-words-to-kids/",
+    title:
+      "How to Explain a Word to a Kid (When You've Just Realized You Can't Define \"Fair\")",
+    description:
+      "Your child asks what a word means and your brain goes blank. A simple 4-step way to explain words to kids, with examples and the research behind it.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/como-explicar-palabras-a-los-ninos/",
+    title:
+      "Cómo explicarle una palabra a un niño (cuando descubres que no puedes definir \"justo\")",
+    description:
+      "Tu hijo pregunta qué significa una palabra y te quedas en blanco. Un método de 4 pasos para explicar palabras a los niños, con ejemplos e investigación.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/bacche-ko-shabd-ka-matlab-kaise-samjhaye/",
+    title:
+      "बच्चे को शब्द का मतलब कैसे समझाएं (जब पता चले कि \"fair\" आपको भी नहीं पता)",
+    description:
+      "Bacche ko shabd ka matlab kaise samjhaye? बच्चा पूछे और दिमाग़ ख़ाली हो जाए, तो 4 आसान कदम, उदाहरण और उनके पीछे की रिसर्च।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/eich-lehasbir-mila-leyeled/",
+    title:
+      "איך להסביר מילה לילד (כשגיליתם שאתם לא יודעים להגדיר \"הוגן\")",
+    description:
+      "הילד שואל מה זה אומר והמוח מתרוקן? דרך פשוטה ב-4 צעדים להסביר מילים לילדים, עם דוגמאות מוכנות והמחקרים שמאחוריהן.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/reading-aloud-builds-vocabulary/",
+    title:
+      "Reading Aloud Builds Vocabulary: How to Get More Words From the Same Dinosaur Book",
+    description:
+      "Reading aloud builds vocabulary, but how you read matters. What 38 studies found, a trick for busy pages, and how to survive the same book 40 times.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/leer-en-voz-alta-vocabulario-infantil/",
+    title:
+      "Leer en voz alta amplía el vocabulario: cómo sacarle más palabras al mismo libro de dinosaurios",
+    description:
+      "Leer en voz alta amplía el vocabulario, pero importa cómo lees. Qué hallaron 38 estudios, un truco para páginas llenas y cómo sobrevivir al mismo libro.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/kahani-padhkar-naye-shabd-sikhana/",
+    title:
+      "कहानी पढ़कर नए शब्द सिखाना: उसी dinosaur वाली किताब से ज़्यादा शब्द कैसे निकालें",
+    description:
+      "Bacchon ko kahani sunane ke fayde: ज़ोर से पढ़ने से शब्दावली बढ़ती है, पर कैसे पढ़ें यह मायने रखता है। 38 अध्ययनों का निचोड़ और एक आसान तरकीब।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/hakraat-sipur-veotzar-milim/",
+    title:
+      "הקראת סיפור מגדילה את אוצר המילים: איך מוציאים יותר מילים מאותו ספר דינוזאורים",
+    description:
+      "הקראת סיפור לילדים מגדילה את אוצר המילים, אבל חשוב איך קוראים. מה מצאו 38 מחקרים, טריק לעמודים עמוסים, ואיך שורדים את אותו ספר 40 פעם.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T08:00:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/slow-tv-calm-videos-for-toddlers/",
     title:
       "Why Parents Are Choosing Slower Shows for Toddlers (and How to Spot One)",

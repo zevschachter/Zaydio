@@ -68,6 +68,446 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/how-kids-learn-new-words/": {
+    altPath: "/es/blog/como-aprenden-palabras-nuevas-los-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Cómo aprenden palabras",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे नए शब्द कैसे सीखते हैं",
+      },
+      {
+        path: "/he/blog/eich-yeladim-lomdim-milim/",
+        lead: "גם בעברית",
+        anchor: "איך ילדים לומדים מילים",
+      },
+    ],
+    keywords:
+      "how kids learn new words, teach toddler new words, build child's vocabulary, vocabulary for preschoolers, word learning, talking with toddlers",
+    about: ["Vocabulary development", "Language acquisition"],
+  },
+  "/es/blog/como-aprenden-palabras-nuevas-los-ninos/": {
+    altPath: "/blog/how-kids-learn-new-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "How kids learn new words",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे नए शब्द कैसे सीखते हैं",
+      },
+      {
+        path: "/he/blog/eich-yeladim-lomdim-milim/",
+        lead: "גם בעברית",
+        anchor: "איך ילדים לומדים מילים",
+      },
+    ],
+    keywords:
+      "cómo aprenden palabras los niños, enseñar palabras nuevas, vocabulario infantil, ampliar vocabulario niños, desarrollo del lenguaje, hablar con niños pequeños",
+    about: ["Vocabulary development", "Language acquisition"],
+  },
+  "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/": {
+    altPath: "/blog/how-kids-learn-new-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "How kids learn new words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-aprenden-palabras-nuevas-los-ninos/",
+        lead: "También en español",
+        anchor: "Cómo aprenden palabras",
+      },
+      {
+        path: "/he/blog/eich-yeladim-lomdim-milim/",
+        lead: "גם בעברית",
+        anchor: "איך ילדים לומדים מילים",
+      },
+    ],
+    keywords:
+      "बच्चे नए शब्द कैसे सीखते हैं, bacche naye shabd kaise seekhte hain, bacchon ki vocabulary kaise badhaye, बच्चों की शब्दावली, toddler ko bolna kaise sikhaye, बच्चों से बातचीत",
+    about: ["Vocabulary development", "Language acquisition"],
+  },
+  "/he/blog/eich-yeladim-lomdim-milim/": {
+    altPath: "/blog/how-kids-learn-new-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "How kids learn new words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-aprenden-palabras-nuevas-los-ninos/",
+        lead: "También en español",
+        anchor: "Cómo aprenden palabras",
+      },
+      {
+        path: "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चे नए शब्द कैसे सीखते हैं",
+      },
+    ],
+    keywords:
+      "איך ילדים לומדים מילים, העשרת אוצר מילים לילדים, אוצר מילים בגיל הגן, התפתחות שפה, ללמד פעוט מילים חדשות, שיחה עם פעוטות",
+    about: ["Vocabulary development", "Language acquisition"],
+  },
+  "/blog/how-many-words-should-my-child-know/": {
+    altPath: "/es/blog/cuantas-palabras-debe-decir-un-nino-por-edad/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Palabras por edad",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ko-kitne-shabd-aane-chahiye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "उम्र के हिसाब से शब्द",
+      },
+      {
+        path: "/he/blog/kama-milim-yeled-tzarich-ladaat/",
+        lead: "גם בעברית",
+        anchor: "כמה מילים בכל גיל",
+      },
+    ],
+    keywords:
+      "how many words should my child know, words by age chart, speech milestones 2027, 2 year old vocabulary, toddler word count, kindergarten vocabulary size",
+    about: ["Child development stages", "Vocabulary development"],
+  },
+  "/es/blog/cuantas-palabras-debe-decir-un-nino-por-edad/": {
+    altPath: "/blog/how-many-words-should-my-child-know/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Words by age",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ko-kitne-shabd-aane-chahiye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "उम्र के हिसाब से शब्द",
+      },
+      {
+        path: "/he/blog/kama-milim-yeled-tzarich-ladaat/",
+        lead: "גם בעברית",
+        anchor: "כמה מילים בכל גיל",
+      },
+    ],
+    keywords:
+      "cuántas palabras debe decir un niño, palabras por edad, hitos del lenguaje 2027, vocabulario a los 2 años, desarrollo del habla, niño que habla poco",
+    about: ["Child development stages", "Vocabulary development"],
+  },
+  "/hi/blog/bacche-ko-kitne-shabd-aane-chahiye/": {
+    altPath: "/blog/how-many-words-should-my-child-know/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Words by age",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cuantas-palabras-debe-decir-un-nino-por-edad/",
+        lead: "También en español",
+        anchor: "Palabras por edad",
+      },
+      {
+        path: "/he/blog/kama-milim-yeled-tzarich-ladaat/",
+        lead: "גם בעברית",
+        anchor: "כמה מילים בכל גיל",
+      },
+    ],
+    keywords:
+      "बच्चे को कितने शब्द आने चाहिए, bacche ko kitne shabd aane chahiye, 2 saal ka baccha kitne shabd bolta hai, speech milestones 2027, बच्चा देर से बोलना, bacche ki vocabulary",
+    about: ["Child development stages", "Vocabulary development"],
+  },
+  "/he/blog/kama-milim-yeled-tzarich-ladaat/": {
+    altPath: "/blog/how-many-words-should-my-child-know/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Words by age",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cuantas-palabras-debe-decir-un-nino-por-edad/",
+        lead: "También en español",
+        anchor: "Palabras por edad",
+      },
+      {
+        path: "/hi/blog/bacche-ko-kitne-shabd-aane-chahiye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "उम्र के हिसाब से शब्द",
+      },
+    ],
+    keywords:
+      "כמה מילים ילד צריך לדעת, אוצר מילים לפי גיל, התפתחות שפה 2027, כמה מילים בגיל שנתיים, אבני דרך בשפה, ילד שלא מדבר הרבה",
+    about: ["Child development stages", "Vocabulary development"],
+  },
+  "/blog/how-to-teach-kids-to-use-a-dictionary/": {
+    altPath: "/es/blog/como-ensenar-a-usar-el-diccionario-a-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Enseñar a usar el diccionario",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-dictionary-dekhna-kaise-sikhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को dictionary सिखाना",
+      },
+      {
+        path: "/he/blog/eich-melamdim-yeladim-lehishtamesh-bemilon/",
+        lead: "גם בעברית",
+        anchor: "ללמד ילדים להשתמש במילון",
+      },
+    ],
+    keywords:
+      "how to teach kids to use a dictionary, dictionary skills, first dictionary for kids, picture dictionary, dictionary games, alphabetical order for kids",
+    about: ["Dictionary", "Vocabulary development"],
+  },
+  "/es/blog/como-ensenar-a-usar-el-diccionario-a-ninos/": {
+    altPath: "/blog/how-to-teach-kids-to-use-a-dictionary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Teaching kids the dictionary",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacchon-ko-dictionary-dekhna-kaise-sikhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को dictionary सिखाना",
+      },
+      {
+        path: "/he/blog/eich-melamdim-yeladim-lehishtamesh-bemilon/",
+        lead: "גם בעברית",
+        anchor: "ללמד ילדים להשתמש במילון",
+      },
+    ],
+    keywords:
+      "cómo enseñar a usar el diccionario, primer diccionario para niños, diccionario infantil, juegos con el diccionario, orden alfabético para niños, diccionario ilustrado",
+    about: ["Dictionary", "Vocabulary development"],
+  },
+  "/hi/blog/bacchon-ko-dictionary-dekhna-kaise-sikhaye/": {
+    altPath: "/blog/how-to-teach-kids-to-use-a-dictionary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Teaching kids the dictionary",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-ensenar-a-usar-el-diccionario-a-ninos/",
+        lead: "También en español",
+        anchor: "Enseñar a usar el diccionario",
+      },
+      {
+        path: "/he/blog/eich-melamdim-yeladim-lehishtamesh-bemilon/",
+        lead: "גם בעברית",
+        anchor: "ללמד ילדים להשתמש במילון",
+      },
+    ],
+    keywords:
+      "बच्चों को dictionary कैसे सिखाएं, dictionary dekhna kaise sikhaye, picture dictionary for kids, शब्दकोश देखना, dictionary games, alphabetical order for kids",
+    about: ["Dictionary", "Vocabulary development"],
+  },
+  "/he/blog/eich-melamdim-yeladim-lehishtamesh-bemilon/": {
+    altPath: "/blog/how-to-teach-kids-to-use-a-dictionary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Teaching kids the dictionary",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-ensenar-a-usar-el-diccionario-a-ninos/",
+        lead: "También en español",
+        anchor: "Enseñar a usar el diccionario",
+      },
+      {
+        path: "/hi/blog/bacchon-ko-dictionary-dekhna-kaise-sikhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "बच्चों को dictionary सिखाना",
+      },
+    ],
+    keywords:
+      "איך מלמדים ילדים להשתמש במילון, מילון לילדים, מילון תמונות, סדר האלף בית, משחקי מילון, מילון ראשון",
+    about: ["Dictionary", "Vocabulary development"],
+  },
+  "/blog/how-to-explain-words-to-kids/": {
+    altPath: "/es/blog/como-explicar-palabras-a-los-ninos/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Explicar palabras a los niños",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ko-shabd-ka-matlab-kaise-samjhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "शब्द का मतलब समझाना",
+      },
+      {
+        path: "/he/blog/eich-lehasbir-mila-leyeled/",
+        lead: "גם בעברית",
+        anchor: "להסביר מילים לילדים",
+      },
+    ],
+    keywords:
+      "how to explain words to kids, kid-friendly definitions, what does that word mean, teaching vocabulary to preschoolers, child asks what words mean, new words for kids",
+    about: ["Definition", "Vocabulary development"],
+  },
+  "/es/blog/como-explicar-palabras-a-los-ninos/": {
+    altPath: "/blog/how-to-explain-words-to-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Explaining words to kids",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/bacche-ko-shabd-ka-matlab-kaise-samjhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "शब्द का मतलब समझाना",
+      },
+      {
+        path: "/he/blog/eich-lehasbir-mila-leyeled/",
+        lead: "גם בעברית",
+        anchor: "להסביר מילים לילדים",
+      },
+    ],
+    keywords:
+      "cómo explicar palabras a los niños, definiciones para niños, qué significa esa palabra, enseñar vocabulario preescolar, preguntas de los niños, palabras nuevas para niños",
+    about: ["Definition", "Vocabulary development"],
+  },
+  "/hi/blog/bacche-ko-shabd-ka-matlab-kaise-samjhaye/": {
+    altPath: "/blog/how-to-explain-words-to-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Explaining words to kids",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-explicar-palabras-a-los-ninos/",
+        lead: "También en español",
+        anchor: "Explicar palabras a los niños",
+      },
+      {
+        path: "/he/blog/eich-lehasbir-mila-leyeled/",
+        lead: "גם בעברית",
+        anchor: "להסביר מילים לילדים",
+      },
+    ],
+    keywords:
+      "बच्चे को शब्द का मतलब कैसे समझाएं, bacche ko matlab kaise samjhaye, kid friendly definitions, बच्चों के सवाल, preschool vocabulary, नए शब्द सिखाना",
+    about: ["Definition", "Vocabulary development"],
+  },
+  "/he/blog/eich-lehasbir-mila-leyeled/": {
+    altPath: "/blog/how-to-explain-words-to-kids/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Explaining words to kids",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-explicar-palabras-a-los-ninos/",
+        lead: "También en español",
+        anchor: "Explicar palabras a los niños",
+      },
+      {
+        path: "/hi/blog/bacche-ko-shabd-ka-matlab-kaise-samjhaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "शब्द का मतलब समझाना",
+      },
+    ],
+    keywords:
+      "איך להסביר מילים לילדים, הגדרות לילדים, מה זה אומר, אוצר מילים לגיל הגן, שאלות של ילדים, מילים חדשות לילדים",
+    about: ["Definition", "Vocabulary development"],
+  },
+  "/blog/reading-aloud-builds-vocabulary/": {
+    altPath: "/es/blog/leer-en-voz-alta-vocabulario-infantil/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Lectura en voz alta y vocabulario",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/kahani-padhkar-naye-shabd-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "कहानी पढ़ना और शब्दावली",
+      },
+      {
+        path: "/he/blog/hakraat-sipur-veotzar-milim/",
+        lead: "גם בעברית",
+        anchor: "הקראת סיפור ואוצר מילים",
+      },
+    ],
+    keywords:
+      "reading aloud vocabulary, dialogic reading, read aloud tips for parents, picture books and word learning, bedtime reading, how to read to a toddler",
+    about: ["Reading aloud", "Vocabulary development"],
+  },
+  "/es/blog/leer-en-voz-alta-vocabulario-infantil/": {
+    altPath: "/blog/reading-aloud-builds-vocabulary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading aloud and vocabulary",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/kahani-padhkar-naye-shabd-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "कहानी पढ़ना और शब्दावली",
+      },
+      {
+        path: "/he/blog/hakraat-sipur-veotzar-milim/",
+        lead: "גם בעברית",
+        anchor: "הקראת סיפור ואוצר מילים",
+      },
+    ],
+    keywords:
+      "leer en voz alta a los niños, lectura dialógica, vocabulario infantil, cuentos para dormir, cómo leerle a un niño, beneficios de leer cuentos",
+    about: ["Reading aloud", "Vocabulary development"],
+  },
+  "/hi/blog/kahani-padhkar-naye-shabd-sikhana/": {
+    altPath: "/blog/reading-aloud-builds-vocabulary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading aloud and vocabulary",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/leer-en-voz-alta-vocabulario-infantil/",
+        lead: "También en español",
+        anchor: "Lectura en voz alta y vocabulario",
+      },
+      {
+        path: "/he/blog/hakraat-sipur-veotzar-milim/",
+        lead: "גם בעברית",
+        anchor: "הקראת סיפור ואוצר מילים",
+      },
+    ],
+    keywords:
+      "बच्चों को कहानी पढ़कर सुनाना, bacchon ko kahani sunane ke fayde, reading aloud, dialogic reading, bedtime stories in hindi, बच्चों की शब्दावली बढ़ाना",
+    about: ["Reading aloud", "Vocabulary development"],
+  },
+  "/he/blog/hakraat-sipur-veotzar-milim/": {
+    altPath: "/blog/reading-aloud-builds-vocabulary/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading aloud and vocabulary",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/leer-en-voz-alta-vocabulario-infantil/",
+        lead: "También en español",
+        anchor: "Lectura en voz alta y vocabulario",
+      },
+      {
+        path: "/hi/blog/kahani-padhkar-naye-shabd-sikhana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "कहानी पढ़ना और शब्दावली",
+      },
+    ],
+    keywords:
+      "הקראת סיפור לילדים, קריאה דיאלוגית, העשרת אוצר מילים, סיפור לפני השינה, איך להקריא ספר לפעוט, יתרונות הקראה לילדים",
+    about: ["Reading aloud", "Vocabulary development"],
+  },
   "/blog/singing-to-your-baby-mood-study/": {
     altPath: "/es/blog/cantarle-al-bebe-mejora-su-animo/",
     switchCopy: {
