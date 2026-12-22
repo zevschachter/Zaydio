@@ -221,6 +221,86 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     lang: "en",
+    path: "/blog/how-to-read-to-a-toddler-who-wont-sit-still/",
+    title:
+      "How to Read to a Toddler Who Won't Sit Still (Helmet Optional)",
+    description:
+      "How to read to a toddler who won't sit still: why it's normal, what research says about following their lead, and 8 ways to read to a moving target.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/",
+    title:
+      "Cómo leerle a un niño que no se queda quieto (casco opcional)",
+    description:
+      "Cómo leerle a un niño pequeño que no se queda quieto: por qué es normal, qué dicen los estudios sobre seguir su interés y 8 formas de lograrlo.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/",
+    title:
+      "जो बच्चा एक जगह बैठता ही नहीं, उसे कहानी कैसे सुनाएं (helmet ज़रूरी नहीं)",
+    description:
+      "Baccha ek jagah nahi baithta, kahani kaise sunaye? यह सामान्य क्यों है, रिसर्च क्या कहती है, और भागते बच्चे को पढ़कर सुनाने के 8 तरीके।",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/",
+    title:
+      "איך להקריא ספר לפעוט שלא יושב בשקט (קסדה: לא חובה)",
+    description:
+      "איך להקריא ספר לפעוט שלא יושב בשקט? למה זה לגמרי נורמלי, מה המחקר אומר על ללכת אחרי הילד, ו-8 דרכים להקריא למטרה נעה.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "en",
+    path: "/blog/should-a-2-year-old-know-abcs-and-counting/",
+    title:
+      "Should a 2-Year-Old Know the ABCs and Count to 20? (Breathe First)",
+    description:
+      "Should a 2-year-old know the ABCs or count to 20? No. See what the CDC lists at ages 2, 4 and 5, why reciting isn't counting, and what really helps.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/",
+    title:
+      "¿Un niño de 2 años debe saber el abecedario y contar hasta 20? (Primero respira)",
+    description:
+      "¿Un niño de 2 años debe saber el abecedario o contar hasta 20? No. Mira qué se espera a los 2, 4 y 5 años, por qué recitar no es contar y qué ayuda.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/",
+    title:
+      "क्या 2 साल के बच्चे को ABCD और 20 तक गिनती आनी चाहिए? (पहले गहरी सांस लीजिए)",
+    description:
+      "Kya 2 saal ke bacche ko ABCD aur ginti aani chahiye? नहीं। 2, 4 और 5 साल पर क्या उम्मीद है, और रटना गिनना क्यों नहीं है।",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/",
+    title:
+      "ילד בן שנתיים צריך לדעת את האלף-בית ולספור עד 20? (קודם כול, לנשום)",
+    description:
+      "ילד בן שנתיים צריך לדעת אותיות או לספור עד 20? לא. מה מצופה בגיל שנתיים, 4 ו-5, למה לדקלם זה לא לספור, ומה באמת עוזר.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T02:00:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/slow-tv-calm-videos-for-toddlers/",
     title:
       "Why Parents Are Choosing Slower Shows for Toddlers (and How to Spot One)",

@@ -6,6 +6,14 @@
 export interface PostTopic { image: string; card: string; tag: string; color: string }
 
 export const POST_TOPICS: Record<string, PostTopic> = {
+  "/blog/how-to-read-to-a-toddler-who-wont-sit-still/": { image: "/blog/share/en-how-to-read-to-a-toddler-who-wont-sit-still.jpg", card: "/blog/share/en-how-to-read-to-a-toddler-who-wont-sit-still-card.webp", tag: "Learning", color: "#6C5CE7" },
+  "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/": { image: "/blog/share/es-como-leerle-a-un-nino-que-no-se-queda-quieto.jpg", card: "/blog/share/es-como-leerle-a-un-nino-que-no-se-queda-quieto-card.webp", tag: "Aprendizaje", color: "#6C5CE7" },
+  "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/": { image: "/blog/share/hi-baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye.jpg", card: "/blog/share/hi-baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye-card.webp", tag: "सीखना", color: "#6C5CE7" },
+  "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/": { image: "/blog/share/he-eich-lehakri-lepeut-shelo-yoshev-besheket.jpg", card: "/blog/share/he-eich-lehakri-lepeut-shelo-yoshev-besheket-card.webp", tag: "למידה", color: "#6C5CE7" },
+  "/blog/should-a-2-year-old-know-abcs-and-counting/": { image: "/blog/share/en-should-a-2-year-old-know-abcs-and-counting.jpg", card: "/blog/share/en-should-a-2-year-old-know-abcs-and-counting-card.webp", tag: "Learning", color: "#6C5CE7" },
+  "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/": { image: "/blog/share/es-debe-un-nino-de-2-anos-saber-el-abecedario.jpg", card: "/blog/share/es-debe-un-nino-de-2-anos-saber-el-abecedario-card.webp", tag: "Aprendizaje", color: "#6C5CE7" },
+  "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/": { image: "/blog/share/hi-2-saal-ke-bacche-ko-abcd-aur-ginti.jpg", card: "/blog/share/hi-2-saal-ke-bacche-ko-abcd-aur-ginti-card.webp", tag: "सीखना", color: "#6C5CE7" },
+  "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/": { image: "/blog/share/he-ben-shnatayim-tzarich-ladaat-otiyot-vemisparim.jpg", card: "/blog/share/he-ben-shnatayim-tzarich-ladaat-otiyot-vemisparim-card.webp", tag: "למידה", color: "#6C5CE7" },
   "/blog/how-kids-learn-new-words/": { image: "/blog/share/en-how-kids-learn-new-words.jpg", card: "/blog/share/en-how-kids-learn-new-words-card.webp", tag: "Language", color: "#1a7f78" },
   "/es/blog/como-aprenden-palabras-nuevas-los-ninos/": { image: "/blog/share/es-como-aprenden-palabras-nuevas-los-ninos.jpg", card: "/blog/share/es-como-aprenden-palabras-nuevas-los-ninos-card.webp", tag: "Lenguaje", color: "#1a7f78" },
   "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/": { image: "/blog/share/hi-bacche-naye-shabd-kaise-seekhte-hain.jpg", card: "/blog/share/hi-bacche-naye-shabd-kaise-seekhte-hain-card.webp", tag: "भाषा", color: "#1a7f78" },

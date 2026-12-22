@@ -68,6 +68,182 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/how-to-read-to-a-toddler-who-wont-sit-still/": {
+    altPath: "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Leerle a un niño inquieto",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "चंचल बच्चे को पढ़कर सुनाना",
+      },
+      {
+        path: "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/",
+        lead: "גם בעברית",
+        anchor: "להקריא לפעוט שזז",
+      },
+    ],
+    keywords:
+      "how to read to a toddler who won't sit still, toddler won't sit for books, reading to a wiggly toddler, toddler attention span, story time tips, reading to a 2 year old",
+    about: ["Reading aloud", "Attention span"],
+  },
+  "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/": {
+    altPath: "/blog/how-to-read-to-a-toddler-who-wont-sit-still/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading to a wiggly toddler",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "चंचल बच्चे को पढ़कर सुनाना",
+      },
+      {
+        path: "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/",
+        lead: "גם בעברית",
+        anchor: "להקריא לפעוט שזז",
+      },
+    ],
+    keywords:
+      "cómo leerle a un niño que no se queda quieto, niño inquieto y cuentos, atención en niños de 2 años, leer cuentos a niños pequeños, hora del cuento, mi hijo no quiere que le lea",
+    about: ["Reading aloud", "Attention span"],
+  },
+  "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/": {
+    altPath: "/blog/how-to-read-to-a-toddler-who-wont-sit-still/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading to a wiggly toddler",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/",
+        lead: "También en español",
+        anchor: "Leerle a un niño inquieto",
+      },
+      {
+        path: "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/",
+        lead: "גם בעברית",
+        anchor: "להקריא לפעוט שזז",
+      },
+    ],
+    keywords:
+      "बच्चा एक जगह नहीं बैठता, baccha ek jagah nahi baithta, bacchon ko kahani kaise sunaye, 2 साल के बच्चे का ध्यान, toddler attention span, बच्चे को किताब कैसे पढ़ाएं",
+    about: ["Reading aloud", "Attention span"],
+  },
+  "/he/blog/eich-lehakri-lepeut-shelo-yoshev-besheket/": {
+    altPath: "/blog/how-to-read-to-a-toddler-who-wont-sit-still/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Reading to a wiggly toddler",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/",
+        lead: "También en español",
+        anchor: "Leerle a un niño inquieto",
+      },
+      {
+        path: "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "चंचल बच्चे को पढ़कर सुनाना",
+      },
+    ],
+    keywords:
+      "פעוט שלא יושב בשקט, איך להקריא ספר לפעוט, הילד לא רוצה שיקריאו לו, טווח קשב של פעוטות, הקראת סיפור לבן שנתיים, שעת סיפור",
+    about: ["Reading aloud", "Attention span"],
+  },
+  "/blog/should-a-2-year-old-know-abcs-and-counting/": {
+    altPath: "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Letras y números a los 2 años",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "2 साल में ABCD और गिनती",
+      },
+      {
+        path: "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/",
+        lead: "גם בעברית",
+        anchor: "אותיות ומספרים בגיל שנתיים",
+      },
+    ],
+    keywords:
+      "should a 2 year old know the alphabet, 2 year old count to 20, when do kids learn ABCs, toddler counting milestones, when do kids learn to count, teaching letters to toddlers",
+    about: ["Counting", "Alphabet knowledge"],
+  },
+  "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/": {
+    altPath: "/blog/should-a-2-year-old-know-abcs-and-counting/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "ABCs and counting at 2",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "2 साल में ABCD और गिनती",
+      },
+      {
+        path: "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/",
+        lead: "גם בעברית",
+        anchor: "אותיות ומספרים בגיל שנתיים",
+      },
+    ],
+    keywords:
+      "un niño de 2 años debe saber el abecedario, a qué edad cuentan los niños, contar hasta 20 a los 2 años, cuándo aprenden las letras, enseñar números a niños pequeños, hitos a los 2 años",
+    about: ["Counting", "Alphabet knowledge"],
+  },
+  "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/": {
+    altPath: "/blog/should-a-2-year-old-know-abcs-and-counting/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "ABCs and counting at 2",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/",
+        lead: "También en español",
+        anchor: "Letras y números a los 2 años",
+      },
+      {
+        path: "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/",
+        lead: "גם בעברית",
+        anchor: "אותיות ומספרים בגיל שנתיים",
+      },
+    ],
+    keywords:
+      "2 साल के बच्चे को क्या आना चाहिए, 2 saal ke bacche ko kya aana chahiye, bacche ko ginti kaise sikhaye, bacche ko abcd kab sikhaye, बच्चे गिनती कब सीखते हैं, toddler milestones",
+    about: ["Counting", "Alphabet knowledge"],
+  },
+  "/he/blog/ben-shnatayim-tzarich-ladaat-otiyot-vemisparim/": {
+    altPath: "/blog/should-a-2-year-old-know-abcs-and-counting/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "ABCs and counting at 2",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/debe-un-nino-de-2-anos-saber-el-abecedario/",
+        lead: "También en español",
+        anchor: "Letras y números a los 2 años",
+      },
+      {
+        path: "/hi/blog/2-saal-ke-bacche-ko-abcd-aur-ginti/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "2 साल में ABCD और गिनती",
+      },
+    ],
+    keywords:
+      "מה ילד בן שנתיים צריך לדעת, מתי ילדים לומדים לספור, מתי ילדים לומדים אותיות, לספור עד 20 בגיל שנתיים, אבני דרך בגיל שנתיים, ללמד פעוט מספרים",
+    about: ["Counting", "Alphabet knowledge"],
+  },
   "/blog/how-kids-learn-new-words/": {
     altPath: "/es/blog/como-aprenden-palabras-nuevas-los-ninos/",
     switchCopy: {
