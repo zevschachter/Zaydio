@@ -68,6 +68,94 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/toddler-jealous-of-new-baby/": {
+    altPath: "/es/blog/celos-del-hermano-mayor-con-el-bebe/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Celos por el nuevo bebé",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नया baby और बड़ा बच्चा",
+      },
+      {
+        path: "/he/blog/kina-batinok-hachadash/",
+        lead: "גם בעברית",
+        anchor: "פעוט ותינוק חדש",
+      },
+    ],
+    keywords:
+      "toddler jealous of new baby, toddler hitting newborn, how long does it take a toddler to adjust to a new baby, toddler regression new baby, preparing toddler for new sibling, big brother big sister",
+    about: ["Sibling rivalry", "Sibling"],
+  },
+  "/es/blog/celos-del-hermano-mayor-con-el-bebe/": {
+    altPath: "/blog/toddler-jealous-of-new-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Toddler vs. new baby",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नया baby और बड़ा बच्चा",
+      },
+      {
+        path: "/he/blog/kina-batinok-hachadash/",
+        lead: "גם בעברית",
+        anchor: "פעוט ותינוק חדש",
+      },
+    ],
+    keywords:
+      "celos del hermano mayor con el bebé, mi hijo le pega al bebé, cuánto duran los celos por un hermanito, regresión por la llegada de un hermano, preparar a un niño para un hermanito, hermano mayor",
+    about: ["Sibling rivalry", "Sibling"],
+  },
+  "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/": {
+    altPath: "/blog/toddler-jealous-of-new-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Toddler vs. new baby",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/celos-del-hermano-mayor-con-el-bebe/",
+        lead: "También en español",
+        anchor: "Celos por el nuevo bebé",
+      },
+      {
+        path: "/he/blog/kina-batinok-hachadash/",
+        lead: "גם בעברית",
+        anchor: "פעוט ותינוק חדש",
+      },
+    ],
+    keywords:
+      "नए बच्चे से बड़े बच्चे की जलन, bada baccha chote baby ko marta hai, naye baby se jalan, छोटे भाई बहन के लिए बच्चे को तैयार करना, toddler jealous of new baby, बड़ा भाई बड़ी बहन",
+    about: ["Sibling rivalry", "Sibling"],
+  },
+  "/he/blog/kina-batinok-hachadash/": {
+    altPath: "/blog/toddler-jealous-of-new-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Toddler vs. new baby",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/celos-del-hermano-mayor-con-el-bebe/",
+        lead: "También en español",
+        anchor: "Celos por el nuevo bebé",
+      },
+      {
+        path: "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "नया baby और बड़ा बच्चा",
+      },
+    ],
+    keywords:
+      "קנאה בתינוק החדש, הילד מרביץ לתינוק, קנאת אחים, הכנת פעוט לאח חדש, רגרסיה אחרי לידת אח, אח בכור",
+    about: ["Sibling rivalry", "Sibling"],
+  },
   "/blog/how-to-read-to-a-toddler-who-wont-sit-still/": {
     altPath: "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/",
     switchCopy: {

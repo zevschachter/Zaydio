@@ -6,6 +6,10 @@
 export interface PostTopic { image: string; card: string; tag: string; color: string }
 
 export const POST_TOPICS: Record<string, PostTopic> = {
+  "/blog/toddler-jealous-of-new-baby/": { image: "/blog/share/en-toddler-jealous-of-new-baby.jpg", card: "/blog/share/en-toddler-jealous-of-new-baby-card.webp", tag: "Family", color: "#B83280" },
+  "/es/blog/celos-del-hermano-mayor-con-el-bebe/": { image: "/blog/share/es-celos-del-hermano-mayor-con-el-bebe.jpg", card: "/blog/share/es-celos-del-hermano-mayor-con-el-bebe-card.webp", tag: "Familia", color: "#B83280" },
+  "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/": { image: "/blog/share/hi-naye-baby-se-bade-bacche-ki-jalan.jpg", card: "/blog/share/hi-naye-baby-se-bade-bacche-ki-jalan-card.webp", tag: "परिवार", color: "#B83280" },
+  "/he/blog/kina-batinok-hachadash/": { image: "/blog/share/he-kina-batinok-hachadash.jpg", card: "/blog/share/he-kina-batinok-hachadash-card.webp", tag: "משפחה", color: "#B83280" },
   "/blog/how-to-read-to-a-toddler-who-wont-sit-still/": { image: "/blog/share/en-how-to-read-to-a-toddler-who-wont-sit-still.jpg", card: "/blog/share/en-how-to-read-to-a-toddler-who-wont-sit-still-card.webp", tag: "Learning", color: "#6C5CE7" },
   "/es/blog/como-leerle-a-un-nino-que-no-se-queda-quieto/": { image: "/blog/share/es-como-leerle-a-un-nino-que-no-se-queda-quieto.jpg", card: "/blog/share/es-como-leerle-a-un-nino-que-no-se-queda-quieto-card.webp", tag: "Aprendizaje", color: "#6C5CE7" },
   "/hi/blog/baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye/": { image: "/blog/share/hi-baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye.jpg", card: "/blog/share/hi-baccha-ek-jagah-nahi-baithta-kahani-kaise-sunaye-card.webp", tag: "सीखना", color: "#6C5CE7" },

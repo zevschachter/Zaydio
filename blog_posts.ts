@@ -221,6 +221,46 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     lang: "en",
+    path: "/blog/toddler-jealous-of-new-baby/",
+    title:
+      "The New Baby Is Here and the Toddler Is Not Impressed",
+    description:
+      "Toddler jealous of the new baby? What research says about hitting, clinging and baby talk, how long it lasts, and 7 things to try this week.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T04:00:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/celos-del-hermano-mayor-con-el-bebe/",
+    title:
+      "Llegó el bebé y tu hijo mayor no está nada impresionado",
+    description:
+      "¿Celos del hermano mayor con el bebé? Qué dicen los estudios sobre los golpes, la mamitis y hablar como bebé, cuánto dura y 7 cosas para probar.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T04:00:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/naye-baby-se-bade-bacche-ki-jalan/",
+    title:
+      "नया baby आ गया, और बड़ा बच्चा ज़रा भी impressed नहीं है",
+    description:
+      "Naye baby se bade bacche ki jalan? मारना, चिपकना और बच्चों जैसी बातें, इस पर रिसर्च क्या कहती है, यह कब तक चलता है, और 7 आसान तरीके।",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T04:00:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/kina-batinok-hachadash/",
+    title:
+      "התינוק החדש הגיע, והפעוט ממש לא מתרשם",
+    description:
+      "קנאה בתינוק החדש? מה המחקר אומר על מכות, היצמדות ודיבור תינוקי, כמה זמן זה נמשך, ו-7 דברים שאפשר לנסות כבר השבוע.",
+    datePublished: "2026-12-22",
+    publishAt: "2026-12-22T04:00:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/how-to-read-to-a-toddler-who-wont-sit-still/",
     title:
       "How to Read to a Toddler Who Won't Sit Still (Helmet Optional)",
