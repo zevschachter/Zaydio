@@ -275,7 +275,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Nana: la canción que todo el mundo reconoce (y la ciencia lo confirma)",
     description:
-      "Personas de 60 países escucharon canciones de 86 sociedades y reconocieron las nanas. Qué encontró un estudio de 2018 y cómo cantar la tuya esta noche.",
+      "Canciones de cuna para dormir bebés: personas de 60 países reconocieron nanas de 86 sociedades. Qué halló un estudio de 2018 y cómo cantar la tuya esta noche.",
     datePublished: "2026-12-28",
     publishAt: "2026-12-28T13:15:00-08:00",
   },
@@ -285,7 +285,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "लोरी: वह गाना जिसे पूरी दुनिया पहचानती है (विज्ञान भी यही कहता है)",
     description:
-      "Lori kya hai: 60 देशों के लोगों ने 86 समाजों के गाने सुने और लोरियाँ पहचान लीं। 2018 के एक अध्ययन में क्या मिला और आज रात अपनी लोरी कैसे गाएँ।",
+      "Baby lori क्यों काम करती है? 60 देशों के लोगों ने 86 समाजों के गाने सुनकर लोरियाँ पहचान लीं। 2018 की स्टडी, और बच्चे को सुलाने के लिए आज रात की लोरी।",
     datePublished: "2026-12-28",
     publishAt: "2026-12-28T13:15:00-08:00",
   },
@@ -365,7 +365,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "तुकबंदी है पढ़ना सीखने की छुपी practice: 1983 की एक मशहूर study में क्या मिला",
     description:
-      "जो बच्चे 4 साल की उम्र में बेमेल तुक वाला शब्द पहचान लेते थे, वे सालों बाद बेहतर पढ़ते थे। 1983 की एक मशहूर study, उसकी बारीक बातें और आज के तुक वाले खेल।",
+      "Bachon ki kavita सिर्फ़ मज़ा नहीं: 1983 की एक मशहूर स्टडी में तुक पहचानने वाले 4 साल के बच्चे सालों बाद बेहतर पढ़े। आज के तुकबंदी वाले खेल।",
     datePublished: "2026-12-27",
     publishAt: "2026-12-27T23:15:00-08:00",
   },
@@ -395,7 +395,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "¡Balbucea de vuelta! Cómo contestar el “ba-ba” de tu bebé moldea sus sonidos",
     description:
-      "Cuando respondes al balbuceo de tu bebé en el momento, sus sonidos cambian rápido. Qué encontró un estudio de Cornell con 60 bebés y cómo hacerlo en casa.",
+      "Balbuceo del bebé: cuando respondes a su “ba-ba” en el momento, sus sonidos cambian rápido. Qué halló un estudio de Cornell con 60 bebés y cómo hacerlo.",
     datePublished: "2026-12-27",
     publishAt: "2026-12-27T16:15:00-08:00",
   },
@@ -405,7 +405,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Babble back! बच्चे की “बा-बा” का जवाब देने से उसकी आवाज़ें कैसे बदलती हैं",
     description:
-      "Baby ki babbling ka jawab: जब माता-पिता तुरंत जवाब देते हैं, तो बच्चे की आवाज़ें जल्दी बदलती हैं। Cornell की 60 बच्चों वाली स्टडी और घर पर आज़माने के तरीक़े।",
+      "Bacha kab bolna shuru karta hai? पहले आती है babbling। Cornell की 60 बच्चों वाली स्टडी में तुरंत जवाब देने पर बच्चे की आवाज़ें जल्दी बदलीं। घर पर ऐसे करें।",
     datePublished: "2026-12-27",
     publishAt: "2026-12-27T16:15:00-08:00",
   },
@@ -435,7 +435,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Maternés: por qué tu voz de bebé es en secreto una clase de lenguaje",
     description:
-      "Esa voz cantadita que le pones al bebé se llama maternés. Un estudio con coaching halló más conversación y más palabras a los 18 meses. Cómo usarla en casa.",
+      "¿Cómo estimular el lenguaje de un bebé? Con esa voz cantadita llamada maternés. Un estudio halló más conversación y más palabras a los 18 meses. Cómo usarla.",
     datePublished: "2026-12-27",
     publishAt: "2026-12-27T09:15:00-08:00",
   },
@@ -445,7 +445,7 @@ export const BLOG_POSTS: BlogPost[] = [
     title:
       "Parentese: baby से बात करने वाली आपकी मज़ेदार आवाज़ असल में भाषा का पाठ है",
     description:
-      "Baby से सुर में बात करने वाली आवाज़ का नाम है parentese। एक coaching study में इससे ज़्यादा बातचीत और 18 महीने पर ज़्यादा शब्द दिखे। घर पर ऐसे आज़माएँ।",
+      "Bacche ko bolna kaise sikhayen? Baby से सुर में बात करने वाली आवाज़ (parentese) पर एक स्टडी में 18 महीने पर ज़्यादा शब्द दिखे। घर पर ऐसे आज़माएँ।",
     datePublished: "2026-12-27",
     publishAt: "2026-12-27T09:15:00-08:00",
   },
