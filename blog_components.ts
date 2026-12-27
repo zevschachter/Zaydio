@@ -68,6 +68,1062 @@ export interface PostComponents {
  * own language spots it.
  */
 export const POST_COMPONENTS: Record<string, PostComponents> = {
+  "/blog/gobbledygook-how-babies-find-words/": {
+    altPath: "/es/blog/galimatias-como-los-bebes-encuentran-palabras/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Galimatías",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-shabd-kaise-pehchante-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गिटपिट",
+      },
+      {
+        path: "/he/blog/eich-tinokot-motzim-milim/",
+        lead: "גם בעברית",
+        anchor: "קשקוש",
+      },
+    ],
+    keywords:
+      "how babies learn words, statistical learning, infant word segmentation, baby language development, talking to baby, 8 month old baby, Saffran Aslin Newport 1996",
+    about: ["Infant statistical learning", "Word segmentation in speech"],
+  },
+  "/es/blog/galimatias-como-los-bebes-encuentran-palabras/": {
+    altPath: "/blog/gobbledygook-how-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Gobbledygook",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-shabd-kaise-pehchante-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गिटपिट",
+      },
+      {
+        path: "/he/blog/eich-tinokot-motzim-milim/",
+        lead: "גם בעברית",
+        anchor: "קשקוש",
+      },
+    ],
+    keywords:
+      "cómo aprenden palabras los bebés, aprendizaje estadístico, desarrollo del lenguaje del bebé, hablarle al bebé, bebé de 8 meses, segmentación de palabras, estudio Saffran 1996",
+    about: ["Infant statistical learning", "Word segmentation in speech"],
+  },
+  "/hi/blog/baby-shabd-kaise-pehchante-hain/": {
+    altPath: "/blog/gobbledygook-how-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Gobbledygook",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/galimatias-como-los-bebes-encuentran-palabras/",
+        lead: "También en español",
+        anchor: "Galimatías",
+      },
+      {
+        path: "/he/blog/eich-tinokot-motzim-milim/",
+        lead: "גם בעברית",
+        anchor: "קשקוש",
+      },
+    ],
+    keywords:
+      "baby शब्द कैसे सीखते हैं, बच्चे का बोलना, statistical learning, baby language development, 8 महीने का baby, बच्चे से बात करना, Saffran study 1996",
+    about: ["Infant statistical learning", "Word segmentation in speech"],
+  },
+  "/he/blog/eich-tinokot-motzim-milim/": {
+    altPath: "/blog/gobbledygook-how-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Gobbledygook",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/galimatias-como-los-bebes-encuentran-palabras/",
+        lead: "También en español",
+        anchor: "Galimatías",
+      },
+      {
+        path: "/hi/blog/baby-shabd-kaise-pehchante-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गिटपिट",
+      },
+    ],
+    keywords:
+      "איך תינוקות לומדים מילים, למידה סטטיסטית, התפתחות שפה אצל תינוקות, דיבור עם תינוק, תינוק בן 8 חודשים, זיהוי מילים בדיבור, מחקר Saffran 1996",
+    about: ["Infant statistical learning", "Word segmentation in speech"],
+  },
+  "/blog/ditty-songs-help-find-words/": {
+    altPath: "/es/blog/tonadillas-para-aprender-palabras/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Tonadillas y palabras nuevas",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/geet-se-shabd-pehchanna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छोटे गीत और नए शब्द",
+      },
+      {
+        path: "/he/blog/pizmonim-limtziat-milim/",
+        lead: "גם בעברית",
+        anchor: "פזמונים ומילים חדשות",
+      },
+    ],
+    keywords:
+      "ditty, songs help learn words, singing and language learning, learning words through song, speech segmentation, kids songs vocabulary, Schön 2008",
+    about: ["Songs and word learning", "Speech segmentation"],
+  },
+  "/es/blog/tonadillas-para-aprender-palabras/": {
+    altPath: "/blog/ditty-songs-help-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Ditties and new words",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/geet-se-shabd-pehchanna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छोटे गीत और नए शब्द",
+      },
+      {
+        path: "/he/blog/pizmonim-limtziat-milim/",
+        lead: "גם בעברית",
+        anchor: "פזמונים ומילים חדשות",
+      },
+    ],
+    keywords:
+      "tonadilla, canciones para aprender palabras, cantar y aprender idiomas, aprender palabras cantando, vocabulario infantil, canciones infantiles, ditty",
+    about: ["Songs and word learning", "Speech segmentation"],
+  },
+  "/hi/blog/geet-se-shabd-pehchanna/": {
+    altPath: "/blog/ditty-songs-help-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Ditties and new words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/tonadillas-para-aprender-palabras/",
+        lead: "También en español",
+        anchor: "Tonadillas y palabras nuevas",
+      },
+      {
+        path: "/he/blog/pizmonim-limtziat-milim/",
+        lead: "גם בעברית",
+        anchor: "פזמונים ומילים חדשות",
+      },
+    ],
+    keywords:
+      "गीत, गाने से शब्द सीखना, geet se shabd seekhna, बच्चों के गाने, भाषा सीखना, नए शब्द, ditty, बच्चों की शब्दावली",
+    about: ["Songs and word learning", "Speech segmentation"],
+  },
+  "/he/blog/pizmonim-limtziat-milim/": {
+    altPath: "/blog/ditty-songs-help-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Ditties and new words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/tonadillas-para-aprender-palabras/",
+        lead: "También en español",
+        anchor: "Tonadillas y palabras nuevas",
+      },
+      {
+        path: "/hi/blog/geet-se-shabd-pehchanna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "छोटे गीत और नए शब्द",
+      },
+    ],
+    keywords:
+      "פזמון, שירים ללימוד מילים, שירה ולימוד שפה, ללמוד מילים בשירה, אוצר מילים לילדים, שירי ילדים, ditty",
+    about: ["Songs and word learning", "Speech segmentation"],
+  },
+  "/blog/timbre-babies-remember-how-songs-sound/": {
+    altPath: "/es/blog/timbre-los-bebes-recuerdan-como-suena-una-cancion/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "El timbre y la memoria",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Timbre और बच्चे की याद",
+      },
+      {
+        path: "/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/",
+        lead: "גם בעברית",
+        anchor: "טמבר וזיכרון של תינוקות",
+      },
+    ],
+    keywords:
+      "timbre, what is timbre, babies remember music, infant music memory, wrong version of song, toddler favorite song, tempo, Developmental Science study",
+    about: ["Musical timbre", "Infant memory for music"],
+  },
+  "/es/blog/timbre-los-bebes-recuerdan-como-suena-una-cancion/": {
+    altPath: "/blog/timbre-babies-remember-how-songs-sound/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Timbre and baby memory",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Timbre और बच्चे की याद",
+      },
+      {
+        path: "/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/",
+        lead: "גם בעברית",
+        anchor: "טמבר וזיכרון של תינוקות",
+      },
+    ],
+    keywords:
+      "timbre, qué es el timbre musical, los bebés recuerdan la música, memoria musical del bebé, canción favorita del niño, versión equivocada, tempo",
+    about: ["Musical timbre", "Infant memory for music"],
+  },
+  "/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/": {
+    altPath: "/blog/timbre-babies-remember-how-songs-sound/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Timbre and baby memory",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/timbre-los-bebes-recuerdan-como-suena-una-cancion/",
+        lead: "También en español",
+        anchor: "El timbre y la memoria",
+      },
+      {
+        path: "/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/",
+        lead: "גם בעברית",
+        anchor: "טמבר וזיכרון של תינוקות",
+      },
+    ],
+    keywords:
+      "timbre, timbre क्या है, आवाज़ का रंग, बच्चे संगीत याद रखते हैं, बच्चों की musical याददाश्त, पसंदीदा गाना, ग़लत version, tempo",
+    about: ["Musical timbre", "Infant memory for music"],
+  },
+  "/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/": {
+    altPath: "/blog/timbre-babies-remember-how-songs-sound/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Timbre and baby memory",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/timbre-los-bebes-recuerdan-como-suena-una-cancion/",
+        lead: "También en español",
+        anchor: "El timbre y la memoria",
+      },
+      {
+        path: "/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Timbre और बच्चे की याद",
+      },
+    ],
+    keywords:
+      "טמבר, גוון קול, מה זה טמבר, תינוקות זוכרים מוזיקה, זיכרון מוזיקלי של תינוקות, השיר האהוב של הילד, גרסה לא נכונה, טמפו",
+    about: ["Musical timbre", "Infant memory for music"],
+  },
+  "/blog/tickle-rhymes-help-babies-find-words/": {
+    altPath: "/es/blog/cosquillas-y-palabras-del-bebe/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Cosquillas y palabras",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गुदगुदी और baby के शब्द",
+      },
+      {
+        path: "/he/blog/digdugim-vemilim-letinok/",
+        lead: "גם בעברית",
+        anchor: "דגדוגים ומילים",
+      },
+    ],
+    keywords:
+      "tickle rhymes, this little piggy, touch and word learning, baby word learning, head shoulders knees and toes, body part words, infant touch study, Developmental Science",
+    about: ["Infant word segmentation", "Touch in caregiver-infant interaction"],
+  },
+  "/es/blog/cosquillas-y-palabras-del-bebe/": {
+    altPath: "/blog/tickle-rhymes-help-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Touch and baby words",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गुदगुदी और baby के शब्द",
+      },
+      {
+        path: "/he/blog/digdugim-vemilim-letinok/",
+        lead: "גם בעברית",
+        anchor: "דגדוגים ומילים",
+      },
+    ],
+    keywords:
+      "cosquillas al bebé, este dedito compró un huevito, cabeza hombros rodillas y pies, juegos de tocar y cantar, palabras del bebé, partes del cuerpo, estudio sobre el tacto y el lenguaje, Developmental Science",
+    about: ["Infant word segmentation", "Touch in caregiver-infant interaction"],
+  },
+  "/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/": {
+    altPath: "/blog/tickle-rhymes-help-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Touch and baby words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cosquillas-y-palabras-del-bebe/",
+        lead: "También en español",
+        anchor: "Cosquillas y palabras",
+      },
+      {
+        path: "/he/blog/digdugim-vemilim-letinok/",
+        lead: "גם בעברית",
+        anchor: "דגדוגים ומילים",
+      },
+    ],
+    keywords:
+      "गुदगुदी, बच्चे को गुदगुदी, gudgudi wale khel, छूकर गाने वाले खेल, head shoulders knees and toes, शरीर के अंगों के नाम, baby ke pehle shabd, touch study, Developmental Science",
+    about: ["Infant word segmentation", "Touch in caregiver-infant interaction"],
+  },
+  "/he/blog/digdugim-vemilim-letinok/": {
+    altPath: "/blog/tickle-rhymes-help-babies-find-words/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Touch and baby words",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/cosquillas-y-palabras-del-bebe/",
+        lead: "También en español",
+        anchor: "Cosquillas y palabras",
+      },
+      {
+        path: "/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "गुदगुदी और baby के शब्द",
+      },
+    ],
+    keywords:
+      "דגדוג לתינוק, משחקי דגדוגים, שירים עם מגע, ראש כתפיים ברכיים ואצבעות, מילים ראשונות של תינוק, חלקי גוף, מחקר על מגע ושפה, Developmental Science",
+    about: ["Infant word segmentation", "Touch in caregiver-infant interaction"],
+  },
+  "/blog/making-music-with-your-baby/": {
+    altPath: "/es/blog/hacer-musica-con-tu-bebe/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Hacer música con tu bebé",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ke-saath-sangeet-banana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby के साथ संगीत बनाना",
+      },
+      {
+        path: "/he/blog/lenagen-yachad-im-hatinok/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה יחד עם התינוק",
+      },
+    ],
+    keywords:
+      "baby music class, making music with baby, active music for infants, homemade baby instruments, kazoo for kids, kitchen drum kit, Developmental Science study",
+    about: ["Active music-making in infancy", "Parent-infant music classes"],
+  },
+  "/es/blog/hacer-musica-con-tu-bebe/": {
+    altPath: "/blog/making-music-with-your-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Making music with your baby",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ke-saath-sangeet-banana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby के साथ संगीत बनाना",
+      },
+      {
+        path: "/he/blog/lenagen-yachad-im-hatinok/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה יחד עם התינוק",
+      },
+    ],
+    keywords:
+      "clase de música para bebés, hacer música con el bebé, música activa para bebés, instrumentos caseros para bebés, kazoo para niños, mirlitón, batería de cocina",
+    about: ["Active music-making in infancy", "Parent-infant music classes"],
+  },
+  "/hi/blog/baby-ke-saath-sangeet-banana/": {
+    altPath: "/blog/making-music-with-your-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Making music with your baby",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/hacer-musica-con-tu-bebe/",
+        lead: "También en español",
+        anchor: "Hacer música con tu bebé",
+      },
+      {
+        path: "/he/blog/lenagen-yachad-im-hatinok/",
+        lead: "גם בעברית",
+        anchor: "מוזיקה יחד עם התינוק",
+      },
+    ],
+    keywords:
+      "baby music class, baby के साथ संगीत, babies के लिए संगीत, घर पर बने बाजे, बच्चों के लिए kazoo, रसोई का drum kit, Developmental Science रिसर्च",
+    about: ["Active music-making in infancy", "Parent-infant music classes"],
+  },
+  "/he/blog/lenagen-yachad-im-hatinok/": {
+    altPath: "/blog/making-music-with-your-baby/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Making music with your baby",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/hacer-musica-con-tu-bebe/",
+        lead: "También en español",
+        anchor: "Hacer música con tu bebé",
+      },
+      {
+        path: "/hi/blog/baby-ke-saath-sangeet-banana/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby के साथ संगीत बनाना",
+      },
+    ],
+    keywords:
+      "חוג מוזיקה לתינוקות, לנגן עם התינוק, מוזיקה פעילה לתינוקות, כלי נגינה ביתיים, קאזו לילדים, תופים מסירים, מחקר Developmental Science",
+    about: ["Active music-making in infancy", "Parent-infant music classes"],
+  },
+  "/blog/background-tv-toddler-play-study/": {
+    altPath: "/es/blog/television-de-fondo-y-el-juego-infantil/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "La tele de fondo y el juego",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/background-tv-aur-bacchon-ka-khel/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Background TV और बच्चों का खेल",
+      },
+      {
+        path: "/he/blog/televizia-bareka-umischak-peutim/",
+        lead: "גם בעברית",
+        anchor: "טלוויזיה ברקע ומשחק",
+      },
+    ],
+    keywords:
+      "hullabaloo, background TV, background television toddlers, TV on in the background, toddler attention span, toddler play, screen time, Child Development study 2008",
+    about: ["Background television", "Toddler play and attention"],
+  },
+  "/es/blog/television-de-fondo-y-el-juego-infantil/": {
+    altPath: "/blog/background-tv-toddler-play-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Background TV and play",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/background-tv-aur-bacchon-ka-khel/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Background TV और बच्चों का खेल",
+      },
+      {
+        path: "/he/blog/televizia-bareka-umischak-peutim/",
+        lead: "גם בעברית",
+        anchor: "טלוויזיה ברקע ומשחק",
+      },
+    ],
+    keywords:
+      "algarabía, televisión de fondo, tele prendida de fondo, niños pequeños y televisión, atención de los niños pequeños, juego infantil, tiempo de pantalla, estudio Child Development 2008",
+    about: ["Background television", "Toddler play and attention"],
+  },
+  "/hi/blog/background-tv-aur-bacchon-ka-khel/": {
+    altPath: "/blog/background-tv-toddler-play-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Background TV and play",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/television-de-fondo-y-el-juego-infantil/",
+        lead: "También en español",
+        anchor: "La tele de fondo y el juego",
+      },
+      {
+        path: "/he/blog/televizia-bareka-umischak-peutim/",
+        lead: "גם בעברית",
+        anchor: "טלוויזיה ברקע ומשחק",
+      },
+    ],
+    keywords:
+      "हंगामा, background TV, बच्चे और TV, TV चालू रहना, बच्चों का ध्यान, toddler का खेल, screen time, background tv effects on toddlers in hindi",
+    about: ["Background television", "Toddler play and attention"],
+  },
+  "/he/blog/televizia-bareka-umischak-peutim/": {
+    altPath: "/blog/background-tv-toddler-play-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Background TV and play",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/television-de-fondo-y-el-juego-infantil/",
+        lead: "También en español",
+        anchor: "La tele de fondo y el juego",
+      },
+      {
+        path: "/hi/blog/background-tv-aur-bacchon-ka-khel/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Background TV और बच्चों का खेल",
+      },
+    ],
+    keywords:
+      "המולה, טלוויזיה ברקע, טלוויזיה דולקת ברקע, פעוטות וטלוויזיה, קשב של פעוטות, משחק של פעוטות, זמן מסך, מחקר Child Development 2008",
+    about: ["Background television", "Toddler play and attention"],
+  },
+  "/blog/earworm-why-kids-songs-get-stuck-in-your-head/": {
+    altPath: "/es/blog/por-que-las-canciones-infantiles-se-pegan/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Canciones pegadizas",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दिमाग़ में अटके गाने",
+      },
+      {
+        path: "/he/blog/tolaat-ozen-shirei-yeladim/",
+        lead: "גם בעברית",
+        anchor: "תולעת אוזן ושירי ילדים",
+      },
+    ],
+    keywords:
+      "earworm, song stuck in head, why songs get stuck in your head, catchy kids songs, Ohrwurm, involuntary musical imagery, music and memory",
+    about: ["Involuntary musical imagery (earworms)", "Music and memory"],
+  },
+  "/es/blog/por-que-las-canciones-infantiles-se-pegan/": {
+    altPath: "/blog/earworm-why-kids-songs-get-stuck-in-your-head/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Earworms and kids' songs",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दिमाग़ में अटके गाने",
+      },
+      {
+        path: "/he/blog/tolaat-ozen-shirei-yeladim/",
+        lead: "גם בעברית",
+        anchor: "תולעת אוזן ושירי ילדים",
+      },
+    ],
+    keywords:
+      "canción pegadiza, canción pegada en la cabeza, por qué se pegan las canciones, canciones infantiles pegadizas, earworm, gusano de oído, música y memoria",
+    about: ["Involuntary musical imagery (earworms)", "Music and memory"],
+  },
+  "/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/": {
+    altPath: "/blog/earworm-why-kids-songs-get-stuck-in-your-head/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Earworms and kids' songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-las-canciones-infantiles-se-pegan/",
+        lead: "También en español",
+        anchor: "Canciones pegadizas",
+      },
+      {
+        path: "/he/blog/tolaat-ozen-shirei-yeladim/",
+        lead: "גם בעברית",
+        anchor: "תולעת אוזן ושירי ילדים",
+      },
+    ],
+    keywords:
+      "earworm, गाना दिमाग़ में अटक गया, gaana dimaag mein atak gaya, बच्चों के गाने, catchy गाने, संगीत और याददाश्त, Ohrwurm",
+    about: ["Involuntary musical imagery (earworms)", "Music and memory"],
+  },
+  "/he/blog/tolaat-ozen-shirei-yeladim/": {
+    altPath: "/blog/earworm-why-kids-songs-get-stuck-in-your-head/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Earworms and kids' songs",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/por-que-las-canciones-infantiles-se-pegan/",
+        lead: "También en español",
+        anchor: "Canciones pegadizas",
+      },
+      {
+        path: "/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दिमाग़ में अटके गाने",
+      },
+    ],
+    keywords:
+      "תולעת אוזן, שיר תקוע בראש, למה שירים נתקעים בראש, שירי ילדים קליטים, earworm, מוזיקה וזיכרון",
+    about: ["Involuntary musical imagery (earworms)", "Music and memory"],
+  },
+  "/blog/parentese-baby-talk-research/": {
+    altPath: "/es/blog/maternes-hablarle-al-bebe/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "El maternés y el bebé",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-se-parentese-mein-baat/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Parentese और baby की बोली",
+      },
+      {
+        path: "/he/blog/parentese-dibur-letinok/",
+        lead: "גם בעברית",
+        anchor: "פרנטיז ודיבור לתינוק",
+      },
+    ],
+    keywords:
+      "parentese, baby talk, motherese, talking to baby, infant directed speech, conversational turns, baby language development, first words, PNAS study 2020",
+    about: ["Infant-directed speech (parentese)", "Early language development"],
+  },
+  "/es/blog/maternes-hablarle-al-bebe/": {
+    altPath: "/blog/parentese-baby-talk-research/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Parentese and baby talk",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-se-parentese-mein-baat/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Parentese और baby की बोली",
+      },
+      {
+        path: "/he/blog/parentese-dibur-letinok/",
+        lead: "גם בעברית",
+        anchor: "פרנטיז ודיבור לתינוק",
+      },
+    ],
+    keywords:
+      "maternés, hablarle al bebé, habla dirigida al bebé, voz de bebé, desarrollo del lenguaje del bebé, primeras palabras, turnos de conversación, parentese, estudio PNAS 2020",
+    about: ["Infant-directed speech (parentese)", "Early language development"],
+  },
+  "/hi/blog/baby-se-parentese-mein-baat/": {
+    altPath: "/blog/parentese-baby-talk-research/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Parentese and baby talk",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/maternes-hablarle-al-bebe/",
+        lead: "También en español",
+        anchor: "El maternés y el bebé",
+      },
+      {
+        path: "/he/blog/parentese-dibur-letinok/",
+        lead: "גם בעברית",
+        anchor: "פרנטיז ודיבור לתינוק",
+      },
+    ],
+    keywords:
+      "parentese, बच्चों वाली आवाज़, baby se baat kaise kare, बच्चे को बोलना कैसे सिखाएँ, bacche ko bolna kaise sikhaye, motherese, बच्चे के पहले शब्द, baby language development, PNAS study 2020",
+    about: ["Infant-directed speech (parentese)", "Early language development"],
+  },
+  "/he/blog/parentese-dibur-letinok/": {
+    altPath: "/blog/parentese-baby-talk-research/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Parentese and baby talk",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/maternes-hablarle-al-bebe/",
+        lead: "También en español",
+        anchor: "El maternés y el bebé",
+      },
+      {
+        path: "/hi/blog/baby-se-parentese-mein-baat/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Parentese और baby की बोली",
+      },
+    ],
+    keywords:
+      "פרנטיז, דיבור לתינוק, קול של תינוקות, שפת תינוקות, התפתחות שפה אצל תינוקות, מילים ראשונות, parentese, motherese, מחקר PNAS 2020",
+    about: ["Infant-directed speech (parentese)", "Early language development"],
+  },
+  "/blog/babble-back-baby-babbling-study/": {
+    altPath: "/es/blog/responder-al-balbuceo-del-bebe/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Responder al balbuceo",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ki-babbling-ka-jawab-do/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Babbling का जवाब",
+      },
+      {
+        path: "/he/blog/laanot-lemilmul-hatinok/",
+        lead: "גם בעברית",
+        anchor: "לענות למלמול",
+      },
+    ],
+    keywords:
+      "baby babbling, babbling stage, responding to baby babbling, baby talk, infant language development, Goldstein Schwade study, serve and return",
+    about: ["Infant babbling", "Contingent parent responses"],
+  },
+  "/es/blog/responder-al-balbuceo-del-bebe/": {
+    altPath: "/blog/babble-back-baby-babbling-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babble back",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ki-babbling-ka-jawab-do/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Babbling का जवाब",
+      },
+      {
+        path: "/he/blog/laanot-lemilmul-hatinok/",
+        lead: "גם בעברית",
+        anchor: "לענות למלמול",
+      },
+    ],
+    keywords:
+      "balbuceo del bebé, etapa del balbuceo, cómo responder al balbuceo, desarrollo del lenguaje del bebé, bebé de 9 meses, estudio Goldstein Schwade, hablarle al bebé",
+    about: ["Infant babbling", "Contingent parent responses"],
+  },
+  "/hi/blog/baby-ki-babbling-ka-jawab-do/": {
+    altPath: "/blog/babble-back-baby-babbling-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babble back",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/responder-al-balbuceo-del-bebe/",
+        lead: "También en español",
+        anchor: "Responder al balbuceo",
+      },
+      {
+        path: "/he/blog/laanot-lemilmul-hatinok/",
+        lead: "גם בעברית",
+        anchor: "לענות למלמול",
+      },
+    ],
+    keywords:
+      "बच्चे की babbling, baby babbling, तुतलाना, baby kab bolna shuru karta hai, बच्चे से बात करना, 9 महीने का baby, Goldstein Schwade study",
+    about: ["Infant babbling", "Contingent parent responses"],
+  },
+  "/he/blog/laanot-lemilmul-hatinok/": {
+    altPath: "/blog/babble-back-baby-babbling-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babble back",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/responder-al-balbuceo-del-bebe/",
+        lead: "También en español",
+        anchor: "Responder al balbuceo",
+      },
+      {
+        path: "/hi/blog/baby-ki-babbling-ka-jawab-do/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Babbling का जवाब",
+      },
+    ],
+    keywords:
+      "מלמול תינוקות, שלב המלמול, איך לענות למלמול, התפתחות שפה אצל תינוקות, תינוק בן 9 חודשים, דיבור עם תינוק, מחקר Goldstein Schwade",
+    about: ["Infant babbling", "Contingent parent responses"],
+  },
+  "/blog/nursery-rhymes-and-learning-to-read/": {
+    altPath: "/es/blog/rimas-infantiles-y-aprender-a-leer/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Las rimas y la lectura",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/tukbandi-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "तुकबंदी और पढ़ना",
+      },
+      {
+        path: "/he/blog/charuzim-velimud-kria/",
+        lead: "גם בעברית",
+        anchor: "חרוזים וקריאה",
+      },
+    ],
+    keywords:
+      "nursery rhymes and reading, rhyming games for kids, phonological awareness, learning to read, rhyme and alliteration, Bradley and Bryant 1983, preschool literacy",
+    about: ["Rhyme awareness and early reading", "Phonological awareness"],
+  },
+  "/es/blog/rimas-infantiles-y-aprender-a-leer/": {
+    altPath: "/blog/nursery-rhymes-and-learning-to-read/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Rhymes and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/tukbandi-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "तुकबंदी और पढ़ना",
+      },
+      {
+        path: "/he/blog/charuzim-velimud-kria/",
+        lead: "גם בעברית",
+        anchor: "חרוזים וקריאה",
+      },
+    ],
+    keywords:
+      "rimas infantiles, rimas para niños, aprender a leer, conciencia fonológica, juegos de rimas, rima y aliteración, lectoescritura preescolar, Bradley y Bryant 1983",
+    about: ["Rhyme awareness and early reading", "Phonological awareness"],
+  },
+  "/hi/blog/tukbandi-aur-padhna-seekhna/": {
+    altPath: "/blog/nursery-rhymes-and-learning-to-read/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Rhymes and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/rimas-infantiles-y-aprender-a-leer/",
+        lead: "También en español",
+        anchor: "Las rimas y la lectura",
+      },
+      {
+        path: "/he/blog/charuzim-velimud-kria/",
+        lead: "גם בעברית",
+        anchor: "חרוזים וקריאה",
+      },
+    ],
+    keywords:
+      "बच्चों की तुकबंदी, बच्चों की कविताएँ, bacche ko padhna kaise sikhaye, phonological awareness, तुक वाले खेल, nursery rhymes in Hindi, preschool literacy, Bradley and Bryant 1983",
+    about: ["Rhyme awareness and early reading", "Phonological awareness"],
+  },
+  "/he/blog/charuzim-velimud-kria/": {
+    altPath: "/blog/nursery-rhymes-and-learning-to-read/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Rhymes and reading",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/rimas-infantiles-y-aprender-a-leer/",
+        lead: "También en español",
+        anchor: "Las rimas y la lectura",
+      },
+      {
+        path: "/hi/blog/tukbandi-aur-padhna-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "तुकबंदी और पढ़ना",
+      },
+    ],
+    keywords:
+      "חרוזים לילדים, שירים מתחרזים לפעוטות, הכנה לקריאה, מודעות פונולוגית, משחקי חרוזים, חרוז ואליטרציה, למידת קריאה בגן, Bradley and Bryant 1983",
+    about: ["Rhyme awareness and early reading", "Phonological awareness"],
+  },
+  "/blog/babies-dance-to-music-study/": {
+    altPath: "/es/blog/los-bebes-bailan-con-la-musica/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Los bebés y el baile",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-music-par-kyon-nachte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby और नाच",
+      },
+      {
+        path: "/he/blog/tinokot-rokdim-lemusika/",
+        lead: "גם בעברית",
+        anchor: "תינוקות וריקוד",
+      },
+    ],
+    keywords:
+      "babies dancing to music, baby moves to music, infant rhythm, baby dance, toddler freeze dance, kitchen dance party, PNAS infant study",
+    about: ["Infant rhythmic movement", "Music and dance in early childhood"],
+  },
+  "/es/blog/los-bebes-bailan-con-la-musica/": {
+    altPath: "/blog/babies-dance-to-music-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babies and dancing",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-music-par-kyon-nachte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby और नाच",
+      },
+      {
+        path: "/he/blog/tinokot-rokdim-lemusika/",
+        lead: "גם בעברית",
+        anchor: "תינוקות וריקוד",
+      },
+    ],
+    keywords:
+      "bebés bailando, bebé se mueve con la música, ritmo en bebés, baile para bebés, baile de estatuas, fiesta de baile en casa, estudio PNAS bebés",
+    about: ["Infant rhythmic movement", "Music and dance in early childhood"],
+  },
+  "/hi/blog/baby-music-par-kyon-nachte-hain/": {
+    altPath: "/blog/babies-dance-to-music-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babies and dancing",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/los-bebes-bailan-con-la-musica/",
+        lead: "También en español",
+        anchor: "Los bebés y el baile",
+      },
+      {
+        path: "/he/blog/tinokot-rokdim-lemusika/",
+        lead: "גם בעברית",
+        anchor: "תינוקות וריקוד",
+      },
+    ],
+    keywords:
+      "baby का नाचना, संगीत पर नाचता baby, babies और ताल, baby dance, toddler freeze dance, घर पर dance party, PNAS रिसर्च",
+    about: ["Infant rhythmic movement", "Music and dance in early childhood"],
+  },
+  "/he/blog/tinokot-rokdim-lemusika/": {
+    altPath: "/blog/babies-dance-to-music-study/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Babies and dancing",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/los-bebes-bailan-con-la-musica/",
+        lead: "También en español",
+        anchor: "Los bebés y el baile",
+      },
+      {
+        path: "/hi/blog/baby-music-par-kyon-nachte-hain/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "Baby और नाच",
+      },
+    ],
+    keywords:
+      "תינוקות רוקדים, תינוק זז למוזיקה, קצב אצל תינוקות, ריקוד לתינוקות, ריקוד פסלים לפעוטות, מסיבת ריקודים בבית, מחקר PNAS",
+    about: ["Infant rhythmic movement", "Music and dance in early childhood"],
+  },
+  "/blog/lullabies-universal-language/": {
+    altPath: "/es/blog/las-nanas-idioma-universal/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "Nanas del mundo",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/lori-duniya-ki-saanjhi-bhasha/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दुनिया भर की लोरियाँ",
+      },
+      {
+        path: "/he/blog/shir-eres-safa-universalit/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש מכל העולם",
+      },
+    ],
+    keywords:
+      "lullaby, lullabies around the world, what makes a lullaby, universal lullabies, lullaby origin, singing to baby, bedtime songs, Current Biology song study",
+    about: ["Lullabies across cultures", "Song form and function"],
+  },
+  "/es/blog/las-nanas-idioma-universal/": {
+    altPath: "/blog/lullabies-universal-language/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Lullabies around the world",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/lori-duniya-ki-saanjhi-bhasha/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दुनिया भर की लोरियाँ",
+      },
+      {
+        path: "/he/blog/shir-eres-safa-universalit/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש מכל העולם",
+      },
+    ],
+    keywords:
+      "nanas, canciones de cuna, canciones de cuna del mundo, qué es una nana, origen de la palabra nana, arrullar, cantarle al bebé, canciones para dormir",
+    about: ["Lullabies across cultures", "Song form and function"],
+  },
+  "/hi/blog/lori-duniya-ki-saanjhi-bhasha/": {
+    altPath: "/blog/lullabies-universal-language/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Lullabies around the world",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/las-nanas-idioma-universal/",
+        lead: "También en español",
+        anchor: "Nanas del mundo",
+      },
+      {
+        path: "/he/blog/shir-eres-safa-universalit/",
+        lead: "גם בעברית",
+        anchor: "שירי ערש מכל העולם",
+      },
+    ],
+    keywords:
+      "लोरी, lori, बच्चों की लोरी, दुनिया भर की लोरियाँ, लोरी क्या है, lullaby meaning in hindi, बच्चे को सुलाने के गाने, baby ko sulane ke gaane",
+    about: ["Lullabies across cultures", "Song form and function"],
+  },
+  "/he/blog/shir-eres-safa-universalit/": {
+    altPath: "/blog/lullabies-universal-language/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Lullabies around the world",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/las-nanas-idioma-universal/",
+        lead: "También en español",
+        anchor: "Nanas del mundo",
+      },
+      {
+        path: "/hi/blog/lori-duniya-ki-saanjhi-bhasha/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "दुनिया भर की लोरियाँ",
+      },
+    ],
+    keywords:
+      "שיר ערש, שירי ערש, שירי ערש מכל העולם, מה זה שיר ערש, מקור המילה ערש, שירים להרדמה, לשיר לתינוק, שירי שינה לפעוטות",
+    about: ["Lullabies across cultures", "Song form and function"],
+  },
   "/blog/toddler-jealous-of-new-baby/": {
     altPath: "/es/blog/celos-del-hermano-mayor-con-el-bebe/",
     switchCopy: {
