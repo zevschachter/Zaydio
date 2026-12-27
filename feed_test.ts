@@ -9,9 +9,9 @@ Deno.test("blog_posts drive EN, ES, HI and HE feeds", () => {
   const hi = postsForLang("hi");
   const he = postsForLang("he");
   assertEquals(en.length + es.length + hi.length + he.length, BLOG_POSTS.length);
-  assertEquals(en[0].path, "/blog/how-kids-learn-new-words/");
-  assertEquals(es[0].path, "/es/blog/como-aprenden-palabras-nuevas-los-ninos/");
-  assertEquals(hi[0].path, "/hi/blog/bacche-naye-shabd-kaise-seekhte-hain/");
+  assertEquals(en[0].path, "/blog/background-tv-toddler-play-study/");
+  assertEquals(es[0].path, "/es/blog/television-de-fondo-y-el-juego-infantil/");
+  assertEquals(hi[0].path, "/hi/blog/background-tv-aur-bacchon-ka-khel/");
 });
 
 Deno.test("buildBlogFeedXml HI is a Hindi channel that hides scheduled posts", () => {

@@ -395,7 +395,7 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       },
     ],
     keywords:
-      "गुदगुदी, बच्चे को गुदगुदी, gudgudi wale khel, छूकर गाने वाले खेल, head shoulders knees and toes, शरीर के अंगों के नाम, baby ke pehle shabd, touch study, Developmental Science",
+      "गुदगुदी, बच्चे को गुदगुदी, gudgudi wale khel, छूकर गाने वाले खेल, head shoulders knees and toes, शरीर के अंगों के नाम, baby ke pehle shabd, touch study",
     about: ["Infant word segmentation", "Touch in caregiver-infant interaction"],
   },
   "/he/blog/digdugim-vemilim-letinok/": {
