@@ -26,8 +26,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Hullabaloo! How a TV Nobody's Watching Shortens Your Toddler's Play",
     description:
       "In a 2008 study, a game show nobody was watching cut 1- to 3-year-olds' play short. What the researchers found, and easy ways to turn the background noise down.",
-    datePublished: "2027-01-07",
-    publishAt: "2027-01-07T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T07:15:00-08:00",
   },
   {
     lang: "es",
@@ -36,8 +36,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "¡Algarabía! Cómo una tele que nadie mira acorta el juego de tu hijo",
     description:
       "En un estudio de 2008, un concurso de tele que nadie miraba acortó el juego de niños de 1 a 3 años. Qué encontraron y cómo bajarle el volumen al ruido de fondo.",
-    datePublished: "2027-01-07",
-    publishAt: "2027-01-07T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T07:15:00-08:00",
   },
   {
     lang: "hi",
@@ -46,8 +46,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "हंगामा! जिस TV को कोई नहीं देख रहा, वह भी बच्चे का खेल छोटा कर देता है",
     description:
       "Background TV का असर: 2008 के एक अध्ययन में, जिस quiz show को कोई नहीं देख रहा था, उसने 1 से 3 साल के बच्चों का खेल छोटा कर दिया। क्या मिला और शोर कैसे घटाएँ।",
-    datePublished: "2027-01-07",
-    publishAt: "2027-01-07T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T07:15:00-08:00",
   },
   {
     lang: "he",
@@ -56,8 +56,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "המולה! איך טלוויזיה שאף אחד לא רואה מקצרת את המשחק של הפעוט",
     description:
       "במחקר מ-2008, שעשועון שאף אחד לא צפה בו קיצר את המשחק של ילדים בני שנה עד שלוש. מה החוקרים מצאו, ואיך מנמיכים את רעש הרקע בבית בלי רגשות אשמה ובלי דרמה.",
-    datePublished: "2027-01-07",
-    publishAt: "2027-01-07T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T07:15:00-08:00",
   },
   {
     lang: "en",
@@ -66,8 +66,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Kazoo Science: Why Making Music With Your Baby Beats Just Pressing Play",
     description:
       "Babies in a hands-on music class with a parent gestured more, were easier to soothe and kept more smiles than babies who just listened. Grab a kazoo!",
-    datePublished: "2027-01-06",
-    publishAt: "2027-01-06T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T00:15:00-08:00",
   },
   {
     lang: "es",
@@ -76,8 +76,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Ciencia de kazoo: por qué hacer música con tu bebé le gana a solo darle play",
     description:
       "Los bebés que hicieron música en clase con sus papás usaron más gestos, se calmaban más fácil y conservaron más sonrisas que los que solo escuchaban.",
-    datePublished: "2027-01-06",
-    publishAt: "2027-01-06T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T00:15:00-08:00",
   },
   {
     lang: "hi",
@@ -86,8 +86,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Kazoo वाला विज्ञान: baby के साथ संगीत बनाना सिर्फ़ गाना चलाने से बेहतर क्यों है",
     description:
       "जिन babies ने माता-पिता के साथ class में ख़ुद संगीत बनाया, उन्होंने ज़्यादा इशारे किए, जल्दी शांत हुए और ज़्यादा मुस्कुराए। बस सुनने वालों से बेहतर।",
-    datePublished: "2027-01-06",
-    publishAt: "2027-01-06T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T00:15:00-08:00",
   },
   {
     lang: "he",
@@ -96,8 +96,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "מדע הקאזו: למה לעשות מוזיקה עם התינוק עדיף על סתם ללחוץ Play",
     description:
       "תינוקות שעשו מוזיקה בחוג יחד עם הורה השתמשו ביותר מחוות, נרגעו בקלות רבה יותר ושמרו על יותר חיוכים מתינוקות שרק הקשיבו למוזיקה ברקע. קחו קאזו!",
-    datePublished: "2027-01-06",
-    publishAt: "2027-01-06T08:00:00-08:00",
+    datePublished: "2026-12-30",
+    publishAt: "2026-12-30T00:15:00-08:00",
   },
   {
     lang: "en",
@@ -106,8 +106,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Tickle Time Is Word Time: How Touch Helps Babies Find Words",
     description:
       "Touch-and-say games like This Little Piggy may help babies find words. In a study, a touch timed with a word helped 4-month-olds pick it out of speech.",
-    datePublished: "2027-01-05",
-    publishAt: "2027-01-05T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T17:15:00-08:00",
   },
   {
     lang: "es",
@@ -116,8 +116,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Hora de cosquillas, hora de palabras: cómo el tacto ayuda al bebé a encontrar palabras",
     description:
       "Juegos como Este dedito compró un huevito podrían ayudar al bebé a encontrar palabras. En un estudio, un toque a tiempo ayudó a bebés de 4 meses a lograrlo.",
-    datePublished: "2027-01-05",
-    publishAt: "2027-01-05T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T17:15:00-08:00",
   },
   {
     lang: "hi",
@@ -126,8 +126,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "गुदगुदी का वक्त, शब्दों का वक्त: छूने से baby को शब्द ढूँढने में कैसे मदद मिलती है",
     description:
       "Gudgudi wale khel baby को शब्द ढूँढने में मदद कर सकते हैं। एक स्टडी में शब्द के साथ सही समय पर छूने से 4 महीने के बच्चों ने वो शब्द पहचाना। ऐसे आज़माएँ।",
-    datePublished: "2027-01-05",
-    publishAt: "2027-01-05T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T17:15:00-08:00",
   },
   {
     lang: "he",
@@ -136,8 +136,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "זמן דגדוגים הוא זמן מילים: איך מגע עוזר לתינוקות למצוא מילים",
     description:
       "משחקי לגעת ולהגיד עשויים לעזור לתינוקות למצוא מילים. במחקר, מגע מתוזמן עם מילה עזר לתינוקות בני 4 חודשים לשלות אותה מתוך הדיבור. כך מנסים בבית.",
-    datePublished: "2027-01-05",
-    publishAt: "2027-01-05T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T17:15:00-08:00",
   },
   {
     lang: "en",
@@ -146,8 +146,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Timbre: Why Your Child Knows It's the “Wrong Version” of Their Song",
     description:
       "Babies remembered not just a tune but its exact speed and instrument after a week of listening. What timbre is, what a study found, and games to try today.",
-    datePublished: "2027-01-04",
-    publishAt: "2027-01-04T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T10:15:00-08:00",
   },
   {
     lang: "es",
@@ -156,8 +156,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Timbre: por qué tu hijo sabe que es la “versión equivocada” de su canción",
     description:
       "Tras una semana de escucharla, los bebés recordaban la melodía, su velocidad y su instrumento. Qué es el timbre, qué halló el estudio y juegos para hoy.",
-    datePublished: "2027-01-04",
-    publishAt: "2027-01-04T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T10:15:00-08:00",
   },
   {
     lang: "hi",
@@ -166,8 +166,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Timbre: आपका बच्चा अपने गाने का ‘ग़लत version’ तुरंत क्यों पकड़ लेता है",
     description:
       "एक हफ़्ता सुनने के बाद 6 महीने के बच्चों को धुन ही नहीं, उसकी रफ़्तार और instrument भी याद रहे। Timbre क्या है, study ने क्या पाया, और आज के खेल।",
-    datePublished: "2027-01-04",
-    publishAt: "2027-01-04T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T10:15:00-08:00",
   },
   {
     lang: "he",
@@ -176,8 +176,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "טמבר: למה הילד יודע שזו \"הגרסה הלא נכונה\" של השיר שלו",
     description:
       "אחרי שבוע של האזנה, תינוקות זכרו לא רק את המנגינה אלא גם את המהירות ואת הכלי שבו נוגנה. מה זה טמבר, מה מצא המחקר, ומשחקים שאפשר לנסות כבר היום.",
-    datePublished: "2027-01-04",
-    publishAt: "2027-01-04T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T10:15:00-08:00",
   },
   {
     lang: "en",
@@ -186,8 +186,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Ditty: Why a Silly Little Song Helps Words Pop Out (Science Says So)",
     description:
       "In a classic study, adults heard a made-up language spoken or sung and found its words only when it was sung. What it means and how to sing new words today.",
-    datePublished: "2027-01-03",
-    publishAt: "2027-01-03T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T03:15:00-08:00",
   },
   {
     lang: "es",
@@ -196,8 +196,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Tonadilla: por qué una cancioncita tonta ayuda a encontrar las palabras (y la ciencia lo respalda)",
     description:
       "En un estudio clásico, adultos oyeron un idioma inventado hablado o cantado y solo hallaron sus palabras cantado. Qué significa y cómo cantar palabras hoy.",
-    datePublished: "2027-01-03",
-    publishAt: "2027-01-03T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T03:15:00-08:00",
   },
   {
     lang: "hi",
@@ -206,8 +206,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "छोटा-सा गीत, बड़ा काम: बुद्धू-सा गाना शब्दों को पहचानने में कैसे मदद करता है",
     description:
       "Geet se shabd seekhna: एक मशहूर अध्ययन में बड़ों ने नक़ली भाषा बोलकर और गाकर सुनी, शब्द सिर्फ़ गाने में मिले। इसका मतलब और आज नए शब्द गाने के तरीक़े।",
-    datePublished: "2027-01-03",
-    publishAt: "2027-01-03T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T03:15:00-08:00",
   },
   {
     lang: "he",
@@ -216,8 +216,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "פזמון קטן, עבודה גדולה: למה שיר מטופש עוזר למילים לקפוץ החוצה (והמדע מאשר)",
     description:
       "במחקר קלאסי מבוגרים שמעו שפה מומצאת מדוברת או מושרת, ומצאו את המילים רק כשהיא הושרה. מה זה אומר, ואיך לשיר מילים חדשות כבר היום עם הילדים בבית.",
-    datePublished: "2027-01-03",
-    publishAt: "2027-01-03T08:00:00-08:00",
+    datePublished: "2026-12-29",
+    publishAt: "2026-12-29T03:15:00-08:00",
   },
   {
     lang: "en",
@@ -226,8 +226,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Gobbledygook! How Your Baby Finds Words in All That Nonstop Talk",
     description:
       "To a baby, all talk is one long gobbledygook. In a classic 1996 study, 8-month-olds found the words after just two minutes of listening. Here's how.",
-    datePublished: "2027-01-02",
-    publishAt: "2027-01-02T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T20:15:00-08:00",
   },
   {
     lang: "es",
@@ -236,8 +236,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "¡Galimatías! Cómo tu bebé encuentra las palabras en medio de tanta charla",
     description:
       "Para un bebé, el habla es un galimatías sin espacios. En un estudio clásico de 1996, bebés de 8 meses hallaron las palabras tras solo dos minutos. Así lo hacen.",
-    datePublished: "2027-01-02",
-    publishAt: "2027-01-02T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T20:15:00-08:00",
   },
   {
     lang: "hi",
@@ -246,8 +246,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "गिटपिट! इतनी लगातार बातों में आपका baby शब्द कैसे ढूँढ लेता है",
     description:
       "Baby के लिए हर बात एक लंबी गिटपिट है। 1996 की एक मशहूर study में 8 महीने के बच्चों ने सिर्फ़ दो मिनट सुनकर शब्द पहचान लिए। जानिए कैसे, और घर पर क्या करें।",
-    datePublished: "2027-01-02",
-    publishAt: "2027-01-02T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T20:15:00-08:00",
   },
   {
     lang: "he",
@@ -256,8 +256,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "קשקוש! איך התינוק שלכם מוצא מילים בתוך כל הדיבור הבלתי פוסק",
     description:
       "לתינוק, כל דיבור הוא קשקוש אחד ארוך בלי רווחים. במחקר קלאסי מ-1996 תינוקות בני 8 חודשים זיהו מילים אחרי שתי דקות בלבד. ככה הם עושים את זה, ומה עוזר.",
-    datePublished: "2027-01-02",
-    publishAt: "2027-01-02T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T20:15:00-08:00",
   },
   {
     lang: "en",
@@ -266,8 +266,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Lullaby: The Song the Whole World Recognizes (Science Says So)",
     description:
       "Listeners in 60 countries heard songs from 86 societies and could tell which were lullabies. What a 2018 study found, and how to sing your own tonight.",
-    datePublished: "2027-01-01",
-    publishAt: "2027-01-01T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T13:15:00-08:00",
   },
   {
     lang: "es",
@@ -276,8 +276,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Nana: la canción que todo el mundo reconoce (y la ciencia lo confirma)",
     description:
       "Personas de 60 países escucharon canciones de 86 sociedades y reconocieron las nanas. Qué encontró un estudio de 2018 y cómo cantar la tuya esta noche.",
-    datePublished: "2027-01-01",
-    publishAt: "2027-01-01T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T13:15:00-08:00",
   },
   {
     lang: "hi",
@@ -286,8 +286,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "लोरी: वह गाना जिसे पूरी दुनिया पहचानती है (विज्ञान भी यही कहता है)",
     description:
       "Lori kya hai: 60 देशों के लोगों ने 86 समाजों के गाने सुने और लोरियाँ पहचान लीं। 2018 के एक अध्ययन में क्या मिला और आज रात अपनी लोरी कैसे गाएँ।",
-    datePublished: "2027-01-01",
-    publishAt: "2027-01-01T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T13:15:00-08:00",
   },
   {
     lang: "he",
@@ -296,8 +296,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "שיר ערש: השיר שכל העולם מזהה (והמדע מאשר)",
     description:
       "מאזינים ב-60 מדינות שמעו שירים קצרים מ-86 חברות וזיהו את שירי הערש בלי להבין מילה. מה מצא מחקר מ-2018, ומה בדיוק הופך שיר ערש לשיר ערש בכל מקום בעולם.",
-    datePublished: "2027-01-01",
-    publishAt: "2027-01-01T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T13:15:00-08:00",
   },
   {
     lang: "en",
@@ -306,8 +306,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Babies Boogie Before They Can Walk: Why Your Kitchen Dance Party Is Science",
     description:
       "Babies bounce to music before they can walk. A study of 120 infants found they moved more to music than to speech, and the best movers smiled more.",
-    datePublished: "2026-12-31",
-    publishAt: "2026-12-31T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T06:15:00-08:00",
   },
   {
     lang: "es",
@@ -316,8 +316,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Los bebés bailan antes de caminar: por qué tu fiesta de baile en la cocina es ciencia",
     description:
       "Los bebés bailan antes de caminar. Un estudio con 120 bebés encontró que se movían más con música que con palabras, y los que mejor bailaban sonreían más.",
-    datePublished: "2026-12-31",
-    publishAt: "2026-12-31T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T06:15:00-08:00",
   },
   {
     lang: "hi",
@@ -326,8 +326,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Baby चलने से पहले ही नाचने लगते हैं: रसोई की dance party असल में विज्ञान है",
     description:
       "Babies चलने से पहले ही संगीत पर झूमते हैं। 120 babies की रिसर्च में वे बातचीत से ज़्यादा संगीत पर हिले, और ताल में हिलने वाले ज़्यादा मुस्कुराए।",
-    datePublished: "2026-12-31",
-    publishAt: "2026-12-31T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T06:15:00-08:00",
   },
   {
     lang: "he",
@@ -336,8 +336,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "תינוקות רוקדים עוד לפני שהם הולכים: למה מסיבת הריקודים במטבח היא מדע",
     description:
       "תינוקות רוקדים עוד לפני שהם הולכים. במחקר על 120 תינוקות הם זזו יותר למוזיקה מאשר לדיבור, ואלה שזזו בקצב טוב יותר חייכו יותר. ככה תנסו את זה בבית.",
-    datePublished: "2026-12-31",
-    publishAt: "2026-12-31T08:00:00-08:00",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T06:15:00-08:00",
   },
   {
     lang: "en",
@@ -346,8 +346,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Why Nursery Rhymes Are Secret Reading Practice (What a 1983 Study Found)",
     description:
       "Kids who could spot the word that didn't rhyme at age 4 read better years later. What a classic 1983 study found, the fine print, and rhyme games to try.",
-    datePublished: "2026-12-30",
-    publishAt: "2026-12-30T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T23:15:00-08:00",
   },
   {
     lang: "es",
@@ -356,8 +356,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Por qué las rimas infantiles son práctica secreta de lectura (lo que encontró un estudio de 1983)",
     description:
       "Los niños que a los 4 años encontraban la palabra que no rimaba leían mejor años después. Qué encontró un estudio clásico de 1983 y juegos de rimas para hoy.",
-    datePublished: "2026-12-30",
-    publishAt: "2026-12-30T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T23:15:00-08:00",
   },
   {
     lang: "hi",
@@ -366,8 +366,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "तुकबंदी है पढ़ना सीखने की छुपी practice: 1983 की एक मशहूर study में क्या मिला",
     description:
       "जो बच्चे 4 साल की उम्र में बेमेल तुक वाला शब्द पहचान लेते थे, वे सालों बाद बेहतर पढ़ते थे। 1983 की एक मशहूर study, उसकी बारीक बातें और आज के तुक वाले खेल।",
-    datePublished: "2026-12-30",
-    publishAt: "2026-12-30T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T23:15:00-08:00",
   },
   {
     lang: "he",
@@ -376,8 +376,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "למה חרוזים לילדים הם תרגול קריאה סודי (ומה מצא מחקר קלאסי מ-1983)",
     description:
       "ילדים שזיהו בגיל 4 את המילה שלא מתחרזת קראו טוב יותר שנים אחר כך. מה מצא מחקר קלאסי מ-1983, מה ההסתייגויות, ומשחקי חרוזים פשוטים לנסות כבר היום.",
-    datePublished: "2026-12-30",
-    publishAt: "2026-12-30T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T23:15:00-08:00",
   },
   {
     lang: "en",
@@ -386,8 +386,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Babble Back! How Answering Your Baby's “Ba-Ba” Shapes Their Sounds",
     description:
       "When parents answer babbling right away, babies change their sounds fast. What a Cornell study of 60 babies found and how to babble back at home today.",
-    datePublished: "2026-12-29",
-    publishAt: "2026-12-29T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T16:15:00-08:00",
   },
   {
     lang: "es",
@@ -396,8 +396,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "¡Balbucea de vuelta! Cómo contestar el “ba-ba” de tu bebé moldea sus sonidos",
     description:
       "Cuando respondes al balbuceo de tu bebé en el momento, sus sonidos cambian rápido. Qué encontró un estudio de Cornell con 60 bebés y cómo hacerlo en casa.",
-    datePublished: "2026-12-29",
-    publishAt: "2026-12-29T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T16:15:00-08:00",
   },
   {
     lang: "hi",
@@ -406,8 +406,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Babble back! बच्चे की “बा-बा” का जवाब देने से उसकी आवाज़ें कैसे बदलती हैं",
     description:
       "Baby ki babbling ka jawab: जब माता-पिता तुरंत जवाब देते हैं, तो बच्चे की आवाज़ें जल्दी बदलती हैं। Cornell की 60 बच्चों वाली स्टडी और घर पर आज़माने के तरीक़े।",
-    datePublished: "2026-12-29",
-    publishAt: "2026-12-29T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T16:15:00-08:00",
   },
   {
     lang: "he",
@@ -416,8 +416,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "ממלמלים בחזרה! איך תשובה ל“בה-בה” של התינוק מעצבת את הצלילים שלו",
     description:
       "כשהורים עונים למלמול של התינוק מיד, הצלילים שלו משתנים מהר. מה מצא מחקר מאוניברסיטת Cornell עם 60 תינוקות, ואיך ממלמלים בחזרה בבית כבר היום.",
-    datePublished: "2026-12-29",
-    publishAt: "2026-12-29T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T16:15:00-08:00",
   },
   {
     lang: "en",
@@ -426,8 +426,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Parentese: Why Your Silly Baby Voice Is Secretly a Language Lesson",
     description:
       "That high, sing-song baby voice has a name: parentese. A coaching study found it led to more back-and-forth and more words by 18 months. Here's how to use it.",
-    datePublished: "2026-12-28",
-    publishAt: "2026-12-28T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T09:15:00-08:00",
   },
   {
     lang: "es",
@@ -436,8 +436,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Maternés: por qué tu voz de bebé es en secreto una clase de lenguaje",
     description:
       "Esa voz cantadita que le pones al bebé se llama maternés. Un estudio con coaching halló más conversación y más palabras a los 18 meses. Cómo usarla en casa.",
-    datePublished: "2026-12-28",
-    publishAt: "2026-12-28T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T09:15:00-08:00",
   },
   {
     lang: "hi",
@@ -446,8 +446,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "Parentese: baby से बात करने वाली आपकी मज़ेदार आवाज़ असल में भाषा का पाठ है",
     description:
       "Baby से सुर में बात करने वाली आवाज़ का नाम है parentese। एक coaching study में इससे ज़्यादा बातचीत और 18 महीने पर ज़्यादा शब्द दिखे। घर पर ऐसे आज़माएँ।",
-    datePublished: "2026-12-28",
-    publishAt: "2026-12-28T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T09:15:00-08:00",
   },
   {
     lang: "he",
@@ -456,8 +456,8 @@ export const BLOG_POSTS: BlogPost[] = [
       "פרנטיז: הקול המצחיק שאתם עושים לתינוק הוא בעצם שיעור בשפה",
     description:
       "לקול המתנגן שאתם עושים לתינוק יש שם: פרנטיז. במחקר עם ליווי להורים הוא הוביל ליותר שיחה ויותר מילים בגיל 18 חודשים. כך משתמשים בו בבית.",
-    datePublished: "2026-12-28",
-    publishAt: "2026-12-28T08:00:00-08:00",
+    datePublished: "2026-12-27",
+    publishAt: "2026-12-27T09:15:00-08:00",
   },
   {
     lang: "en",
