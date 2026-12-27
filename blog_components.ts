@@ -703,7 +703,7 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       },
     ],
     keywords:
-      "parentese, baby talk, motherese, talking to baby, infant directed speech, conversational turns, baby language development, first words, PNAS study 2020",
+      "parentese, baby talk, motherese, talking to baby, infant directed speech, conversational turns, baby language development, first words",
     about: ["Infant-directed speech (parentese)", "Early language development"],
   },
   "/es/blog/maternes-hablarle-al-bebe/": {
@@ -725,7 +725,7 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       },
     ],
     keywords:
-      "maternés, hablarle al bebé, habla dirigida al bebé, voz de bebé, desarrollo del lenguaje del bebé, primeras palabras, turnos de conversación, parentese, estudio PNAS 2020",
+      "maternés, hablarle al bebé, habla dirigida al bebé, voz de bebé, desarrollo del lenguaje del bebé, primeras palabras, turnos de conversación, parentese",
     about: ["Infant-directed speech (parentese)", "Early language development"],
   },
   "/hi/blog/baby-se-parentese-mein-baat/": {
@@ -747,7 +747,7 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       },
     ],
     keywords:
-      "parentese, बच्चों वाली आवाज़, baby se baat kaise kare, बच्चे को बोलना कैसे सिखाएँ, bacche ko bolna kaise sikhaye, motherese, बच्चे के पहले शब्द, baby language development, PNAS study 2020",
+      "parentese, बच्चों वाली आवाज़, baby se baat kaise kare, बच्चे को बोलना कैसे सिखाएँ, bacche ko bolna kaise sikhaye, motherese, बच्चे के पहले शब्द, baby language development",
     about: ["Infant-directed speech (parentese)", "Early language development"],
   },
   "/he/blog/parentese-dibur-letinok/": {
@@ -769,7 +769,7 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       },
     ],
     keywords:
-      "פרנטיז, דיבור לתינוק, קול של תינוקות, שפת תינוקות, התפתחות שפה אצל תינוקות, מילים ראשונות, parentese, motherese, מחקר PNAS 2020",
+      "פרנטיז, דיבור לתינוק, קול של תינוקות, שפת תינוקות, התפתחות שפה אצל תינוקות, מילים ראשונות, parentese, motherese",
     about: ["Infant-directed speech (parentese)", "Early language development"],
   },
   "/blog/babble-back-baby-babbling-study/": {
