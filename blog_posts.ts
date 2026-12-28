@@ -341,6 +341,46 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     lang: "en",
+    path: "/blog/giggle-laughing-babies-learn/",
+    title:
+      "Giggle Science: Toddlers Who Laughed Learned a New Trick",
+    description:
+      "In a 2016 study, 15 of 16 toddlers who giggled at a silly demo copied a brand-new rake trick. Few others did. What it means, plus playful ideas to try today.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T03:17:00-08:00",
+  },
+  {
+    lang: "es",
+    path: "/es/blog/hacer-reir-al-bebe-y-aprender/",
+    title:
+      "¡Risitas! Los niños que se rieron aprendieron un truco nuevo",
+    description:
+      "¿Hacer reír al bebé lo ayuda a aprender? En un estudio de 2016, 15 de 16 niños que se rieron con una demostración chistosa copiaron un truco nuevo. Ideas hoy.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T03:17:00-08:00",
+  },
+  {
+    lang: "hi",
+    path: "/hi/blog/baby-ko-hasana-aur-seekhna/",
+    title:
+      "खिलखिलाहट का कमाल: जो बच्चे हँसे, उन्होंने नई trick सीख ली",
+    description:
+      "Baby ko hasane ka tarika सीखने में भी मदद करता है? 2016 की एक स्टडी में मज़ेदार demo पर हँसने वाले 16 में से 15 बच्चों ने नई trick कर दिखाई। आज ऐसे खेलें।",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T03:17:00-08:00",
+  },
+  {
+    lang: "he",
+    path: "/he/blog/tzchok-velemida-etzel-peutim/",
+    title:
+      "כוחו של צחקוק: פעוטות שצחקו למדו טריק חדש",
+    description:
+      "במחקר מ-2016, 15 מתוך 16 פעוטות שצחקו מהדגמה מצחיקה העתיקו טריק חדש לגמרי עם מגרפה. רק מעטים מהאחרים הצליחו. מה זה אומר, ורעיונות שובבים לנסות היום.",
+    datePublished: "2026-12-28",
+    publishAt: "2026-12-28T03:17:00-08:00",
+  },
+  {
+    lang: "en",
     path: "/blog/nursery-rhymes-and-learning-to-read/",
     title:
       "Why Nursery Rhymes Are Secret Reading Practice (What a 1983 Study Found)",

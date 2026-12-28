@@ -508,6 +508,94 @@ export const POST_COMPONENTS: Record<string, PostComponents> = {
       "חוג מוזיקה לתינוקות, לנגן עם התינוק, מוזיקה פעילה לתינוקות, כלי נגינה ביתיים, קאזו לילדים, תופים מסירים, מחקר Developmental Science",
     about: ["Active music-making in infancy", "Parent-infant music classes"],
   },
+  "/blog/giggle-laughing-babies-learn/": {
+    altPath: "/es/blog/hacer-reir-al-bebe-y-aprender/",
+    switchCopy: {
+      lead: "También en español",
+      anchor: "La risa y el aprendizaje",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ko-hasana-aur-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "हँसी और सीखना",
+      },
+      {
+        path: "/he/blog/tzchok-velemida-etzel-peutim/",
+        lead: "גם בעברית",
+        anchor: "צחוק ולמידה",
+      },
+    ],
+    keywords:
+      "giggle, baby laughter, laughing and learning, toddler learning, humor and babies, how babies learn, playful learning, Cognition and Emotion study 2016",
+    about: ["Infant laughter and humor", "Observational learning in toddlers"],
+  },
+  "/es/blog/hacer-reir-al-bebe-y-aprender/": {
+    altPath: "/blog/giggle-laughing-babies-learn/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Giggles and learning",
+    },
+    extraAlternates: [
+      {
+        path: "/hi/blog/baby-ko-hasana-aur-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "हँसी और सीखना",
+      },
+      {
+        path: "/he/blog/tzchok-velemida-etzel-peutim/",
+        lead: "גם בעברית",
+        anchor: "צחוק ולמידה",
+      },
+    ],
+    keywords:
+      "risita, hacer reír al bebé, risa del bebé, la risa y el aprendizaje, cómo aprenden los bebés, humor y bebés, aprender jugando, estudio Cognition and Emotion 2016",
+    about: ["Infant laughter and humor", "Observational learning in toddlers"],
+  },
+  "/hi/blog/baby-ko-hasana-aur-seekhna/": {
+    altPath: "/blog/giggle-laughing-babies-learn/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Giggles and learning",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/hacer-reir-al-bebe-y-aprender/",
+        lead: "También en español",
+        anchor: "La risa y el aprendizaje",
+      },
+      {
+        path: "/he/blog/tzchok-velemida-etzel-peutim/",
+        lead: "גם בעברית",
+        anchor: "צחוק ולמידה",
+      },
+    ],
+    keywords:
+      "खिलखिलाहट, baby ko hasane ka tarika, बच्चे की हँसी, हँसी और सीखना, baby कैसे सीखता है, खेल-खेल में सीखना, toddler learning, Cognition and Emotion study 2016",
+    about: ["Infant laughter and humor", "Observational learning in toddlers"],
+  },
+  "/he/blog/tzchok-velemida-etzel-peutim/": {
+    altPath: "/blog/giggle-laughing-babies-learn/",
+    switchCopy: {
+      lead: "Also in English",
+      anchor: "Giggles and learning",
+    },
+    extraAlternates: [
+      {
+        path: "/es/blog/hacer-reir-al-bebe-y-aprender/",
+        lead: "También en español",
+        anchor: "La risa y el aprendizaje",
+      },
+      {
+        path: "/hi/blog/baby-ko-hasana-aur-seekhna/",
+        lead: "हिन्दी में भी पढ़ें",
+        anchor: "हँसी और सीखना",
+      },
+    ],
+    keywords:
+      "צחקוק, להצחיק תינוק, צחוק של תינוקות, צחוק ולמידה, איך תינוקות לומדים, הומור ופעוטות, למידה דרך משחק, מחקר Cognition and Emotion 2016",
+    about: ["Infant laughter and humor", "Observational learning in toddlers"],
+  },
   "/blog/background-tv-toddler-play-study/": {
     altPath: "/es/blog/television-de-fondo-y-el-juego-infantil/",
     switchCopy: {

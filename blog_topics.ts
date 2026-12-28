@@ -6,6 +6,10 @@
 export interface PostTopic { image: string; card: string; tag: string; color: string }
 
 export const POST_TOPICS: Record<string, PostTopic> = {
+  "/blog/giggle-laughing-babies-learn/": { image: "/blog/share/en-giggle-laughing-babies-learn.jpg", card: "/blog/share/en-giggle-laughing-babies-learn-card.webp", tag: "Learning", color: "#6C5CE7" },
+  "/es/blog/hacer-reir-al-bebe-y-aprender/": { image: "/blog/share/es-hacer-reir-al-bebe-y-aprender.jpg", card: "/blog/share/es-hacer-reir-al-bebe-y-aprender-card.webp", tag: "Aprendizaje", color: "#6C5CE7" },
+  "/hi/blog/baby-ko-hasana-aur-seekhna/": { image: "/blog/share/hi-baby-ko-hasana-aur-seekhna.jpg", card: "/blog/share/hi-baby-ko-hasana-aur-seekhna-card.webp", tag: "सीखना", color: "#6C5CE7" },
+  "/he/blog/tzchok-velemida-etzel-peutim/": { image: "/blog/share/he-tzchok-velemida-etzel-peutim.jpg", card: "/blog/share/he-tzchok-velemida-etzel-peutim-card.webp", tag: "למידה", color: "#6C5CE7" },
   "/he/blog/televizia-bareka-umischak-peutim/": { image: "/blog/share/he-televizia-bareka-umischak-peutim.jpg", card: "/blog/share/he-televizia-bareka-umischak-peutim-card.webp", tag: "זמן מסך", color: "#0E7490" },
   "/he/blog/lenagen-yachad-im-hatinok/": { image: "/blog/share/he-lenagen-yachad-im-hatinok.jpg", card: "/blog/share/he-lenagen-yachad-im-hatinok-card.webp", tag: "שרים יחד", color: "#B83280" },
   "/he/blog/digdugim-vemilim-letinok/": { image: "/blog/share/he-digdugim-vemilim-letinok.jpg", card: "/blog/share/he-digdugim-vemilim-letinok-card.webp", tag: "שפה", color: "#1a7f78" },

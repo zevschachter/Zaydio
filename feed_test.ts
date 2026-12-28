@@ -34,7 +34,7 @@ Deno.test("sitemap blog URLs match blog_posts registry", () => {
   }
   const registry = BLOG_POSTS.map((p) => `https://www.zaydio.com${p.path}`);
   assertEquals(new Set(sitemapBlog), new Set(registry));
-  assertEquals(SITEMAP_ENTRIES.length, 228);
+  assertEquals(SITEMAP_ENTRIES.length, 232);
 });
 
 Deno.test("buildBlogFeedXml EN is valid RSS 2.0", () => {
