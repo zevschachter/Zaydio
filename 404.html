@@ -13,43 +13,50 @@
     <style>
         * { box-sizing: border-box; }
         body {
-            margin: 0;
-            min-height: 100vh;
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(160deg, #6C5CE7 0%, #1a7f78 100%);
-            color: #fff;
-            text-align: center;
-            padding: 32px 16px;
+            margin: 0; min-height: 100vh; padding: 32px 16px;
+            display: flex; flex-direction: column; align-items: center; justify-content: center;
+            background: #FFF9E6; color: #1A1A2E; text-align: center;
             font-family: "DM Sans", system-ui, sans-serif;
         }
-        .logo { width: 150px; height: auto; margin-bottom: 8px; }
-        .error-code { font-family: "Baloo 2", system-ui, sans-serif; font-size: 5.5rem; font-weight: 800; line-height: 1; color: #FFD93D; text-shadow: 0 4px 0 rgba(0,0,0,.18); }
-        h1 { font-family: "Baloo 2", system-ui, sans-serif; font-size: clamp(1.6rem, 5vw, 2.3rem); margin: 8px 0 6px; }
-        p { max-width: 420px; margin: 0 auto; font-size: 1.05rem; }
+        .logo { width: 150px; height: auto; margin-bottom: 20px; }
+        .card {
+            width: 100%; max-width: 620px; padding: 40px 28px 44px;
+            background: #6C5CE7; color: #fff;
+            border: 5px solid #1A1A2E; border-radius: 40px; box-shadow: 12px 12px 0 #1A1A2E;
+        }
+        .error-code {
+            display: inline-flex; align-items: center; justify-content: center; width: 168px; height: 168px; margin-bottom: 18px;
+            font-family: "Baloo 2", system-ui, sans-serif; font-size: 4.4rem; font-weight: 800; line-height: 1; color: #1A1A2E;
+            background: #FFD93D; border: 5px solid #1A1A2E; border-radius: 50%; transform: rotate(-8deg);
+        }
+        h1 { font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.05; margin: 0 0 10px; }
+        p { max-width: 420px; margin: 0 auto; font-size: 1.15rem; line-height: 1.5; }
         .home-btn {
-            display: inline-block; margin-top: 22px; padding: 14px 30px; border-radius: 999px;
-            background: #FFD93D; color: #1a1a2e; font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.1rem; text-decoration: none;
-            box-shadow: 0 6px 18px rgba(0,0,0,.18);
+            display: inline-flex; align-items: center; min-height: 52px; margin-top: 26px; padding: 12px 34px; border-radius: 999px;
+            background: #FFD93D; color: #1A1A2E; border: 3px solid #1A1A2E; box-shadow: 5px 5px 0 #1A1A2E;
+            font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.3rem; text-decoration: none;
         }
-        .error-nav { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 22px; max-width: 640px; }
+        .home-btn:hover { transform: translate(2px, 2px); box-shadow: 3px 3px 0 #1A1A2E; }
+        .error-nav { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 32px; max-width: 640px; }
         .error-nav a {
-            color: #1a1a2e; background: #fff; padding: 10px 18px; border-radius: 999px;
-            font-weight: 700; text-decoration: none; min-height: 44px; display: inline-flex; align-items: center;
+            display: inline-flex; align-items: center; min-height: 48px; padding: 8px 22px; border-radius: 999px;
+            color: #1A1A2E; background: #fff; border: 3px solid #1A1A2E;
+            font-family: "Baloo 2", system-ui, sans-serif; font-weight: 800; font-size: 1.15rem; text-decoration: none;
         }
-        .langs { margin-top: 26px; font-size: .95rem; }
-        .langs a { color: #fff; font-weight: 700; margin: 0 8px; }
-        a:focus-visible { outline: 3px solid #FFD93D; outline-offset: 3px; }
+        .error-nav a:hover { background: #1A1A2E; color: #fff; }
+        .langs { margin-top: 26px; font-size: 1.05rem; }
+        .langs a { display: inline-block; padding: 10px 8px; color: #4B3FC4; font-weight: 700; }
+        a:focus-visible { outline: 3px solid #4B3FC4; outline-offset: 3px; }
     </style>
 </head>
 <body>
     <img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio kids music" class="logo" width="150" height="100" onerror="this.src='/ZAYDIOLOGO.png?v=3'">
-    <div class="error-code" aria-hidden="true">404</div>
-    <h1>This page went on an adventure!</h1>
-    <p>We looked under every leaf. Let&rsquo;s get you back to the music.</p>
-    <a href="/" class="home-btn">&#127925; Back to Zaydio</a>
+    <main class="card">
+        <div class="error-code" aria-hidden="true">404</div>
+        <h1>This page went on an adventure!</h1>
+        <p>We looked under every leaf. Let&rsquo;s get you back to the music.</p>
+        <a href="/" class="home-btn">&#127925; Back to Zaydio</a>
+    </main>
     <nav class="error-nav" aria-label="Helpful links">
         <a href="/music.html">Music</a>
         <a href="/videos.html">Videos</a>

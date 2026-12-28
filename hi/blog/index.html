@@ -97,6 +97,7 @@
     }
     </script>
     <script defer src="/consent.js?v=7.3"></script>
+    <link href="/site-skin.css?v=1" rel="stylesheet">
 </head>
 <body>
     <a href="#main" class="skip-link">मुख्य सामग्री पर जाएं</a>
@@ -141,18 +142,8 @@
             </div>
         </header>
 
-        <div class="container" style="padding-bottom: 3rem;">
-            <section class="hi-guides" id="guides" aria-labelledby="guides-heading">
-                <h2 id="guides-heading" style="margin-top:0;">माता-पिता के लिए गाइड</h2>
-                <ul>
-                    <li><a href="/hi/bacchon-ko-english-sikhane-wale-gaane/">बच्चों को इंग्लिश सिखाने वाले गाने: घर पर आसान तरीका</a><br><span style="font-size:0.95rem;">गानों से छोटे बच्चे दूसरी भाषा कैसे सीखते हैं, रिसर्च क्या कहती है, और 7 दिन का प्लान।</span></li>
-                    <li><a href="/hi/abc-song-bacchon-ke-liye/">ABC Song बच्चों के लिए: अक्षर कैसे सिखाएं</a><br><span style="font-size:0.95rem;">The New ABCs के साथ घर पर अंग्रेज़ी अक्षर सिखाने का आसान तरीका, English-medium स्कूल की तैयारी के लिए।</span></li>
-                    <li><a href="/hi/lori-sone-ke-gaane/">बच्चों को सुलाने के लिए लोरी और शांत गाने</a><br><span style="font-size:0.95rem;">भारतीय घरों के लिए सोने की routine: साझा कमरे, संयुक्त परिवार और देर से डिनर, और अंग्रेज़ी लोरियां।</span></li>
-                    <li><a href="/hi/screen-time-bacchon-ke-liye/">बच्चों का स्क्रीन टाइम: कितना सही है?</a><br><span style="font-size:0.95rem;">WHO और AAP की सलाह, बिना डराए और बिना शर्मिंदा किए, भारतीय घरों के लिए।</span></li>
-                </ul>
-            </section>
-
-            <section class="blog-start" aria-labelledby="blog-start-title">
+        <section class="blog-start" aria-labelledby="blog-start-title">
+            <div class="container">
                 <h2 id="blog-start-title" class="blog-section-title">यहाँ से शुरू करें</h2>
                 <ul class="blog-start-list">
                     <li class="blog-post-card">
@@ -177,8 +168,21 @@
                     <time datetime="2026-12-16">16 दिसंबर 2026</time>
                 </li>
                 </ul>
+            </div>
+        </section>
+
+        <div class="container" style="padding-bottom: 3rem;">
+            <section class="hi-guides" id="guides" aria-labelledby="guides-heading">
+                <h2 id="guides-heading" style="margin-top:0;">माता-पिता के लिए गाइड</h2>
+                <ul>
+                    <li><a href="/hi/bacchon-ko-english-sikhane-wale-gaane/">बच्चों को इंग्लिश सिखाने वाले गाने: घर पर आसान तरीका</a><br><span style="font-size:0.95rem;">गानों से छोटे बच्चे दूसरी भाषा कैसे सीखते हैं, रिसर्च क्या कहती है, और 7 दिन का प्लान।</span></li>
+                    <li><a href="/hi/abc-song-bacchon-ke-liye/">ABC Song बच्चों के लिए: अक्षर कैसे सिखाएं</a><br><span style="font-size:0.95rem;">The New ABCs के साथ घर पर अंग्रेज़ी अक्षर सिखाने का आसान तरीका, English-medium स्कूल की तैयारी के लिए।</span></li>
+                    <li><a href="/hi/lori-sone-ke-gaane/">बच्चों को सुलाने के लिए लोरी और शांत गाने</a><br><span style="font-size:0.95rem;">भारतीय घरों के लिए सोने की routine: साझा कमरे, संयुक्त परिवार और देर से डिनर, और अंग्रेज़ी लोरियां।</span></li>
+                    <li><a href="/hi/screen-time-bacchon-ke-liye/">बच्चों का स्क्रीन टाइम: कितना सही है?</a><br><span style="font-size:0.95rem;">WHO और AAP की सलाह, बिना डराए और बिना शर्मिंदा किए, भारतीय घरों के लिए।</span></li>
+                </ul>
             </section>
-            <div class="blog-topics" data-all="सभी" data-series-label="Zaydio का शब्दकोश" hidden>
+
+            <div class="blog-topics" data-new-label="नया!" data-all="सभी" data-series-label="Zaydio का शब्दकोश" hidden>
                 <h2 class="blog-section-title" id="blog-newest-title">नए लेख</h2>
                 <div class="blog-topic-chips" role="group" aria-label="विषय चुनें"></div>
             </div>
@@ -590,50 +594,73 @@
             <p class="blog-rss-link"><a href="/hi/blog/feed.xml">RSS</a></p>
             <p style="margin-top:1.5rem;"><a href="/blog/" hreflang="en" lang="en">Also available in English &rarr; The Zaydio Blog</a> &middot; <a href="/es/blog/" hreflang="es" lang="es">También en español &rarr; El Blog de Zaydio</a></p>
         </div>
+
+        <!-- Zaydio's Dictionary: one tile per word. Add each new word here, inside its gate comments. -->
+        <section class="blog-dict" aria-labelledby="blog-dict-title">
+            <div class="container blog-dict__grid">
+                <div class="blog-dict__copy">
+                    <span class="blog-dict__eyebrow">सीरीज़</span>
+                    <h2 id="blog-dict-title">Zaydio का शब्दकोश</h2>
+                    <p>एक मज़ेदार शब्द, एक असली स्टडी, और आज आज़माने के लिए एक आइडिया।</p>
+                    <a class="blog-dict__all" href="#topic=series%3Adictionary">पूरी सीरीज़ देखें</a>
+                </div>
+                <ul class="blog-dict__words">
+                    <!-- gate:/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/ --><li><a href="/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/">Earworm</a></li><!-- /gate:/hi/blog/gaana-dimaag-mein-kyon-atak-jaata-hai/ -->
+                    <!-- gate:/hi/blog/baby-se-parentese-mein-baat/ --><li><a href="/hi/blog/baby-se-parentese-mein-baat/">Parentese</a></li><!-- /gate:/hi/blog/baby-se-parentese-mein-baat/ -->
+                    <!-- gate:/hi/blog/baby-ki-babbling-ka-jawab-do/ --><li><a href="/hi/blog/baby-ki-babbling-ka-jawab-do/">Babbling</a></li><!-- /gate:/hi/blog/baby-ki-babbling-ka-jawab-do/ -->
+                    <!-- gate:/hi/blog/tukbandi-aur-padhna-seekhna/ --><li><a href="/hi/blog/tukbandi-aur-padhna-seekhna/">तुकबंदी</a></li><!-- /gate:/hi/blog/tukbandi-aur-padhna-seekhna/ -->
+                    <!-- gate:/hi/blog/baby-ko-hasana-aur-seekhna/ --><li><a href="/hi/blog/baby-ko-hasana-aur-seekhna/">खिलखिलाहट</a></li><!-- /gate:/hi/blog/baby-ko-hasana-aur-seekhna/ -->
+                    <!-- gate:/hi/blog/baby-music-par-kyon-nachte-hain/ --><li><a href="/hi/blog/baby-music-par-kyon-nachte-hain/">नाच</a></li><!-- /gate:/hi/blog/baby-music-par-kyon-nachte-hain/ -->
+                    <!-- gate:/hi/blog/lori-duniya-ki-saanjhi-bhasha/ --><li><a href="/hi/blog/lori-duniya-ki-saanjhi-bhasha/">लोरी</a></li><!-- /gate:/hi/blog/lori-duniya-ki-saanjhi-bhasha/ -->
+                    <!-- gate:/hi/blog/baby-shabd-kaise-pehchante-hain/ --><li><a href="/hi/blog/baby-shabd-kaise-pehchante-hain/">गिटपिट</a></li><!-- /gate:/hi/blog/baby-shabd-kaise-pehchante-hain/ -->
+                    <!-- gate:/hi/blog/geet-se-shabd-pehchanna/ --><li><a href="/hi/blog/geet-se-shabd-pehchanna/">गीत</a></li><!-- /gate:/hi/blog/geet-se-shabd-pehchanna/ -->
+                    <!-- gate:/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/ --><li><a href="/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/">Timbre</a></li><!-- /gate:/hi/blog/timbre-baby-gaane-ki-awaaz-yaad-rakhta-hai/ -->
+                    <!-- gate:/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/ --><li><a href="/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/">गुदगुदी</a></li><!-- /gate:/hi/blog/gudgudi-wale-khel-aur-baby-ke-shabd/ -->
+                    <!-- gate:/hi/blog/baby-ke-saath-sangeet-banana/ --><li><a href="/hi/blog/baby-ke-saath-sangeet-banana/">Kazoo</a></li><!-- /gate:/hi/blog/baby-ke-saath-sangeet-banana/ -->
+                    <!-- gate:/hi/blog/background-tv-aur-bacchon-ka-khel/ --><li><a href="/hi/blog/background-tv-aur-bacchon-ka-khel/">हंगामा</a></li><!-- /gate:/hi/blog/background-tv-aur-bacchon-ka-khel/ -->
+                </ul>
+            </div>
+        </section>
     </main>
 
-    <footer class="site-footer" style="background-color: #4ECDC4; padding-top: 50px; padding-bottom: 30px;">
-        <div class="container">
-            <div class="row align-items-center mb-4">
-                <div class="col-lg-6 col-12 mb-4 mb-lg-0 text-center text-lg-start">
-                    <a href="/hi/">
-                        <img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio का लोगो" loading="lazy" class="footer-logo" width="140" height="140" onerror="this.src='/ZAYDIOLOGO.png?v=3'">
-                    </a>
-                    <p class="text-white mt-3 mb-3" style="font-size: 1.1rem; opacity: 0.9;">Zaydio को अपने पसंदीदा प्लेटफ़ॉर्म पर फ़ॉलो करें</p>
-                    <a href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer"
-                       class="btn" style="background: rgba(255,255,255,0.2); color: #fff; border: 2px solid rgba(255,255,255,0.4); padding: 12px 30px; border-radius: 50px; font-family: var(--heading-font-family); font-weight: 600; font-size: 1rem;">
-                        हमारा Linktree देखें &rarr;
-                    </a>
+    <footer class="zh-footer">
+        <div class="zh-wrap">
+            <div class="zh-footer__grid">
+                <div class="zh-footer__brand">
+                    <a href="/hi/"><img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio" loading="lazy" width="126" height="84"></a>
+                    <p>छोटे बच्चों के लिए गाने। उनके पेरेंट्स के लिए सच्चे जवाब।</p>
                 </div>
+                <nav aria-label="साइट के पेज">
+                    <span class="zh-footer__title">देखें</span>
+                    <a href="/hi/music.html">संगीत</a>
+                    <a href="/hi/videos.html">वीडियो</a>
+                    <a href="/hi/blog/">ब्लॉग</a>
+                    <a href="/hi/parents.html">परिवारों के लिए</a>
+                    <a href="/hi/privacy.html">प्राइवेसी</a>
+                </nav>
+                <nav aria-label="एल्बम">
+                    <span class="zh-footer__title">एल्बम</span>
+                    <a href="/hi/albums/everybody-sing.html">Everybody Sing</a>
+                    <a href="/hi/albums/the-new-abcs.html">The New ABCs</a>
+                    <a href="/hi/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
+                    <a href="/hi/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
+                </nav>
+                <nav aria-label="Zaydio को फ़ॉलो करें">
+                    <span class="zh-footer__title">हमें फ़ॉलो करें</span>
+                    <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.instagram.com/zaydioandpals" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@zaydiofun" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    <a href="https://www.facebook.com/people/Zaydio/61576408836638/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer" lang="es">Zaydio en Español</a>
+                    <a class="zh-footer__links" href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer">हमारे सारे लिंक</a>
+                </nav>
             </div>
-            <hr style="border-color: rgba(255,255,255,0.25); margin: 20px 0;">
-            <nav class="footer-nav text-center mb-3" aria-label="गाइड">
-                <strong style="color:#fff;">गाइड:</strong>
-                <a href="/hi/bacchon-ko-english-sikhane-wale-gaane/">इंग्लिश सिखाने वाले गाने</a>
-                <a href="/hi/abc-song-bacchon-ke-liye/">ABC Song बच्चों के लिए</a>
-                <a href="/hi/lori-sone-ke-gaane/">लोरी और सोने के गाने</a>
-                <a href="/hi/screen-time-bacchon-ke-liye/">बच्चों का स्क्रीन टाइम</a>
-            </nav>
-            <nav class="footer-nav text-center mb-3" aria-label="साइट के पेज">
-                <a href="/hi/">होम</a>
-                <a href="/hi/music.html">संगीत</a>
-                <a href="/hi/videos.html">वीडियो</a>
-                <a href="/hi/blog/">ब्लॉग</a>
-                <a href="/hi/parents.html">परिवारों के लिए</a>
-                <a href="/hi/privacy.html">Privacy</a>
-                <a href="/blog/" hreflang="en" lang="en">English</a>
-                <a href="/es/blog/" hreflang="es" lang="es">Espa&ntilde;ol</a>
-                <a href="/hi/albums/everybody-sing.html">Everybody Sing</a>
-                <a href="/hi/albums/the-new-abcs.html">The New ABCs</a>
-                <a href="/hi/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
-                <a href="/hi/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
-            </nav>
-            <p class="copyright-text text-center mb-0" style="color: #ffffff;">Copyright &copy; 2026 Zaydio</p>
+            <p class="zh-footer__copy">कॉपीराइट &copy; 2026 Zaydio</p>
         </div>
     </footer>
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
-    <script defer src="/blog/blog-list.js?v=1"></script>
+    <script defer src="/blog/blog-list.js?v=2"></script>
 </body>
 </html>

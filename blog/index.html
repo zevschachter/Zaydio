@@ -112,6 +112,7 @@
     }
     </script>
     <script defer src="/consent.js?v=7.3"></script>
+    <link href="/site-skin.css?v=1" rel="stylesheet">
 </head>
 <body>
     <a href="#main" class="skip-link">Skip to main content</a>
@@ -154,9 +155,8 @@
             </div>
         </header>
 
-        <div class="container" style="padding-bottom: 1.5rem;">
-            <!-- Add new posts here, newest first -->
-            <section class="blog-start" aria-labelledby="blog-start-title">
+        <section class="blog-start" aria-labelledby="blog-start-title">
+            <div class="container">
                 <h2 id="blog-start-title" class="blog-section-title">Start here</h2>
                 <ul class="blog-start-list">
                     <li class="blog-post-card">
@@ -181,8 +181,12 @@
                     <time datetime="2026-08-04">August 4, 2026</time>
                 </li>
                 </ul>
-            </section>
-            <div class="blog-topics" data-all="All" data-series-label="Zaydio's Dictionary" hidden>
+            </div>
+        </section>
+
+        <div class="container" style="padding-bottom: 1.5rem;">
+            <!-- Add new posts here, newest first -->
+            <div class="blog-topics" data-new-label="New!" data-all="All" data-series-label="Zaydio's Dictionary" hidden>
                 <h2 class="blog-section-title" id="blog-newest-title">Newest posts</h2>
                 <div class="blog-topic-chips" role="group" aria-label="Browse by topic"></div>
             </div>
@@ -592,41 +596,73 @@
             <button type="button" class="blog-more" hidden>Show more</button>
             <p class="blog-rss-link"><a href="/blog/feed.xml">RSS</a></p>
         </div>
+
+        <!-- Zaydio's Dictionary: one tile per word. Add each new word here, inside its gate comments. -->
+        <section class="blog-dict" aria-labelledby="blog-dict-title">
+            <div class="container blog-dict__grid">
+                <div class="blog-dict__copy">
+                    <span class="blog-dict__eyebrow">The series</span>
+                    <h2 id="blog-dict-title">Zaydio's Dictionary</h2>
+                    <p>One fun word, one real study, and one thing to try today.</p>
+                    <a class="blog-dict__all" href="#topic=series%3Adictionary">See the whole series</a>
+                </div>
+                <ul class="blog-dict__words">
+                    <!-- gate:/blog/earworm-why-kids-songs-get-stuck-in-your-head/ --><li><a href="/blog/earworm-why-kids-songs-get-stuck-in-your-head/">Earworm</a></li><!-- /gate:/blog/earworm-why-kids-songs-get-stuck-in-your-head/ -->
+                    <!-- gate:/blog/parentese-baby-talk-research/ --><li><a href="/blog/parentese-baby-talk-research/">Parentese</a></li><!-- /gate:/blog/parentese-baby-talk-research/ -->
+                    <!-- gate:/blog/babble-back-baby-babbling-study/ --><li><a href="/blog/babble-back-baby-babbling-study/">Babble</a></li><!-- /gate:/blog/babble-back-baby-babbling-study/ -->
+                    <!-- gate:/blog/nursery-rhymes-and-learning-to-read/ --><li><a href="/blog/nursery-rhymes-and-learning-to-read/">Rhyme</a></li><!-- /gate:/blog/nursery-rhymes-and-learning-to-read/ -->
+                    <!-- gate:/blog/giggle-laughing-babies-learn/ --><li><a href="/blog/giggle-laughing-babies-learn/">Giggle</a></li><!-- /gate:/blog/giggle-laughing-babies-learn/ -->
+                    <!-- gate:/blog/babies-dance-to-music-study/ --><li><a href="/blog/babies-dance-to-music-study/">Boogie</a></li><!-- /gate:/blog/babies-dance-to-music-study/ -->
+                    <!-- gate:/blog/lullabies-universal-language/ --><li><a href="/blog/lullabies-universal-language/">Lullaby</a></li><!-- /gate:/blog/lullabies-universal-language/ -->
+                    <!-- gate:/blog/gobbledygook-how-babies-find-words/ --><li><a href="/blog/gobbledygook-how-babies-find-words/">Gobbledygook</a></li><!-- /gate:/blog/gobbledygook-how-babies-find-words/ -->
+                    <!-- gate:/blog/ditty-songs-help-find-words/ --><li><a href="/blog/ditty-songs-help-find-words/">Ditty</a></li><!-- /gate:/blog/ditty-songs-help-find-words/ -->
+                    <!-- gate:/blog/timbre-babies-remember-how-songs-sound/ --><li><a href="/blog/timbre-babies-remember-how-songs-sound/">Timbre</a></li><!-- /gate:/blog/timbre-babies-remember-how-songs-sound/ -->
+                    <!-- gate:/blog/tickle-rhymes-help-babies-find-words/ --><li><a href="/blog/tickle-rhymes-help-babies-find-words/">Tickle</a></li><!-- /gate:/blog/tickle-rhymes-help-babies-find-words/ -->
+                    <!-- gate:/blog/making-music-with-your-baby/ --><li><a href="/blog/making-music-with-your-baby/">Kazoo</a></li><!-- /gate:/blog/making-music-with-your-baby/ -->
+                    <!-- gate:/blog/background-tv-toddler-play-study/ --><li><a href="/blog/background-tv-toddler-play-study/">Hullabaloo</a></li><!-- /gate:/blog/background-tv-toddler-play-study/ -->
+                </ul>
+            </div>
+        </section>
     </main>
 
-    <footer class="site-footer" style="background-color: #4ECDC4; padding-top: 50px; padding-bottom: 30px;">
-        <div class="container">
-            <div class="row align-items-center mb-4">
-                <div class="col-lg-6 col-12 mb-4 mb-lg-0 text-center text-lg-start">
-                    <a href="/">
-                        <img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio kids music logo" loading="lazy" class="footer-logo" width="140" height="140" onerror="this.src='/ZAYDIOLOGO.png?v=3'">
-                    </a>
-                    <p class="text-white mt-3 mb-3" style="font-size: 1.1rem; opacity: 0.9;">Follow Zaydio on all your favorite platforms</p>
-                    <a href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer"
-                       class="btn" style="background: rgba(255,255,255,0.2); color: #fff; border: 2px solid rgba(255,255,255,0.4); padding: 12px 30px; border-radius: 50px; font-family: var(--heading-font-family); font-weight: 600; font-size: 1rem;">
-                        Visit Our Linktree &rarr;
-                    </a>
+    <footer class="zh-footer">
+        <div class="zh-wrap">
+            <div class="zh-footer__grid">
+                <div class="zh-footer__brand">
+                    <a href="/"><img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio" loading="lazy" width="126" height="84"></a>
+                    <p>Songs for little kids. Honest answers for their parents.</p>
                 </div>
+                <nav aria-label="Site pages">
+                    <span class="zh-footer__title">Explore</span>
+                    <a href="/music.html">Music</a>
+                    <a href="/videos.html">Videos</a>
+                    <a href="/blog/">Blog</a>
+                    <a href="/parents.html">For Families</a>
+                    <a href="/privacy.html">Privacy</a>
+                </nav>
+                <nav aria-label="Albums">
+                    <span class="zh-footer__title">Albums</span>
+                    <a href="/albums/everybody-sing.html">Everybody Sing</a>
+                    <a href="/albums/the-new-abcs.html">The New ABCs</a>
+                    <a href="/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
+                    <a href="/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
+                </nav>
+                <nav aria-label="Follow Zaydio">
+                    <span class="zh-footer__title">Follow us</span>
+                    <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.instagram.com/zaydioandpals" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@zaydiofun" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    <a href="https://www.facebook.com/people/Zaydio/61576408836638/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer" lang="es">Zaydio en Español</a>
+                    <a class="zh-footer__links" href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer">All our links</a>
+                </nav>
             </div>
-            <hr style="border-color: rgba(255,255,255,0.25); margin: 20px 0;">
-            <nav class="footer-nav text-center mb-3" aria-label="Site pages">
-                <a href="/">Home</a>
-                <a href="/music.html">Music</a>
-                <a href="/videos.html">Videos</a>
-                <a href="/blog/">Blog</a>
-                <a href="/parents.html">For Families</a>
-                <a href="/privacy.html">Privacy</a>
-                <a href="/albums/everybody-sing.html">Everybody Sing</a>
-                <a href="/albums/the-new-abcs.html">The New ABCs</a>
-                <a href="/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
-                <a href="/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
-            </nav>
-            <p class="copyright-text text-center mb-0" style="color: #ffffff;">Copyright &copy; 2026 Zaydio</p>
+            <p class="zh-footer__copy">Copyright &copy; 2026 Zaydio</p>
         </div>
     </footer>
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
-    <script defer src="/blog/blog-list.js?v=1"></script>
+    <script defer src="/blog/blog-list.js?v=2"></script>
 </body>
 </html>

@@ -129,6 +129,7 @@
     }
     </script>
     <script defer src="/consent.js?v=7.3"></script>
+    <link href="/site-skin.css?v=1" rel="stylesheet">
 </head>
 <body>
     <a href="#main" class="skip-link">דלגו לתוכן הראשי</a>
@@ -171,9 +172,8 @@
             </div>
         </header>
 
-        <div class="container" style="padding-bottom: 1.5rem;">
-            <!-- Add new posts here, newest first -->
-            <section class="blog-start" aria-labelledby="blog-start-title">
+        <section class="blog-start" aria-labelledby="blog-start-title">
+            <div class="container">
                 <h2 id="blog-start-title" class="blog-section-title">מתחילים כאן</h2>
                 <ul class="blog-start-list">
                     <li class="blog-post-card">
@@ -198,8 +198,12 @@
                     <time datetime="2026-12-16">16 בדצמבר 2026</time>
                 </li>
                 </ul>
-            </section>
-            <div class="blog-topics" data-all="הכל" data-series-label="המילון של Zaydio" hidden>
+            </div>
+        </section>
+
+        <div class="container" style="padding-bottom: 1.5rem;">
+            <!-- Add new posts here, newest first -->
+            <div class="blog-topics" data-new-label="חדש!" data-all="הכל" data-series-label="המילון של Zaydio" hidden>
                 <h2 class="blog-section-title" id="blog-newest-title">הפוסטים החדשים</h2>
                 <div class="blog-topic-chips" role="group" aria-label="לפי נושא"></div>
             </div>
@@ -609,41 +613,73 @@
             <button type="button" class="blog-more" hidden>עוד פוסטים</button>
             <p class="blog-rss-link"><a href="/he/blog/feed.xml">RSS</a></p>
         </div>
+
+        <!-- Zaydio's Dictionary: one tile per word. Add each new word here, inside its gate comments. -->
+        <section class="blog-dict" aria-labelledby="blog-dict-title">
+            <div class="container blog-dict__grid">
+                <div class="blog-dict__copy">
+                    <span class="blog-dict__eyebrow">הסדרה</span>
+                    <h2 id="blog-dict-title">המילון של Zaydio</h2>
+                    <p>מילה אחת כיפית, מחקר אמיתי אחד ורעיון אחד לנסות היום.</p>
+                    <a class="blog-dict__all" href="#topic=series%3Adictionary">לכל הסדרה</a>
+                </div>
+                <ul class="blog-dict__words">
+                    <!-- gate:/he/blog/tolaat-ozen-shirei-yeladim/ --><li><a href="/he/blog/tolaat-ozen-shirei-yeladim/">תולעת אוזן</a></li><!-- /gate:/he/blog/tolaat-ozen-shirei-yeladim/ -->
+                    <!-- gate:/he/blog/parentese-dibur-letinok/ --><li><a href="/he/blog/parentese-dibur-letinok/">פרנטיז</a></li><!-- /gate:/he/blog/parentese-dibur-letinok/ -->
+                    <!-- gate:/he/blog/laanot-lemilmul-hatinok/ --><li><a href="/he/blog/laanot-lemilmul-hatinok/">מלמול</a></li><!-- /gate:/he/blog/laanot-lemilmul-hatinok/ -->
+                    <!-- gate:/he/blog/charuzim-velimud-kria/ --><li><a href="/he/blog/charuzim-velimud-kria/">חרוזים</a></li><!-- /gate:/he/blog/charuzim-velimud-kria/ -->
+                    <!-- gate:/he/blog/tzchok-velemida-etzel-peutim/ --><li><a href="/he/blog/tzchok-velemida-etzel-peutim/">צחקוק</a></li><!-- /gate:/he/blog/tzchok-velemida-etzel-peutim/ -->
+                    <!-- gate:/he/blog/tinokot-rokdim-lemusika/ --><li><a href="/he/blog/tinokot-rokdim-lemusika/">ריקוד</a></li><!-- /gate:/he/blog/tinokot-rokdim-lemusika/ -->
+                    <!-- gate:/he/blog/shir-eres-safa-universalit/ --><li><a href="/he/blog/shir-eres-safa-universalit/">שיר ערש</a></li><!-- /gate:/he/blog/shir-eres-safa-universalit/ -->
+                    <!-- gate:/he/blog/eich-tinokot-motzim-milim/ --><li><a href="/he/blog/eich-tinokot-motzim-milim/">קשקוש</a></li><!-- /gate:/he/blog/eich-tinokot-motzim-milim/ -->
+                    <!-- gate:/he/blog/pizmonim-limtziat-milim/ --><li><a href="/he/blog/pizmonim-limtziat-milim/">פזמון</a></li><!-- /gate:/he/blog/pizmonim-limtziat-milim/ -->
+                    <!-- gate:/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/ --><li><a href="/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/">טמבר</a></li><!-- /gate:/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/ -->
+                    <!-- gate:/he/blog/digdugim-vemilim-letinok/ --><li><a href="/he/blog/digdugim-vemilim-letinok/">דגדוגים</a></li><!-- /gate:/he/blog/digdugim-vemilim-letinok/ -->
+                    <!-- gate:/he/blog/lenagen-yachad-im-hatinok/ --><li><a href="/he/blog/lenagen-yachad-im-hatinok/">קאזו</a></li><!-- /gate:/he/blog/lenagen-yachad-im-hatinok/ -->
+                    <!-- gate:/he/blog/televizia-bareka-umischak-peutim/ --><li><a href="/he/blog/televizia-bareka-umischak-peutim/">המולה</a></li><!-- /gate:/he/blog/televizia-bareka-umischak-peutim/ -->
+                </ul>
+            </div>
+        </section>
     </main>
 
-    <footer class="site-footer" style="background-color: #4ECDC4; padding-top: 50px; padding-bottom: 30px;">
-        <div class="container">
-            <div class="row align-items-center mb-4">
-                <div class="col-lg-6 col-12 mb-4 mb-lg-0 text-center text-lg-start">
-                    <a href="/he/">
-                        <img src="/ZAYDIOLOGO.webp?v=3" alt="הלוגו של Zaydio" loading="lazy" class="footer-logo" width="140" height="140" onerror="this.src='/ZAYDIOLOGO.png?v=3'">
-                    </a>
-                    <p class="text-white mt-3 mb-3" style="font-size: 1.1rem; opacity: 0.9;">עקבו אחרי Zaydio בכל הפלטפורמות שאתם אוהבים</p>
-                    <a href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer"
-                       class="btn" style="background: rgba(255,255,255,0.2); color: #fff; border: 2px solid rgba(255,255,255,0.4); padding: 12px 30px; border-radius: 50px; font-family: var(--heading-font-family); font-weight: 600; font-size: 1rem;">
-                        ל-Linktree שלנו &larr;
-                    </a>
+    <footer class="zh-footer">
+        <div class="zh-wrap">
+            <div class="zh-footer__grid">
+                <div class="zh-footer__brand">
+                    <a href="/he/"><img src="/ZAYDIOLOGO.webp?v=3" alt="Zaydio" loading="lazy" width="126" height="84"></a>
+                    <p>שירים לילדים קטנים. תשובות כנות להורים שלהם.</p>
                 </div>
+                <nav aria-label="עמודי האתר">
+                    <span class="zh-footer__title">גלו</span>
+                    <a href="/he/music.html">מוזיקה</a>
+                    <a href="/he/videos.html">סרטונים</a>
+                    <a href="/he/blog/">בלוג</a>
+                    <a href="/he/parents.html">למשפחות</a>
+                    <a href="/he/privacy.html">פרטיות</a>
+                </nav>
+                <nav aria-label="אלבומים">
+                    <span class="zh-footer__title">אלבומים</span>
+                    <a href="/he/albums/everybody-sing.html">Everybody Sing</a>
+                    <a href="/he/albums/the-new-abcs.html">The New ABCs</a>
+                    <a href="/he/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
+                    <a href="/he/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
+                </nav>
+                <nav aria-label="עקבו אחרי Zaydio">
+                    <span class="zh-footer__title">עקבו אחרינו</span>
+                    <a href="https://www.youtube.com/@zaydioandpals" target="_blank" rel="noopener noreferrer">YouTube</a>
+                    <a href="https://www.instagram.com/zaydioandpals" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="https://www.tiktok.com/@zaydiofun" target="_blank" rel="noopener noreferrer">TikTok</a>
+                    <a href="https://www.facebook.com/people/Zaydio/61576408836638/" target="_blank" rel="noopener noreferrer">Facebook</a>
+                    <a href="https://www.youtube.com/@zaydioespanol" target="_blank" rel="noopener noreferrer" lang="es">Zaydio en Español</a>
+                    <a class="zh-footer__links" href="https://linktr.ee/zaydio" target="_blank" rel="noopener noreferrer">כל הקישורים שלנו</a>
+                </nav>
             </div>
-            <hr style="border-color: rgba(255,255,255,0.25); margin: 20px 0;">
-            <nav class="footer-nav text-center mb-3" aria-label="עמודי האתר">
-                <a href="/he/">בית</a>
-                <a href="/he/music.html">מוזיקה</a>
-                <a href="/he/videos.html">סרטונים</a>
-                <a href="/blog/">בלוג</a>
-                <a href="/he/parents.html">למשפחות</a>
-                <a href="/he/privacy.html">פרטיות</a>
-                <a href="/he/albums/everybody-sing.html">Everybody Sing</a>
-                <a href="/he/albums/the-new-abcs.html">The New ABCs</a>
-                <a href="/he/albums/sing-along-lullabies.html">Sing Along Lullabies</a>
-                <a href="/he/albums/island-vibes-lullabies.html">Island Vibes Lullabies</a>
-            </nav>
-            <p class="copyright-text text-center mb-0" style="color: #ffffff;">Copyright &copy; 2026 Zaydio</p>
+            <p class="zh-footer__copy">זכויות יוצרים &copy; 2026 Zaydio</p>
         </div>
     </footer>
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
-    <script defer src="/blog/blog-list.js?v=1"></script>
+    <script defer src="/blog/blog-list.js?v=2"></script>
 </body>
 </html>
