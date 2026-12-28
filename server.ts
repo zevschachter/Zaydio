@@ -107,6 +107,13 @@ export async function handler(req: Request, now: Date = new Date()): Promise<Res
       });
     }
   }
+  // /home and /home/ are old links to the homepage (Search Console reports them as 404s).
+  {
+    const u = new URL(req.url);
+    if (u.pathname === "/home" || u.pathname === "/home/") {
+      return new Response(null, { status: 301, headers: { Location: "https://www.zaydio.com/" } });
+    }
+  }
 
   const url = new URL(req.url);
 
