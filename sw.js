@@ -1,4 +1,4 @@
-var CACHE_NAME = 'zaydio-v5.3';
+var CACHE_NAME = 'zaydio-v5.4';
 var urlsToCache = [
   '/ZAYDIOLOGO.webp',
   '/album-everybody-sing.webp',
