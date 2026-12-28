@@ -35,7 +35,7 @@
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Heebo:wght@400;500;700&family=Varela+Round&display=swap" rel="stylesheet">
     <link href="/bootstrap.min.css?v=5.1" rel="stylesheet">
     <link href="/zaydio.css?v=12.5" rel="stylesheet">
-    <link href="/blog/blog.css?v=19" rel="stylesheet">
+    <link href="/blog/blog.css?v=20" rel="stylesheet">
     <style>
         :root { --body-font-family: 'Heebo', 'DM Sans', sans-serif; --heading-font-family: 'Varela Round', 'Baloo 2', sans-serif; }
     </style>
@@ -173,72 +173,122 @@
 
         <div class="container" style="padding-bottom: 1.5rem;">
             <!-- Add new posts here, newest first -->
+            <section class="blog-start" aria-labelledby="blog-start-title">
+                <h2 id="blog-start-title" class="blog-section-title">מתחילים כאן</h2>
+                <ul class="blog-start-list">
+                    <li class="blog-post-card">
+                    <a class="blog-card-img" href="/he/blog/oto-shir-shuv-veshuv/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-oto-shir-shuv-veshuv-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#C2410C">מדע</span>
+                    <h3><a href="/he/blog/oto-shir-shuv-veshuv/">למה הפעוט שלכם רוצה את אותו שיר שוב, ושוב, ושוב</a></h3>
+                    <p class="blog-excerpt">ההשמעה ה-40 עושה למוח של הפעוט יותר מהראשונה. המדע שמאחורי הדרישה לחזרות, ולמה כדאי (בדרך כלל) להיכנע.</p>
+                    <time datetime="2026-12-16">16 בדצמבר 2026</time>
+                </li>
+                    <li class="blog-post-card">
+                    <a class="blog-card-img" href="/he/blog/kolot-shel-hayot-milim-rishonot/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-kolot-shel-hayot-milim-rishonot-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#1a7f78">שפה</span>
+                    <h3><a href="/he/blog/kolot-shel-hayot-milim-rishonot/">האם קולות של חיות נחשבים מילים? כן, וזו בשורה מצוינת</a></h3>
+                    <p class="blog-excerpt">קלינאי תקשורת סופרים "מו" ו"הב" כמילים אמיתיות. המדע שמסביר למה קולות של חיות מגיעים ראשונים, ואיך שירי חווה עוזרים לפעוטות לדבר.</p>
+                    <time datetime="2026-12-16">16 בדצמבר 2026</time>
+                </li>
+                    <li class="blog-post-card">
+                    <a class="blog-card-img" href="/he/blog/zman-masach-lepeutim/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-zman-masach-lepeutim-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#0E7490">זמן מסך</span>
+                    <h3><a href="/he/blog/zman-masach-lepeutim/">זמן מסך בלי ייפוי: מבט כן מאנשים שעושים תוכן לפעוטות</a></h3>
+                    <p class="blog-excerpt">אנחנו עושים קליפים מוזיקליים לפעוטות. הנה הקריאה הכנה שלנו במחקר על זמן מסך, כולל מתי לא כדאי להשתמש בסרטונים שלנו.</p>
+                    <time datetime="2026-12-16">16 בדצמבר 2026</time>
+                </li>
+                </ul>
+            </section>
+            <div class="blog-topics" data-all="הכל" data-series-label="המילון של Zaydio" hidden>
+                <h2 class="blog-section-title" id="blog-newest-title">הפוסטים החדשים</h2>
+                <div class="blog-topic-chips" role="group" aria-label="לפי נושא"></div>
+            </div>
             <ul class="blog-post-list">
                 <!-- gate:/he/blog/televizia-bareka-umischak-peutim/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/televizia-bareka-umischak-peutim/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-televizia-bareka-umischak-peutim-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#0E7490">זמן מסך</span>
                     <h2><a href="/he/blog/televizia-bareka-umischak-peutim/">המולה! איך טלוויזיה שאף אחד לא רואה מקצרת את המשחק של הפעוט</a></h2>
                     <p class="blog-excerpt">במחקר מ-2008, שעשועון שאף אחד לא צפה בו קיצר את המשחק של ילדים בני שנה עד שלוש. מה החוקרים מצאו, ואיך מנמיכים את רעש הרקע בבית בלי רגשות אשמה ובלי דרמה.</p>
                     <time datetime="2026-12-30">30 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/televizia-bareka-umischak-peutim/ -->
                 <!-- gate:/he/blog/lenagen-yachad-im-hatinok/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/lenagen-yachad-im-hatinok/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-lenagen-yachad-im-hatinok-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#B83280">שרים יחד</span>
                     <h2><a href="/he/blog/lenagen-yachad-im-hatinok/">מדע הקאזו: למה לעשות מוזיקה עם התינוק עדיף על סתם ללחוץ Play</a></h2>
                     <p class="blog-excerpt">תינוקות שעשו מוזיקה בחוג יחד עם הורה השתמשו ביותר מחוות, נרגעו בקלות רבה יותר ושמרו על יותר חיוכים מתינוקות שרק הקשיבו למוזיקה ברקע. קחו קאזו!</p>
                     <time datetime="2026-12-30">30 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/lenagen-yachad-im-hatinok/ -->
                 <!-- gate:/he/blog/digdugim-vemilim-letinok/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/digdugim-vemilim-letinok/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-digdugim-vemilim-letinok-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#1a7f78">שפה</span>
                     <h2><a href="/he/blog/digdugim-vemilim-letinok/">זמן דגדוגים הוא זמן מילים: איך מגע עוזר לתינוקות למצוא מילים</a></h2>
                     <p class="blog-excerpt">משחקי לגעת ולהגיד עשויים לעזור לתינוקות למצוא מילים. במחקר, מגע מתוזמן עם מילה עזר לתינוקות בני 4 חודשים לשלות אותה מתוך הדיבור. כך מנסים בבית.</p>
                     <time datetime="2026-12-29">29 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/digdugim-vemilim-letinok/ -->
                 <!-- gate:/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-timbre-tinokot-zochrim-eich-shir-nishma-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#C2410C">מדע</span>
                     <h2><a href="/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/">טמבר: למה הילד יודע שזו "הגרסה הלא נכונה" של השיר שלו</a></h2>
                     <p class="blog-excerpt">אחרי שבוע של האזנה, תינוקות זכרו לא רק את המנגינה אלא גם את המהירות ואת הכלי שבו נוגנה. מה זה טמבר, מה מצא המחקר, ומשחקים שאפשר לנסות כבר היום.</p>
                     <time datetime="2026-12-29">29 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/timbre-tinokot-zochrim-eich-shir-nishma/ -->
                 <!-- gate:/he/blog/pizmonim-limtziat-milim/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/pizmonim-limtziat-milim/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-pizmonim-limtziat-milim-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#6C5CE7">למידה</span>
                     <h2><a href="/he/blog/pizmonim-limtziat-milim/">פזמון קטן, עבודה גדולה: למה שיר מטופש עוזר למילים לקפוץ החוצה (והמדע מאשר)</a></h2>
                     <p class="blog-excerpt">במחקר קלאסי מבוגרים שמעו שפה מומצאת מדוברת או מושרת, ומצאו את המילים רק כשהיא הושרה. מה זה אומר, ואיך לשיר מילים חדשות כבר היום עם הילדים בבית.</p>
                     <time datetime="2026-12-29">29 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/pizmonim-limtziat-milim/ -->
                 <!-- gate:/he/blog/eich-tinokot-motzim-milim/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/eich-tinokot-motzim-milim/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-eich-tinokot-motzim-milim-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#1a7f78">שפה</span>
                     <h2><a href="/he/blog/eich-tinokot-motzim-milim/">קשקוש! איך התינוק שלכם מוצא מילים בתוך כל הדיבור הבלתי פוסק</a></h2>
                     <p class="blog-excerpt">לתינוק, כל דיבור הוא קשקוש אחד ארוך בלי רווחים. במחקר קלאסי מ-1996 תינוקות בני 8 חודשים זיהו מילים אחרי שתי דקות בלבד. ככה הם עושים את זה, ומה עוזר.</p>
                     <time datetime="2026-12-28">28 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/eich-tinokot-motzim-milim/ -->
                 <!-- gate:/he/blog/shir-eres-safa-universalit/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/shir-eres-safa-universalit/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-shir-eres-safa-universalit-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#3B3F8F">שעת שינה</span>
                     <h2><a href="/he/blog/shir-eres-safa-universalit/">שיר ערש: השיר שכל העולם מזהה (והמדע מאשר)</a></h2>
                     <p class="blog-excerpt">מאזינים ב-60 מדינות שמעו שירים קצרים מ-86 חברות וזיהו את שירי הערש בלי להבין מילה. מה מצא מחקר מ-2018, ומה בדיוק הופך שיר ערש לשיר ערש בכל מקום בעולם.</p>
                     <time datetime="2026-12-28">28 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/shir-eres-safa-universalit/ -->
                 <!-- gate:/he/blog/tinokot-rokdim-lemusika/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/tinokot-rokdim-lemusika/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-tinokot-rokdim-lemusika-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#B83280">שרים יחד</span>
                     <h2><a href="/he/blog/tinokot-rokdim-lemusika/">תינוקות רוקדים עוד לפני שהם הולכים: למה מסיבת הריקודים במטבח היא מדע</a></h2>
                     <p class="blog-excerpt">תינוקות רוקדים עוד לפני שהם הולכים. במחקר על 120 תינוקות הם זזו יותר למוזיקה מאשר לדיבור, ואלה שזזו בקצב טוב יותר חייכו יותר. ככה תנסו את זה בבית.</p>
                     <time datetime="2026-12-28">28 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/tinokot-rokdim-lemusika/ -->
                 <!-- gate:/he/blog/charuzim-velimud-kria/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/charuzim-velimud-kria/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-charuzim-velimud-kria-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#6C5CE7">למידה</span>
                     <h2><a href="/he/blog/charuzim-velimud-kria/">למה חרוזים לילדים הם תרגול קריאה סודי (ומה מצא מחקר קלאסי מ-1983)</a></h2>
                     <p class="blog-excerpt">ילדים שזיהו בגיל 4 את המילה שלא מתחרזת קראו טוב יותר שנים אחר כך. מה מצא מחקר קלאסי מ-1983, מה ההסתייגויות, ומשחקי חרוזים פשוטים לנסות כבר היום.</p>
                     <time datetime="2026-12-27">27 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/charuzim-velimud-kria/ -->
                 <!-- gate:/he/blog/laanot-lemilmul-hatinok/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/laanot-lemilmul-hatinok/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-laanot-lemilmul-hatinok-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#1a7f78">שפה</span>
                     <h2><a href="/he/blog/laanot-lemilmul-hatinok/">ממלמלים בחזרה! איך תשובה ל“בה-בה” של התינוק מעצבת את הצלילים שלו</a></h2>
                     <p class="blog-excerpt">כשהורים עונים למלמול של התינוק מיד, הצלילים שלו משתנים מהר. מה מצא מחקר מאוניברסיטת Cornell עם 60 תינוקות, ואיך ממלמלים בחזרה בבית כבר היום.</p>
                     <time datetime="2026-12-27">27 בדצמבר 2026</time>
@@ -290,14 +340,18 @@
                 </li>
                 <!-- /gate:/he/blog/hakraat-sipur-veotzar-milim/ -->
                 <!-- gate:/he/blog/parentese-dibur-letinok/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/parentese-dibur-letinok/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-parentese-dibur-letinok-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#1a7f78">שפה</span>
                     <h2><a href="/he/blog/parentese-dibur-letinok/">פרנטיז: הקול המצחיק שאתם עושים לתינוק הוא בעצם שיעור בשפה</a></h2>
                     <p class="blog-excerpt">לקול המתנגן שאתם עושים לתינוק יש שם: פרנטיז. במחקר עם ליווי להורים הוא הוביל ליותר שיחה ויותר מילים בגיל 18 חודשים. כך משתמשים בו בבית.</p>
                     <time datetime="2026-12-27">27 בדצמבר 2026</time>
                 </li>
                 <!-- /gate:/he/blog/parentese-dibur-letinok/ -->
                 <!-- gate:/he/blog/tolaat-ozen-shirei-yeladim/ -->
-                <li class="blog-post-card">
+                <li class="blog-post-card" data-series="dictionary">
+                    <a class="blog-card-img" href="/he/blog/tolaat-ozen-shirei-yeladim/" tabindex="-1" aria-hidden="true"><img src="/blog/share/he-tolaat-ozen-shirei-yeladim-card.webp" alt="" width="600" height="315" loading="lazy" decoding="async"></a>
+                    <span class="blog-card-tag" style="background:#C2410C">מדע</span>
                     <h2><a href="/he/blog/tolaat-ozen-shirei-yeladim/">תולעת אוזן! למה השיר האהוב על הילד גר לכם בראש בלי לשלם שכר דירה</a></h2>
                     <p class="blog-excerpt">למה שירי ילדים נתקעים בראש? מחקר על תולעי אוזן מצא את המתכון למנגינה דביקה, למה זה עוזר לילדים ללמוד, ואיך מוציאים שיר מהראש.</p>
                     <time datetime="2026-12-27">27 בדצמבר 2026</time>
@@ -543,6 +597,7 @@
                     <time datetime="2026-12-16">16 בדצמבר 2026</time>
                 </li>
             </ul>
+            <button type="button" class="blog-more" hidden>עוד פוסטים</button>
             <p class="blog-rss-link"><a href="/he/blog/feed.xml">RSS</a></p>
         </div>
     </main>
@@ -580,5 +635,6 @@
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
+    <script defer src="/blog/blog-list.js?v=1"></script>
 </body>
 </html>
