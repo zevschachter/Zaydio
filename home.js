@@ -183,6 +183,13 @@
     else if (TOPICS[key]) a.setAttribute("href", base + "#topic=" + encodeURIComponent(TOPICS[key][lang] || TOPICS[key].en));
   });
 
+  // ---- Signup thank-you ------------------------------------------------------
+  if (location.search.indexOf("signedup=1") !== -1) {
+    var ok = doc.querySelector(".zh-signup__ok"), form = doc.querySelector(".zh-signup__form");
+    if (ok) ok.hidden = false;
+    if (form) form.style.display = "none";
+  }
+
   // ---- PWA service worker ----------------------------------------------------
   if ("serviceWorker" in navigator) {
     navigator.serviceWorker.register("/sw.js").catch(function () {});

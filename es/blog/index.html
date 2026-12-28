@@ -110,7 +110,7 @@
     }
     </script>
     <script defer src="/consent.js?v=7.3"></script>
-    <link href="/site-skin.css?v=1" rel="stylesheet">
+    <link href="/site-skin.css?v=2" rel="stylesheet">
 </head>
 <body>
     <a href="#main" class="skip-link">Saltar al contenido principal</a>
@@ -591,6 +591,22 @@
                 </li>
             </ul>
             <button type="button" class="blog-more" hidden>Ver más</button>
+            <aside class="blog-signup" id="blog-signup" aria-labelledby="blog-signup-heading">
+                <h2 id="blog-signup-heading">Una lectura honesta al mes.</h2>
+                <p class="blog-signup-lead">Canciones nuevas, y una respuesta con base en la investigación para padres de niños pequeños. Sin spam; puedes darte de baja cuando quieras.</p>
+                <p class="blog-signup-privacy">Solo usamos tu email para novedades de Zaydio. Ver nuestra <a href="/es/privacy.html">Política de privacidad</a>.</p>
+                <div class="blog-signup-success" hidden>¡Gracias por unirte! Ya estás en la lista.</div>
+                <form class="blog-signup-form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Zaydio blog signup (ES)">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://www.zaydio.com/es/blog/?signedup=1#blog-signup">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="source" value="es/blog">
+                    <label class="visually-hidden" for="blog-signup-email-index">Correo electrónico</label>
+                    <input class="blog-signup-input" type="email" name="email" id="blog-signup-email-index" required placeholder="tu@email.com" autocomplete="email">
+                    <button type="submit" class="blog-signup-btn">Únete</button>
+                </form>
+            </aside>
             <p class="blog-rss-link"><a href="/es/blog/feed.xml">RSS</a></p>
             <p style="margin-top:1.5rem;"><a href="/blog/">Also available in English &rarr; The Zaydio Blog</a> &middot; <a href="/hi/blog/" hreflang="hi" lang="hi">हिन्दी में भी &rarr; Zaydio हिन्दी ब्लॉग</a></p>
         </div>
@@ -661,6 +677,6 @@
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
-    <script defer src="/blog/blog-list.js?v=2"></script>
+    <script defer src="/blog/blog-list.js?v=3"></script>
 </body>
 </html>

@@ -1,3 +1,8 @@
+/* After signing up, the form returns here with ?signedup=1 */
+if (location.search.indexOf("signedup=1") !== -1) {
+  var signupBox = document.querySelector(".blog-signup");
+  if (signupBox) { signupBox.querySelector(".blog-signup-success").hidden = false; signupBox.classList.add("is-success"); }
+}
 /* Blog index: topic chips + "Show more" (9 posts on phones, 12 on wider screens).
    Every post stays in the HTML (good for search and for no-JS visitors); this
    script only hides the ones past the current batch. Topics come from each

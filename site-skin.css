@@ -438,3 +438,6 @@ main h2 { font-size: clamp(30px, 4vw, 48px); line-height: 1.08; }
 @media (prefers-reduced-motion: reduce) {
   .custom-btn, .blog-post-card, .blog-more { transition: none !important; }
 }
+
+/* Signup box on the blog index */
+#blog-signup { max-width: 760px; margin: 56px auto 24px !important; }

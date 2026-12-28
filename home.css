@@ -749,3 +749,20 @@ html[lang="hi"] .zh-badge span, html[lang="he"] .zh-badge span { font-size: 14px
 }
 .consent-banner { background: linear-gradient(90deg, #5847d6, #1a7f78); }
 .consent-banner__text { color: #fff !important; }
+
+/* Email signup band */
+.zh-signup { background: var(--zh-teal); padding: 72px 0 76px; }
+.zh-signup__in { display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center; }
+.zh-signup h2 { margin: 0; font-family: var(--heading-font-family, "Baloo 2", sans-serif); font-weight: 800; font-size: clamp(32px, 4.4vw, 52px); line-height: 1.05; }
+.zh-signup p, .zh-signup__ok { margin: 0; max-width: 560px; font-size: 20px; line-height: 1.5; color: var(--zh-navy); }
+.zh-signup__ok { padding: 12px 24px; font-weight: 700; background: #fff; border: 3px solid var(--zh-navy); border-radius: 20px; }
+.zh-signup__form { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; width: 100%; max-width: 580px; margin-top: 8px; }
+.zh-signup__form input[type="email"] {
+  flex: 1 1 260px; min-width: 0; min-height: 56px; padding: 10px 24px; font: inherit; font-size: 18px;
+  color: var(--zh-navy); background: #fff; border: 3px solid var(--zh-navy); border-radius: 999px;
+}
+.zh-signup__form button { cursor: pointer; }
+.home-page .zh-signup p.zh-signup__small { font-size: 16px; }
+.home-page .zh-signup__small a { color: var(--zh-navy); font-weight: 700; text-decoration: underline; }
+.zh-signup .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+@media (max-width: 599.98px) { .zh-signup { padding: 52px 0 56px; } .zh-signup p { font-size: 18px; } .zh-signup__form button { width: 100%; } }

@@ -330,6 +330,11 @@ function withHead(html: string, page: string, lang: SiteLang): string {
     html = html.replace(/([ \t]*<link href="\/lang-pill\.css[^"]*" rel="stylesheet">\n)/i,
       `$1    <!-- lang-fonts -->\n    ${fonts}\n`);
   }
+  // form thank-you links and labels: keep each language on its own page
+  if (lang !== "en") {
+    html = html.replace(/(name="_next" value="https:\/\/www\.zaydio\.com\/)(?!(?:es|hi|he)\/)/g, `$1${lang}/`);
+    html = html.replace(/(name="_subject" value="[^"(]*[^" (])"/g, `$1 (${lang.toUpperCase()})"`);
+  }
   return html;
 }
 

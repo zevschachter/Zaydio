@@ -129,7 +129,7 @@
     }
     </script>
     <script defer src="/consent.js?v=7.3"></script>
-    <link href="/site-skin.css?v=1" rel="stylesheet">
+    <link href="/site-skin.css?v=2" rel="stylesheet">
 </head>
 <body>
     <a href="#main" class="skip-link">דלגו לתוכן הראשי</a>
@@ -611,6 +611,22 @@
                 </li>
             </ul>
             <button type="button" class="blog-more" hidden>עוד פוסטים</button>
+            <aside class="blog-signup" id="blog-signup" aria-labelledby="blog-signup-heading">
+                <h2 id="blog-signup-heading">קריאה כנה אחת בחודש.</h2>
+                <p class="blog-signup-lead">שירים חדשים ותשובה אחת מבוססת מחקר להורים לילדים קטנים. בלי ספאם, אפשר לבטל בכל רגע.</p>
+                <p class="blog-signup-privacy">אנחנו משתמשים באימייל רק לעדכונים מ-Zaydio. אפשר לקרוא את <a href="/he/privacy.html">מדיניות הפרטיות</a> שלנו.</p>
+                <div class="blog-signup-success" hidden>תודה שנרשמתם! אתם ברשימה.</div>
+                <form class="blog-signup-form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Zaydio blog signup (Hebrew)">
+                    <input type="hidden" name="_captcha" value="false">
+                    <input type="hidden" name="_next" value="https://www.zaydio.com/he/blog/?signedup=1#blog-signup">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="source" value="he/blog">
+                    <label class="visually-hidden" for="blog-signup-email-index">כתובת אימייל</label>
+                    <input class="blog-signup-input" type="email" name="email" id="blog-signup-email-index" required placeholder="your@email.com" autocomplete="email">
+                    <button type="submit" class="blog-signup-btn">להרשמה</button>
+                </form>
+            </aside>
             <p class="blog-rss-link"><a href="/he/blog/feed.xml">RSS</a></p>
         </div>
 
@@ -680,6 +696,6 @@
 
     <script src="/jquery.min.js?v=5.1"></script>
     <script src="/bootstrap.bundle.min.js?v=5.1"></script>
-    <script defer src="/blog/blog-list.js?v=2"></script>
+    <script defer src="/blog/blog-list.js?v=3"></script>
 </body>
 </html>

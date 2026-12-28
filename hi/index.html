@@ -52,7 +52,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 
         <link rel="preload" as="image" href="/farm-pingpong-poster.jpg">
-        <link href="/home.css?v=1" rel="stylesheet">
+        <link href="/home.css?v=2" rel="stylesheet">
     <link href="/lang-pill.css?v=3" rel="stylesheet">
     <!-- lang-fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700&display=swap" rel="stylesheet">
@@ -362,6 +362,25 @@
                 </div>
             </section>
 
+            <section class="zh-signup" id="signup" aria-labelledby="signup-heading">
+                <div class="zh-wrap zh-signup__in">
+                    <h2 id="signup-heading">हर महीने एक ईमानदार लेख।</h2>
+                    <p>नए गाने, और छोटे बच्चों के माता-पिता के लिए रिसर्च पर आधारित एक जवाब। कोई spam नहीं, कभी भी unsubscribe करें।</p>
+                    <div class="zh-signup__ok" role="status" hidden>साइन अप करने के लिए धन्यवाद! आप लिस्ट में हैं।</div>
+                    <form class="zh-signup__form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="New Zaydio homepage signup (HI)">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://www.zaydio.com/hi/?signedup=1#signup">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="source" value="homepage">
+                        <label class="visually-hidden" for="home-signup-email">ईमेल पता</label>
+                        <input type="email" name="email" id="home-signup-email" required placeholder="your@email.com" autocomplete="email">
+                        <button type="submit" class="zh-btn zh-btn--purple">साइन अप करें</button>
+                    </form>
+                    <p class="zh-signup__small">हम आपका ईमेल सिर्फ़ Zaydio अपडेट के लिए इस्तेमाल करते हैं। <a href="/hi/privacy.html">प्राइवेसी पॉलिसी</a></p>
+                </div>
+            </section>
+
         </main>
 
         <footer class="zh-footer">
@@ -400,7 +419,7 @@
             </div>
         </footer>
 
-        <script defer src="/home.js?v=1"></script>
+        <script defer src="/home.js?v=2"></script>
 
     </body>
 </html>

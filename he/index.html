@@ -52,7 +52,7 @@
         <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
 
         <link rel="preload" as="image" href="/farm-pingpong-poster.jpg">
-        <link href="/home.css?v=1" rel="stylesheet">
+        <link href="/home.css?v=2" rel="stylesheet">
     <link href="/lang-pill.css?v=3" rel="stylesheet">
     <!-- lang-fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Varela+Round&display=swap" rel="stylesheet">
@@ -361,6 +361,25 @@
                 </div>
             </section>
 
+            <section class="zh-signup" id="signup" aria-labelledby="signup-heading">
+                <div class="zh-wrap zh-signup__in">
+                    <h2 id="signup-heading">קריאה כנה אחת בחודש.</h2>
+                    <p>שירים חדשים ותשובה אחת מבוססת מחקר להורים לילדים קטנים. בלי ספאם, אפשר לבטל בכל רגע.</p>
+                    <div class="zh-signup__ok" role="status" hidden>תודה שנרשמתם! אתם ברשימה.</div>
+                    <form class="zh-signup__form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
+                        <input type="hidden" name="_subject" value="New Zaydio homepage signup (HE)">
+                        <input type="hidden" name="_captcha" value="false">
+                        <input type="hidden" name="_next" value="https://www.zaydio.com/he/?signedup=1#signup">
+                        <input type="hidden" name="_template" value="table">
+                        <input type="hidden" name="source" value="homepage">
+                        <label class="visually-hidden" for="home-signup-email">כתובת אימייל</label>
+                        <input type="email" name="email" id="home-signup-email" required placeholder="your@email.com" autocomplete="email">
+                        <button type="submit" class="zh-btn zh-btn--purple">להרשמה</button>
+                    </form>
+                    <p class="zh-signup__small">אנחנו משתמשים באימייל רק לעדכונים מ-Zaydio. <a href="/he/privacy.html">מדיניות הפרטיות</a></p>
+                </div>
+            </section>
+
         </main>
 
         <footer class="zh-footer">
@@ -399,7 +418,7 @@
             </div>
         </footer>
 
-        <script defer src="/home.js?v=1"></script>
+        <script defer src="/home.js?v=2"></script>
 
     </body>
 </html>
