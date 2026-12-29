@@ -1,4 +1,4 @@
-var CACHE_NAME = 'zaydio-v5.4';
+var CACHE_NAME = 'zaydio-v5.5';
 var urlsToCache = [
   '/ZAYDIOLOGO.webp',
   '/album-everybody-sing.webp',
@@ -17,7 +17,8 @@ function isHtmlDocumentRequest(request, url) {
 }
 
 function isAssetRequest(url) {
-  return url.pathname.endsWith('.css') || url.pathname.endsWith('.js');
+  // Blog pictures keep their file name when the artwork changes, so always check for a newer one.
+  return url.pathname.endsWith('.css') || url.pathname.endsWith('.js') || url.pathname.indexOf('/blog/') !== -1;
 }
 
 self.addEventListener('install', function(event) {
@@ -32,7 +33,7 @@ self.addEventListener('install', function(event) {
 self.addEventListener('fetch', function(event) {
   var url = new URL(event.request.url);
 
-  // Network-first for HTML documents and CSS/JS (stale offline fallback only).
+  // Network-first for HTML documents, CSS/JS and blog pictures (stale offline fallback only).
   if (isHtmlDocumentRequest(event.request, url) || isAssetRequest(url)) {
     event.respondWith(
       fetch(event.request).then(function(response) {
