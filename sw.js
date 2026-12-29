@@ -1,4 +1,4 @@
-var CACHE_NAME = 'zaydio-v5.5';
+var CACHE_NAME = 'zaydio-v5.6';
 var urlsToCache = [
   '/ZAYDIOLOGO.webp',
   '/album-everybody-sing.webp',
@@ -31,6 +31,8 @@ self.addEventListener('install', function(event) {
 });
 
 self.addEventListener('fetch', function(event) {
+  // Form posts (such as the email signup) go straight to the network.
+  if (event.request.method !== 'GET') return;
   var url = new URL(event.request.url);
 
   // Network-first for HTML documents, CSS/JS and blog pictures (stale offline fallback only).

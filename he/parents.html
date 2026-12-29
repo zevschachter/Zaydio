@@ -243,15 +243,9 @@
                 <p class="parents-signup__lead">הצטרפו למשפחות של Zaydio ותהיו הראשונים לשמוע שירים, סרטונים והרפתקאות חדשים.</p>
                 <p class="parents-signup__privacy">נשתמש באימייל שלכם רק כדי לשלוח עדכונים מ-Zaydio. ראו את <a href="/he/privacy.html">מדיניות הפרטיות</a>.</p>
                 <div id="parents-signup-success" class="parents-signup__success" hidden>תודה שנרשמתם! אתם ברשימה.</div>
-                <!-- TODO: swap to FormSubmit alias -->
-                <form class="signup-form parents-signup__form" id="parents-signup-form" action="https://formsubmit.co/zaydioandfriends@gmail.com" method="POST">
-                    <input type="hidden" name="_subject" value="New Zaydio email signup (HE)">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="hidden" name="_next" value="https://www.zaydio.com/he/parents.html?signedup=1">
-                    <input type="hidden" name="_template" value="table">
-                    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+                <form class="signup-form parents-signup__form" id="parents-signup-form" action="https://app.kit.com/forms/10399555/subscriptions" method="POST">
                     <label class="visually-hidden" for="parents-signup-email">כתובת אימייל</label>
-                    <input class="signup-input" type="email" name="email" id="parents-signup-email" required placeholder="your@email.com" autocomplete="email">
+                    <input class="signup-input" type="email" name="email_address" id="parents-signup-email" required placeholder="your@email.com" autocomplete="email">
                     <button type="submit" class="signup-btn">להרשמה</button>
                 </form>
             </div>
@@ -307,5 +301,6 @@
             }
         })();
     </script>
+    <script defer src="/signup.js?v=1"></script>
 </body>
 </html>
